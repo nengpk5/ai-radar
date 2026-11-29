@@ -1,5 +1,20 @@
 [
   {
+    "id": "gn_dd3c08c6320cd442",
+    "timestamp": "2026-11-28T17:56:24.000Z",
+    "score": 8,
+    "vendor": "Google",
+    "category": "Model Release",
+    "title_th": "กระแสเปรียบเทียบประสิทธิภาพ Gemini 4 Carbon/Neon กับ Claude",
+    "summary_th": "การทดสอบใช้งานจริงเปรียบเทียบโมเดล Gemini รุ่นใหม่ (Carbon/Neon) กับ Claude ในงานโปรเจกต์ยากๆ ที่แก้ไม่ตก | พบว่า Gemini แก้ปัญหาได้ดีและรวดเร็วกว่าอย่างเห็นได้ชัด | นำไปใช้เป็นทางเลือกหลักในการสลับเปลี่ยนโมเดล (Model Fallback/Routing) สำหรับงานเขียนโค้ดและโปรเจกต์ซับซ้อน",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBudUx3aXZEUmxtM1FSM0c0dlZsa1c3bmFvUXMxRmtMaXpWRnZFUl9hWlFLVUJJb09LcHluYi1qd0Y1S2Fuc2luS0tHSmdQaGdWNHhxdndFWFI?oc=5",
+    "deep_dive_th": {
+      "highlights": "จุดที่เปลี่ยนที่ชัดที่สุดคือความสามารถทำงานต่อเนื่องข้ามหลายรอบแก้บั๊ก (long-horizon debugging) ซึ่งรายงานว่า Gemini รุ่น Carbon/Neon หาสาเหตุรากได้รวดเร็วกว่า Claude บนโจทย์ที่ค้างมานาน สิ่งนี้ชี้ว่าการปรับด้าน inference efficiency และ reasoning path ส่งผลกับงานโค้ดมากกว่าคะแนน benchmark มาตรฐาน ข้อควรทราบคือข้อมูลชุดนี้มาจากการใช้งานจริงของผู้พัฒนา ไม่ใช่สเปกหรือตัวเลขอย่างเป็นทางการจาก vendor จึงควรมองเป็นสัญญาณเชิงประสิทธิภาพ (empirical signal) มากกว่าผลวัดแบบ reproducible",
+      "pros_cons": "ข้อดีหลักคือ throughput ใน loop แก้ไขที่ดีขึ้น ทำให้ cost-per-solved-task และ latency ต่อรอบ developer ลดลง ซึ่งได้ผลชัดกับงานเขียนโค้ดและโปรเจกต์ซับซ้อนที่ต้อง iterate หลายครั้ง จุดที่ควรระวังคือรายงานนี้ไม่มี eval set หรือ prompt ที่เปิดเผย จึงอาจมี selection bias จากงานเฉพาะกลุ่ม ทั้งยังต้องประเมิน non-determinism ของ output โควตา/ราคา API และความเสี่ยงจากการผูกปลายทางกับโมเดลย่อเพียงตัวเดียว ก่อนจะเอาไปใช้บน Production",
+      "actionable": "เริ่มจาก implement model routing แบบเงื่อนไข เช่น ส่งงานแก้บั๊กให้ Gemini ก่อน หาก 2 รอบที่ failing test ยังไม่ผ่านให้สลับไป Claude แล้วเก็บ log ทั้งสองฝั่งเพื่อวัด pass rate ต่อ token และ ต่อบาท สร้าง eval set จากบั๊กจริงของทีม 20-50 เคส แล้วให้ทั้งสองโมเดลแก้แบบปิดตา (blind) เพื่อตัดลำเอียง จากนั้นต่อยอดเป็น agent ใน CI ที่รับงาน fix failing test หรือ implement จาก issue และมี gate ด้าน static analysis กับรอบ code review ของมนุษย์ก่อนรวมโค้ด"
+    }
+  },
+  {
     "id": "hn_50676390",
     "timestamp": "2026-11-28T10:37:40.000Z",
     "score": 8,
@@ -2102,15 +2117,5 @@
     "title_th": "การประยุกต์ใช้ Claude Code สั่งตัดต่อวิดีโออัตโนมัติผ่าน Command Line",
     "summary_th": "เคสตัวอย่างการใช้ Claude Code เป็น Autonomous Agent ควบคุมการตัดต่อไฟล์วิดีโอดิบให้กลายเป็น Vlog สำเร็จรูปได้โดยตรง | ช่วยเขียนสคริปต์ ถอดเสียง และตัดต่อเรียงฟุตเทจตามสั่งอัตโนมัติผ่าน CLI โดยแทบไม่ต้องเปิดโปรแกรมตัดต่อแบบเดิม | AI Engineer สามารถนำ workflow นี้ไปต่อยอดทำ Automated Video Processing Agent หรือ Pipeline งานมัลติมีเดียได้",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1abmpaemNnVGpxaEVqSHU1c3RxbUZ1QjMyRHBoYnpjU3lvRllNaldna01xSzRDNktYMkcwSFBqMjFTYnl0aDkyd2R6bkpYaUJ3TkpwMHBiVlBKY3NFdXc?oc=5"
-  },
-  {
-    "id": "gn_153b5c9a4015601b",
-    "timestamp": "2026-11-01T14:51:16.000Z",
-    "score": 8,
-    "vendor": "DeepSeek",
-    "category": "Dev Tool",
-    "title_th": "DeepSeek เปิดตัวโปรโตไทป์ Super-agent แบบโอเพนซอร์ส กระจายงานขนานลดเวลาเสร็จสิ้นลงครึ่งหนึ่ง",
-    "summary_th": "สถาปัตยกรรมต้นแบบ Super-agent จาก DeepSeek ที่ใช้ Router รับคำสั่งและส่งต่อให้ Worker ทำงานคู่ขนานแบบแยกส่วนผ่าน GitHub events | ช่วยลดค่าความหน่วง P95 จาก 29.5 นาทีเหลือเพียง 15.7 นาทีในการทดสอบจริง | AI Engineer สามารถนำแพทเทิร์นนี้ไปปรับใช้สร้างระบบ Multi-agent อัตโนมัติสำหรับจัดการ Issue และโค้ดบน GitHub ในระดับโปรดักชัน",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhYndmWHlWSmtJOHFnamFRWnRfOFlucVdxczg0M0RsMTZNdlRSRlhjblBlZFRtWTRQdS1SazBfMnBTMjh5QTVOdG1UVlM1RnMzWm9rNXB3Vm1zbWhvdTNYUmxB?oc=5"
   }
 ]
