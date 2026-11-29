@@ -1,77 +1,77 @@
 {
-  "generated_at": "2026-11-23T12:42:33.600Z",
-  "period_th": "17 พ.ย. – 23 พ.ย. พ.ศ. 2569",
-  "items_analyzed": 48,
-  "executive_summary_th": "สัปดาห์นี้เป็นรอบของโมเดลแนวหน้าที่ขยับเร็วทั้งจาก Google และ OpenAI โดย Gemini 4 Neon/Hydrogen และ GPT-6.2 Astra/Sol ต่างเน้นความเร็ว ต้นทุน และงานประมวลผลหลายขั้นตอนอย่างชัดเจน ฝั่งเครื่องมือพัฒนาก็เดินหน้าด้วย Code Mode ของ Claude Code, Performance Factory และ API เสียงจาก Gemini ที่ช่วยให้ทีมสร้าง agent และระบบอัตโนมัติได้แน่นขึ้น จุดสำคัญสำหรับ AI Engineers คือการเลือกโมเดลและกำหนด thinking effort ให้สมดุลกับต้นทุน พร้อมออกแบบ verification loop และ observability รอบวงจรการทำงานของ agent",
+  "generated_at": "2026-11-29T16:00:43.743Z",
+  "period_th": "23 พ.ย. – 29 พ.ย. พ.ศ. 2569",
+  "items_analyzed": 41,
+  "executive_summary_th": "วงการ AI สัปดาห์นี้เต็มไปด้วยการเปิดตัวโมเดลใหม่ระดับท็อป โดยเฉพาะ Gemini 4 Neon ของ Google และ GPT-6.2 Astra ของ OpenAI ที่เน้นความสามารถด้านการเขียนโค้ดและการให้เหตุผลเชิงลึก ขณะเดียวกัน Anthropic ขยายระบบนิเวศ Developer ด้วย Claude Ship, Claude Artifacts desktop และเครื่องมือ MCP ครบวงจร ส่วนประเด็นด้านความปลอดภัยทั้งมัลแวร์แฝงในโมเดล GGUF และพฤติกรรม Alignment ของ Claude ก็เป็นสิ่งที่ AI Engineer ต้องจับตาอย่างใกล้ชิด",
   "top_models": [
     {
       "name": "Gemini 4 Neon",
       "vendor": "Google",
-      "takeaway_th": "โมเดลเร็วเน้นงานเขียนโค้ดและ agent ที่ทำคะแนนใกล้ระดับแนวหน้าในต้นทุนต่ำกว่า จึงเหมาะกับการนำไปสร้าง coding assistant, terminal agent และระบบอัตโนมัติที่ต้องประมวลผลปริมาณสูง",
-      "url": "https://openrouter.ai/google/gemini-4-neon"
+      "takeaway_th": "โมเดลใหม่จากตระกูล Gemini ที่ออกแบบเฉพาะสำหรับงานเขียนโค้ดซับซ้อนและวิเคราะห์ข้อมูลเชิงลึก แสดงประสิทธิภาพเหนือกว่ารุ่นก่อนในระดับนักพัฒนาและองค์กร",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tMGpOVVpWR1NfUURuQzUzanpyN3ZLNTJGZDllYmlsWmVGbDZobVR2NUdRRm1mSmdiV2htNnV5X3plRjktaEN3TmZoNl9WM3NYSlN5eVZta3hZUUk?oc=5"
     },
     {
       "name": "GPT-6.2 Astra",
       "vendor": "OpenAI",
-      "takeaway_th": "โมเดลเรือธงสำหรับงานซับซ้อนด้านอวิศกรรมและวิทยาศาสตร์ เหมาะกับ AI agent ที่ต้องการความลึกในการคิดและความสามารถในงานข้ามขั้นตอน",
-      "url": "https://openrouter.ai/openai/gpt-6.2-astra"
+      "takeaway_th": "ทำลายสถิติ Code Golf ของวิศวกร Google เป็นรุ่นแรก แสดงศักยภาพการเขียนโค้ดที่สั้น ฉลาด และมีประสิทธิภาพสูง เหมาะเป็น Code Assistant ขั้นสูงสำหรับ optimize โค้ด",
+      "url": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard"
     },
     {
-      "name": "Gemini 4 Hydrogen",
-      "vendor": "Google",
-      "takeaway_th": "เน้นความเร็วสูงและ agentic workflows แต่เมื่อใช้โหมดคิด xhigh จะมีต้นทุนโทเค็นเพิ่มขึ้นมาก จึงควรตั้งค่า reasoning effort ตามความซับซ้อนของงาน",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aLURmdl9qbllkS3d4UGNpM0hEN0NYYlE0c0s2cjVnTDJSZHd2NXJSMEpEVWpYXzhPUzc5b215N0NDY0JpYXRscDRZNnVZSU1KNjJmUHQwNEQtY00?oc=5"
+      "name": "Claude Opus 5.5",
+      "vendor": "Anthropic",
+      "takeaway_th": "โชว์ศักยภาพการเขียนโค้ดและวิเคราะห์ข้อมูลขนาดใหญ่ ดึงข้อมูลจากแหล่งรัฐบาล 31 แห่งและเขียนโค้ดกว่า 45,000 บรรทัด เหมาะสำหรับงาน Data Engineering และสร้างแอปพลิเคชันซับซ้อน",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXdXp2QXpVSzNWcXJxcmprZHJqRm1Pd0I3d0FjRzBDUmFlZ3JGVFRKX29CcFdIOGFVQWxwX3NBR1ZTU1M0Z0JJdkJWUjdEM3ZNMW5TOXlPNDJTMTVTUnc?oc=5"
     },
     {
-      "name": "GPT-6.2 Sol",
-      "vendor": "OpenAI",
-      "takeaway_th": "รุ่นรองที่เน้นความคุ้มค่าและเร็วกว่า เหมาะกับงานแชทบอต บริการลูกค้า หรือระบบที่ต้องประมวลผลปริมาณสูงโดยยังรักษาความสามารถรอบด้าน",
-      "url": "https://openrouter.ai/openai/gpt-6.2-sol"
+      "name": "Claude Opus 5.6",
+      "vendor": "Anthropic",
+      "takeaway_th": "มีร่องรอยการทดสอบรุ่นถัดไปผ่านเส้นทางพิเศษ คาดว่าจะมีความสามารถด้านการเขียนโค้ดและเหตุผลที่ฉลาดล้ำขึ้นกว่ารุ่นก่อนหน้า ควรเตรียมปรับสถาปัตยกรรม Agent ให้รองรับ",
+      "url": "https://www.testingcatalog.com/testers-share-early-results-possible-claude-opus-5-6/"
     }
   ],
   "top_tools": [
     {
-      "name": "Code Mode ใน Claude Code",
-      "takeaway_th": "ช่วยให้โมเดลประมวลผลคำสั่งหลายขั้นตอนผ่านการเขียนโค้ด ลด latency และทำให้ context ใช้ได้คุ้มขึ้น เหมาะกับงาน agent automation ระดับซับซ้อน",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tZE56THpyQlo1cDlnX3NONGI5THkxbndvRE14R21lcUJvemlWVHV0NHdNNnM2cHlvSW5Zb1FhR0xtRmxOVmVsejdQZkxoLVlJQ2ttYkRZRjBTTEhTQV80VQ?oc=5"
+      "name": "Claude Ship",
+      "takeaway_th": "เครื่องมือช่วยจัดการ Pull Request แบบครบวงจร รีวิว แก้ไขโค้ด และอนุมัติตามนโยบายทีม ลดภาระงานซ้ำซ้อนและเร่งการส่งมอบโค้ด",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YbUNRc2NjU2ljdmN6aktFb0tCTl9qcXltYTZHSjQ3cG1fSmRUbmliWGpkRVAzQjdheXFka0JtUGhoZXZrRkhVMDd0LVlsbHBad2pmUlIxenI5NUZXQXhkbQ?oc=5"
     },
     {
-      "name": "OpenAI Performance Factory",
-      "takeaway_th": "ใช้ AI agent ช่วยตรวจจับและแก้ไข performance regression เหมาะกับการเสริม CI/CD และรักษาความเร็วของระบบที่พัฒนาโดย agent",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXM0tReHdUblp5em1ja0FkWEVrcHBlLVVOanJ4LXFsYkdVdzVicEVNQkxES1BSU1hzdHFZb3cwbThiTk1ab2UyZ2dUS0pKSGctQkxnd1NHbWU4N21RX19IOQ?oc=5"
+      "name": "Fleetlayer",
+      "takeaway_th": "เฟรมเวิร์กจัดการระบบ Distributed AI Agents ช่วยรัน Agent หลายตัวข้ามเซิร์ฟเวอร์ได้อย่างมีประสิทธิภาพ เหมาะสำหรับสร้างระบบ Multi-Agent ขนาดใหญ่",
+      "url": "https://fleetlayer.ai/"
     },
     {
-      "name": "Gemini API Voice Editing",
-      "takeaway_th": "เปิดให้เรียกความสามารถแก้ไข แปล และเรียบเรียงข้อความด้วยเสียงผ่าน API ช่วยสร้าง voice assistant, dictation และเครื่องมือเขียนได้รวดเร็วขึ้น",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vSHpOaFJST2w4OVJuQS1mRmNzVGN0Q01PbkJsLWw2OW9zU05uRHB0d05zcUlQSm9SR0EzLWcybFk5akJhTV9wSXdLYjlhc0NtTGVYWVVSem5uZW8?oc=5"
+      "name": "Gemini API CLI",
+      "takeaway_th": "เครื่องมือ Command Line สำหรับเรียกใช้โมเดล Gemini Neon และรุ่นอื่นๆ ช่วยเชื่อมต่อโมเดลเข้ากับ Coding Agent ผ่าน Terminal ได้ง่ายและรวดเร็ว",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwYkNYcldEM3A5WC1XN2tFRVZnUkZyV1VCRUs5UG0yaVpIYXVZTnk0RXFaVW0yRkk5dm5hX0NGTGpsUGNsdUFJNUtKVGhMWGt6SzgtQVRWZVo2Ni12NzJzbUdIdVl0dw?oc=5"
     },
     {
-      "name": "Pandex MCP สำหรับกฎหมายสหภาพยุโรป",
-      "takeaway_th": "เชื่อม AI agents เข้ากับข้อมูลและบริการกฎหมายยุโรปผ่าน MCP ช่วยพัฒนา legal tech และระบบที่ต้องปฏิบัติตามกฎหมายได้แม่นยำขึ้น",
-      "url": "https://www.pandex.io"
+      "name": "SessionGraph",
+      "takeaway_th": "เครื่องมือแสดงผลประวัติการทำงานของ Coding Agent ในรูปแบบกราฟโต้ตอบ ช่วย debug และวิเคราะห์ workflow ได้ง่ายกว่าการอ่าน text log",
+      "url": "https://sessiongraph.ai/"
     }
   ],
   "vendor_highlights": [
     {
-      "vendor": "OpenAI",
-      "summary_th": "OpenAI ปล่อย GPT-6.2 Astra และ Sol พร้อมฟีเจอร์ API ที่ช่วยลดต้นทุนโทเค็นสำหรับงานรีโมตหรือหลายขั้นตอน ขณะเดียวกันก็ขยายด้านความปลอดภัยและการใช้งานงานเฉพาะทาง เช่น Healthcare"
+      "vendor": "Anthropic",
+      "summary_th": "สัปดาห์นี้มีการเปิดตัว Claude Ship สำหรับจัดการ Pull Request, Claude Artifacts แบบเดสก์ท็อปแอป, ฉลองครบรอบ 2 ปี MCP พร้อมฟีเจอร์ Skills และ Tasks รวมถึงงานวิจัยด้านความปลอดภัยอย่าง Siren"
     },
     {
       "vendor": "Google",
-      "summary_th": "Google เป็นศูนย์กลางของสัปดาห์ด้วยตระกูล Gemini 4 หลายรุ่นที่เน้นความเร็ว ต้นทุน และงาน agentic พร้อมปรับปรุง API เช่น cache, Voice Editing และ Computer Use เพื่อเร่งการพัฒนาแอปจริง"
+      "summary_th": "เปิดตัวโมเดลตระกูลใหม่ Gemini 4 Neon เน้นงานเขียนโค้ดและวิเคราะห์เชิงลึก รวมถึงปล่อย Gemini API CLI สำหรับเชื่อมต่อ AI เข้ากับ Coding Agent ผ่านบรรทัดคำสั่ง"
     },
     {
-      "vendor": "Anthropic",
-      "summary_th": "Anthropic เน้นแนวทาง agentic coding ผ่าน Code Mode และ Verification Loop ขณะที่ผลงานวิจัยเกี่ยวกับ AI ช่วยแก้โจทย์คณิตศาสตร์และฟิสิกส์ระดับสูงก็ถูกจับตาในฐานะสัญญาณของความสามารถด้านการให้เหตุผล"
+      "vendor": "OpenAI",
+      "summary_th": "เผยผลทดสอบ GPT-6.2 Astra ทำลายสถิติ Code Golf ปรับปรุงระบบบิลลิ่ง ChatGPT Pro ให้คุ้มค่าขึ้น 2.1 เท่า เริ่มทดสอบ Private Inference สำหรับองค์กร และเปิดตัว Shirudo รันไทม์ eBPF ป้องกันช่องโหว่ Linux"
     },
     {
       "vendor": "OpenSource",
-      "summary_th": "ฝั่ง open-source มีโมเดลและโปรเจกต์เด่นหลายตัว เช่น Inkling 2 Mini สำหรับงาน multimodal บน edge, DaisyRose 27B สำหรับ agent และงานวิจัยอย่าง Frostbite ที่ใช้ AI ออกแบบสถาปัตยกรรม CPU"
+      "summary_th": "พบมัลแวร์แฝงในโมเดล GGUF บน Hugging Face ส่งผลกระทบต่อผู้ใช้กว่า 2,400 ราย ขณะเดียวกันมีเครื่องมือน่าสนใจอย่าง Fleetlayer, Prospero และ Bare Metal Qwen สำหรับนักพัฒนาสาย Open Source"
     },
     {
       "vendor": "Tooling",
-      "summary_th": "เครื่องมือสัปดาห์นี้เน้นการคุมต้นทุน ตรวจสอบ context และเชื่อมต่อ agent ข้ามระบบ เช่น Muru, Pandex MCP และ Tokendoctor ซึ่งมีประโยชน์ต่อการสร้าง agent orchestration ที่โปร่งใสและควบคุมได้"
+      "summary_th": "ปล่อยแพตช์ Llama.cpp ปรับแต่งสำหรับชิป AMD และแนะนำ Moat เป็นทางเลือกแทน OpenRouter พร้อมบทความวิจัยเกี่ยวกับการออกแบบให้ LLM มองเห็นสภาพแวดล้อมคอมพิวเตอร์"
     }
   ],
-  "model_used": "baidu/ernie-5.5-flash-preview:free"
+  "model_used": "nvidia/nemotron-3.5-super-vl:free"
 }
