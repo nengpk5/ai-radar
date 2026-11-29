@@ -2,10 +2,10 @@ name: AI Radar Daily & Weekly Digest
 
 on:
   schedule:
-    # Daily Morning Briefing at 07:30 ICT (00:30 UTC)
-    - cron: '30 0 * * *'
-    # Weekly Radar Report every Sunday at 21:00 ICT (14:00 UTC)
-    - cron: '0 14 * * 0'
+    # Daily Morning Briefing at 07:23 ICT (00:23 UTC - off-peak minute)
+    - cron: '23 0 * * *'
+    # Weekly Radar Report every Sunday at 18:17 ICT (11:17 UTC - off-peak minute with buffer before evening)
+    - cron: '17 11 * * 0'
   workflow_dispatch:
     inputs:
       mode:
@@ -46,7 +46,7 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             MODE="${{ github.event.inputs.mode }}"
-          elif [ "${{ github.event.schedule }}" = "0 14 * * 0" ]; then
+          elif [ "${{ github.event.schedule }}" = "17 11 * * 0" ]; then
             MODE="weekly"
           else
             MODE="daily"
