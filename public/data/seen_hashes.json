@@ -1,4 +1,9 @@
 [
+  "hn_50684898",
+  "hn_50685061",
+  "gn_9980f91379715e96",
+  "gn_0767a53370da0183",
+  "gn_76d25b56d641322c",
   "gn_528e74044617d68e",
   "gn_dd3c08c6320cd442",
   "gn_2512c0f88a977060",
@@ -493,10 +498,5 @@
   "gn_ecba68b2b9633092",
   "or_anthropic_claude-fable-5_2",
   "or_anthropic_claude-fable-5_2_batch",
-  "or_meta_muse-ember",
-  "hf_black-forest-labs_flux-3-image-klein-comfy",
-  "hn_50429906",
-  "hn_50431144",
-  "hn_50429426",
-  "hn_50413970"
+  "or_meta_muse-ember"
 ]
