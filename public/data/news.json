@@ -1,5 +1,20 @@
 [
   {
+    "id": "gn_d7c88f4c61bf5bfc",
+    "timestamp": "2026-11-29T19:49:39.000Z",
+    "score": 8,
+    "vendor": "Anthropic",
+    "category": "Research",
+    "title_th": "Anthropic สร้างความก้าวหน้าครั้งใหญ่ด้านทฤษฎีการถอดรหัสลับ (Cryptanalysis)",
+    "summary_th": "งานวิจัยและความก้าวหน้าเชิงทฤษฎีด้านการถอดรหัสลับที่นำเสนอโดย Anthropic ณ สถาบัน MIT CSAIL | มีความเข้าใจเชิงลึกและประสิทธิภาพการวิเคราะห์โครงสร้างรหัสที่ซับซ้อนดีกว่าเดิม | นำไปประยุกต์ใช้ในการทดสอบความปลอดภัยระบบเข้ารหัส หรือพัฒนาความปลอดภัยของ AI Agents ที่ต้องจัดการข้อมูลอ่อนไหว",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fLVNHUkxCQ2RybFNfbjZoTGNKTGduenIzbmY4dWhqaHU1WHZFanZFc2tvd3FTcURhMDJSdVdLTllGVVFqQUpPN2hwc1BqUUpsUXAzS2F6aHY2QkJwX1FhM3lWME8?oc=5",
+    "deep_dive_th": {
+      "highlights": "งานวิจัยของ Anthropic ที่ MIT CSAIL ชี้ว่าการวิเคราะห์โครงสร้างภายในของรหัสที่ซับซ้อนเข้าใจได้ลึกขึ้น และประเมินประสิทธิภาพการโจมตีเชิงทฤษฎีได้ดีกว่าวิธีเดิมที่พึ่งพาการค้นหาแบบกว้างหรือสถิติเพียงอย่างเดียว จุดเปลี่ยนสำคัญคือการใช้แนวคิดเชิงข้อจำกัดและตรรกะในการอธิบายพฤติกรรมของรหัส ซึ่งอาจช่วยหาจุดอ่อนของโครงสร้างเข้ารหัสได้อย่างเป็นระบบมากขึ้น",
+      "pros_cons": "ข้อดีคือเปิดมุมมองใหม่สำหรับการตรวจสอบความปลอดภัยของระบบเข้ารหัสและช่วยออกแบบ AI agents ที่จัดการข้อมูลอ่อนไหวได้ปลอดภัยขึ้น แต่ยังมีข้อจำกัดเพราะงานเชิงทฤษฎีอาจไม่พร้อมนำไปใช้จริงได้ทันที และควรระวังการนำข้อสรุปไปใช้โดยไม่ประเมินบริบทของระบบ ความยาวกุญแจ และโมเดลภัยคุกคามของเป้าหมาย",
+      "actionable": "นักพัฒนาสามารถลองสร้างชุดทดสอบความปลอดภัยแบบมุ่งเป้าสำหรับ primitive ที่ใช้จริง แล้วจับคู่ผลการวิเคราะห์โครงสร้างกับการทดสอบเช่น differential หรือ linear cryptanalysis เพื่อจับปัญหาก่อน deploy นอกจากนี้ใช้เป็นแนวทางกำหนด guardrail สำหรับ AI agents ที่ต้องเข้าถึงข้อมูลอ่อนไหว เช่น sandboxing, least privilege และการบันทึกคำขอที่เกี่ยวข้องกับข้อมูลเปราะบาง"
+    }
+  },
+  {
     "id": "hn_50686688",
     "timestamp": "2026-11-29T10:46:31.000Z",
     "score": 6,
@@ -2107,15 +2122,5 @@
     "title_th": "ทริคใหม่ Claude Code ด้วยคำสั่ง ultrathink เพิ่มพลังประมวลผลระหว่างทำงาน",
     "summary_th": "คือฟีเจอร์คำสั่งลับใน Claude Code ที่ช่วยเพิ่มระดับความพยายาม (effort) ของโมเดลขณะรันงานยากๆ | ดีกว่าเดิมยังไง ช่วยให้แก้โจทย์ที่ซับซ้อนขึ้นได้ทันทีโดยไม่ต้องเริ่ม Prompt ใหม่ | เอาไปใช้อะไรต่อได้ พิมพ์คำว่า ultrathink ลงในเทอร์มินัลเมื่อ Claude กำลังติดบั๊กหรือเจอโจทย์ยาก",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41cThTTUxtS0lMS2JMSHI2RmFyUV9KVHBRTmFjaWFIY21EUGFUeG83TXVrQVEtdjh3cE1PenZEVmJrQUN6T1M2TVlYNDVmcEdJallXdDVuT2JlcVVyVExXeg?oc=5"
-  },
-  {
-    "id": "hf_speridlabs_idol",
-    "timestamp": "2026-10-28T15:55:17.000Z",
-    "score": 6,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "speridlabs/idol โมเดลแปลงภาพ 2D เป็น 3D กำลังมาแรงบน Hugging Face",
-    "summary_th": "โมเดล Open-source ตระกูล Image-to-3D สำหรับสร้างโมเดล 3 มิติจากภาพนิ่ง 2D เพียงภาพเดียว | ช่วยลดความซับซ้อนและเวลาในการปั้นโมเดล 3D แบบ manual ให้ได้ผลลัพธ์รวดเร็วและแม่นยำยิ่งขึ้น | นำไปต่อยอดใน Generative 3D pipeline สำหรับงานพัฒนาเกม, AR/VR, และ E-commerce product visualization ได้ทันที",
-    "url": "https://huggingface.co/speridlabs/idol"
   }
 ]
