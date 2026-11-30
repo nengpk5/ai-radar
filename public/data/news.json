@@ -1,5 +1,15 @@
 [
   {
+    "id": "or__moonshotai_kimi-pro-latest",
+    "timestamp": "2026-11-30T14:10:03.000Z",
+    "score": 5,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "OpenRouter เพิ่มโมเดล MoonshotAI Kimi Pro Latest",
+    "summary_th": "โมเดลตระกูล Kimi Pro ล่าสุดที่ให้บริการผ่าน OpenRouter | เข้าถึงเวอร์ชันล่าสุดได้อัตโนมัติโดยไม่ต้องเปลี่ยน Endpoint | ใช้เป็นทางเลือกในการประมวลผลภาษาและงานทั่วไป",
+    "url": "https://openrouter.ai/~moonshotai/kimi-pro-latest"
+  },
+  {
     "id": "hn_50694426",
     "timestamp": "2026-11-30T01:08:47.000Z",
     "score": 8,
@@ -2122,15 +2132,5 @@
     "title_th": "Anthropic เปิดใช้งาน Message threads บน Messages API ในรูปแบบ Public Beta",
     "summary_th": "ฟีเจอร์เก็บบันทึกบทสนทนาบนฝั่ง Server ของ Claude API | ช่วยลดการส่งข้อมูลซ้ำซ้อนโดยส่งแค่ข้อความใหม่กับ Message ID เดิม ประหยัด Token และแบนด์วิดท์ | นำไปพัฒนาแชทบอทหรือแอปพลิเคชันสนทนาได้อย่างมีประสิทธิภาพและประหยัดต้นทุนยิ่งขึ้น",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52MUdub21DXzlPOUhCQU5qeGp0cnR3a3NpeDlhZ29ybVJTVEtxN21oQ0pQOTV1SXp1RHZ5RkNjVkRocEVaR21YOE4zV1psZlpHd050WWpMMTBQbnhySjg5Yg?oc=5"
-  },
-  {
-    "id": "hn_50346350",
-    "timestamp": "2026-11-03T00:32:32.000Z",
-    "score": 7,
-    "vendor": "Google",
-    "category": "Research",
-    "title_th": "รายงานความเสี่ยงเรื่องการขโมย API Key ของโมเดล AI สร้างความเสียหายมหาศาล",
-    "summary_th": "บทความวิเคราะห์ภัยคุกคามจากการขโมย API Key (LLM-jacking) จนทำให้บริษัทหนึ่งเสียค่าใช้จ่ายเกือบ 1 ล้านดอลลาร์ | แจ้งเตือนช่องโหว่ด้านความปลอดภัยและการตั้งค่าสิทธิ์ที่หละหลวม | นำไปใช้เป็นแนวทางตรวจสอบความปลอดภัยของระบบ จัดการ rate limit และตั้งค่า Alert แจ้งเตือนค่าใช้จ่ายที่ผิดปกติ",
-    "url": "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models/"
   }
 ]
