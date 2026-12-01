@@ -1,5 +1,45 @@
 [
   {
+    "id": "or_amazon_ergo-1_0",
+    "timestamp": "2026-12-01T17:50:13.000Z",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "Amazon เปิดตัว Ergo โมเดลโอเพ่นเวทสำหรับ Agentic Reasoning ระดับองค์กร",
+    "summary_th": "คือโมเดล Mixture-of-Experts ขนาด 1.1T พารามิเตอร์ ที่ออกแบบมาเพื่องานด้าน Software Development และ AI Agent โดยเฉพาะ | ดีกว่าเดิมด้วยความสามารถในการให้เหตุผลขั้นสูงและการเปิด Open weights ให้ใช้งาน | นำไปปรับใช้ Self-host เพื่อสร้างระบบ Coding Agent หรือ Workflow อัตโนมัติภายในองค์กร",
+    "url": "https://openrouter.ai/amazon/ergo-1.0",
+    "deep_dive_th": {
+      "highlights": "จุดเด่นคือ Ergo เป็น MoE ขนาด 1.1T พารามิเตอร์ พร้อม Open weights และโฟกัส Agentic Reasoning ด้าน Software Development โดยเฉพาะ ไม่เหมือนโมเดลทั่วไปที่เน้นความสามารถกว้าง สถาปัตยกรรมแบบ MoE ช่วยให้เส้นทางคำนวณใช้พารามิเตอร์ย่อยต่อการเรียก แต่เมื่อ Self-host ยังต้องวางแผน serving, sharding และ GPU memory ให้รองรับ 1.1T พารามิเตอร์",
+      "pros_cons": "ข้อดีคือเปิด weights ให้ Self-host ได้ ลดการพึ่งพา vendor และปรับแต่งหรือตรวจสอบ reliability ได้เอง ส่วนโมเดลเน้น agentic coding จึงเหมาะกับ task orchestration และ tool use แต่ข้อจำกัดคือ 1.1T MoE ต้องมีอินฟรา GPU ระดับองค์กรและต้นทุนคำนวณสูง ก่อน Production ควรทดสอบ latency, hallucination, tool-call safety และ fallback เมื่อ inference ล้มเหลว",
+      "actionable": "เริ่มจาก use case อย่าง internal coding agent หรือ workflow ทำ code review, test generation และ incident triage ที่มี sandbox และ audit log จากนั้นทำ A/B กับโมเดลเล็กกว่า โดยวัด pass rate, token/cost, latency และความปลอดภัยของ tool call ก่อนขยายไปใช้งานจริง"
+    }
+  },
+  {
+    "id": "hn_50717029",
+    "timestamp": "2026-12-01T16:27:59.000Z",
+    "score": 7,
+    "vendor": "Anthropic",
+    "category": "Research",
+    "title_th": "วิเคราะห์เปรียบเทียบ Prompt Caching ระหว่าง Claude (5 นาที) กับ GPT (30 นาที)",
+    "summary_th": "บทความวิเคราะห์เจาะลึกต้นทุนและผลกระทบของการตั้งค่าเวลา Prompt Cache ระหว่างค่าย Anthropic และ OpenAI | ช่วยให้เข้าใจพฤติกรรมการคิดเงินและระยะเวลาการคงอยู่ของ Context ใน Cache ได้ดีขึ้น | นำไปใช้วางแผนสถาปัตยกรรมระบบ API และบริหารจัดการต้นทุน Token ในแอปพลิเคชัน AI",
+    "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+  },
+  {
+    "id": "gn_3cc9b3fb55bfc92f",
+    "timestamp": "2026-12-01T18:55:27.000Z",
+    "score": 8,
+    "vendor": "Anthropic",
+    "category": "Dev Tool",
+    "title_th": "Claude เปิดให้ใช้งานฟีเจอร์ Trusted Issuer สำหรับ Auto-Connect บน Team และ Enterprise แล้ว",
+    "summary_th": "คือระบบยืนยันตัวตนอัตโนมัติที่ช่วยให้ผู้ใช้งานในองค์กรเชื่อมต่อกับ Plugin และเครื่องมือต่างๆ ได้ทันทีเมื่อล็อกอินเข้า Claude | ดีกว่าเดิมด้วยความสะดวกและความปลอดภัยที่ยกระดับขึ้นสำหรับผู้ใช้ระดับองค์กร | นำไปพัฒนาและปรับปรุง Plugin ของคุณให้รองรับการเชื่อมต่ออัตโนมัติกับบัญชีทีมของ Claude ได้ทันที",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIZkNBMGd5amJuSC1BMUVYVlpvWXhQdXg1VzNfS2pEOGxZSFhGSVZ6YjcyX2l0eTN2RElxOFdYZXhzRXRtajJFZXV4ZHhFOHZXd1ZXaFN2a3pZMEl5S0Nzbw?oc=5",
+    "deep_dive_th": {
+      "highlights": "Trusted Issuer เปลี่ยนโมเดลจากการขอ consent ต่อ user ต่อ plugin ไปเป็น trust policy ระดับองค์กรที่ผูกกับ issuer ที่เชื่อถือได้ เมื่อผ่าน SSO แล้ว Claude จึง auto-connect plugin หรือ tool ได้โดยไม่ต้องกดยืนยันซ้ำ สถาปัตยกรรมน่าจะอาศัยการตรวจสอบ issuer claim หรือลายเซ็น เข้ากับ domain/organization claim เพื่อกำหนดขอบเขตสิทธิ์ของทีม แทนการใช้ token แยกต่อ plugin แบบเดิม",
+      "pros_cons": "ข้อดีคือลด onboarding อย่างมาก เพิ่มความสะดวกและมีนโยบายองค์กรกระจุกศูนย์ที่ audit ได้ง่ายขึ้น แต่ก่อนขึ้น production ควรระวังการมอบสิทธิ์เกินจำเป็น ความเสี่ยง supply chain ของ plugin และ revocation ที่หน่วงถ้า trust issuer ถูกใช้แบบ persistent จึงต้องใช้ least-privilege scope, short-lived token และ kill-switch ฝั่ง admin",
+      "actionable": "เริ่มทดลองด้วย plugin ภายในองค์กร เช่น knowledge base, ticketing หรือ observability ที่ผูก SSO และตรวจสอบ trust issuer กับ organization claim ให้ใช้งานได้เฉพาะเมื่อล็อกอินเท่านั้น ต่อมาต่อยอดโดยเขียน plugin รองรับ auto-connect แบบ scope-based พร้อม audit log และ revocation webhook หรือ admin kill-switch สำหรับ production ไอเดียคือทำ template ตรวจสอบ issuer signature กับ domain claim และบันทึกการเชื่อมต่ออัตโนมัติเพื่อ security review"
+    }
+  },
+  {
     "id": "or_stepfun_step-5",
     "timestamp": "2026-11-30T06:15:25.000Z",
     "score": 8,
@@ -2117,35 +2157,5 @@
     "title_th": "ทดลองรัน Qwen 3.8 27B บนแล็ปท็อปเพื่อตีความ Weight ของโมเดล AI",
     "summary_th": "งานทดลองเชิงเทคนิคที่เจาะลึกการใช้โมเดล Open Source ขนาดกลางอย่าง Qwen บนเครื่องส่วนตัวเพื่ออ่านและตีความค่า Weight ภายในโมเดล | ช่วยให้เข้าใจกลไกภายในของโมเดลลึกซึ้งขึ้นโดยไม่ต้องพึ่งพา API คลาวด์ราคาแพง | นำไปใช้ศึกษาความโปร่งใสของโมเดล (Model Interpretability) และตรวจสอบพฤติกรรม AI เชิงลึกได้",
     "url": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/"
-  },
-  {
-    "id": "gn_d0b187f9a2d18ad4",
-    "timestamp": "2026-11-03T20:10:08.000Z",
-    "score": 8,
-    "vendor": "Anthropic",
-    "category": "Research",
-    "title_th": "Anthropic เปิดตัว FlashProve งานวิจัยการันตีคำตอบ LLM ด้วยเทคนิค Cryptography",
-    "summary_th": "งานวิจัยใหม่จาก Anthropic ที่นำเทคนิคคริปโตกราฟิกมาใช้ยืนยันที่มาของคำตอบจากโมเดล LLM | ช่วยให้ตรวจสอบได้อย่างแม่นยำว่าคำตอบนั้นมาจากโมเดล AI ที่กำหนดจริงหรือไม่ ป้องกันการปลอมแปลง | นำไปใช้สร้างระบบตรวจสอบความน่าเชื่อถือและความปลอดภัยในแอปพลิเคชันระดับองค์กรได้",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZSk9YdFBHdlhoSHZTMDlNQm1lSlNTN01fSmtEcVlsRzYzUDc4QkxfNUdxRzk4U1l0d0JUSExscURhRFVpLXRuV0M5eW5GMklyT2ttb1ZRU1Y1dFhBakFhZHVB?oc=5"
-  },
-  {
-    "id": "gn_1bc75626d6732056",
-    "timestamp": "2026-11-03T18:09:42.000Z",
-    "score": 8,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "Claude รองรับระบบ Auto-connect ปลั๊กอินผ่าน MCP Servers ที่เชื่อถือได้",
-    "summary_th": "ฟีเจอร์ใหม่ที่อนุญาตให้เชื่อมต่อปลั๊กอินและ MCP Servers อัตโนมัติเมื่อเข้าสู่ระบบ Claude โดยไม่ต้องกดขออนุญาตซ้ำซ้อน | ช่วยลดขั้นตอนยุ่งยากและทำให้ผู้ใช้เริ่มใช้งานเครื่องมือเสริมได้ทันที | นำไปใช้พัฒนาปลั๊กอินหรือ MCP สำหรับ Claude ให้เชื่อมต่อกับผู้ใช้งานได้อย่างราบรื่นไรรอยต่อ",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xWG5Yc3JBbU53LVNUcVBidkNrNDA2eko3S25ZOU9VbW9HNGhFa3h3Zi04YXFlZUN4T3lLV053RTdSVkdaQUJiWG9TeXdnTUd4Z0pxUlpyRkllX3h1VmNsZA?oc=5"
-  },
-  {
-    "id": "hf_LiquidAI_LFM3-Omni-2B",
-    "timestamp": "2026-10-21T16:58:40.000Z",
-    "score": 7,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "LiquidAI เปิดตัว LFM3-Omni-2B โมเดล Any-to-Any ขนาด 2B",
-    "summary_th": "โมเดลปัญญาประดิษฐ์แบบ Any-to-Any รองรับหลายโมดัลในขนาดกะทัดรัดเพียง 2 พันล้านพารามิเตอร์ ทำงานได้เร็ซและประหยัดทรัพยากรมากขึ้น เหมาะสำหรับนำไปพัฒนาแอปพลิเคชัน Edge AI หรือระบบมัลติมีเดียแบบเรียลไทม์",
-    "url": "https://huggingface.co/LiquidAI/LFM3-Omni-2B"
   }
 ]
