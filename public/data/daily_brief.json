@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-11-30T08:45:23.902Z",
-  "date_th": "30 พ.ย. 2569",
-  "headline_th": "Anthropic ตีแตกทฤษฎีถอดรหัสลับ ขณะ OpenSource เร่ง Inference 7.5 เท่า และ Google Agent กิน Token พุ่ง 4 เท่า",
-  "trend_th": "วิศวกร AI ควรจับตาทั้งการใช้ AI ด้านความปลอดภัยเชิงทฤษฎี การปรับแต่ง Inference ให้เร็วและถูก และการควบคุม Token Budget ในระบบ Agent เพื่อป้องกันค่าใช้จ่ายบานปลาย",
+  "generated_at": "2026-12-01T16:18:21.226Z",
+  "date_th": "1 ธ.ค. 2569",
+  "headline_th": "AI เร่งเครื่อง: เอเจนต์ MoE แรงขึ้น ต้นทุน LLM ถูกลง และงานใหญ่รันแบบคู่ขนาน",
+  "trend_th": "เทรนด์วันนี้คือการทำให้ระบบ AI Agent แรงขึ้นและถูกใน production ผ่านโมเดล MoE เปิด เทคนิคลดค่า LLM Search และการรันงานเอกสารหรือโค้ดขนาดใหญ่แบบคู่ขนาน",
   "top_stories": [
     {
-      "title_th": "Anthropic เผยความก้าวหน้าด้านทฤษฎีการถอดรหัสลับ (Cryptanalysis)",
-      "why_it_matters": "แสดงให้เห็นว่า AI วิเคราะห์โครงสร้างคณิตศาสตร์ซับซ้อนได้ดีขึ้น วิศวกรสามารถศึกษาเป็นเคสไซเบอร์เซคิวริตีและนำไปประเมินความปลอดภัยของระบบหรือ AI Agent ที่จัดการข้อมูลอ่อนไหว",
-      "vendor": "Anthropic",
-      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864"
-    },
-    {
-      "title_th": "เทคนิค OpenSource เร่งสร้างข้อความ AI ถึง 7.5 เท่าโดยไม่เปลี่ยนผลลัพธ์",
-      "why_it_matters": "ลด Latency และต้นทุนการรันโมเดลขนาดใหญ่ใน Production นำไปปรับปรุงระบบ Inference ให้ตอบสนองเร็วขึ้นได้ทันที",
+      "title_th": "StepFun เปิดตัว Step-5 โมเดล MoE เรือธงสำหรับงานเอเจนต์",
+      "why_it_matters": "วิศวกร AI สามารถใช้งานเอเจนต์ซับซ้อนได้จากโมเดลขนาดใหญ่แบบ MoE ที่เปิดให้ใช้ผ่าน OpenRouter นำไปทดลองต่อยอดเป็นสมองหลักของ Agent และ Workflow อัตโนมัติได้เลย",
       "vendor": "OpenSource",
-      "url": "https://arxiv.org/abs/2611.33896"
+      "url": "https://openrouter.ai/stepfun/step-5"
     },
     {
-      "title_th": "Google Antigravity ACP ทำ Token Quota พุ่งสูง 4 เท่าในระบบ Agent",
-      "why_it_matters": "เตือนเรื่องค่าใช้จ่ายแอบแฝงและความจำเป็นในการ Optimize Prompt จัดการ Token Budget เมื่อใช้ Agent Framework ในจริง",
-      "vendor": "Google",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+      "title_th": "DoorDash ลดต้นทุนการค้นหาด้วย LLM ลง 98% โดยความแม่นยำไม่ตก",
+      "why_it_matters": "กรณีนี้แสดงเทคนิคจริงในการลดค่าใช้จ่าย LLM Search แบบ production-ready วิศวกร AI ใช้แนวคิดแคช การสกัดข้อมูล และสถาปัตยกรรม RAG ประยุกต์ลดงบ API ได้อย่างมีนัยสำคัญ",
+      "vendor": "Tooling",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/"
+    },
+    {
+      "title_th": "Claude เปิดฟีเจอร์ Projects ทำงานแบบคู่ขนาน (Parallel Threads) ใน Beta",
+      "why_it_matters": "สำคัญสำหรับทีมที่ต้องประมวลผลงานเอกสารหรือการย้ายโค้ดขนาดใหญ่แบบพร้อมกันหลายเส้นทาง วิศวกร AI สามารถออกแบบ pipeline ที่ใช้ parallel agent threads เร่งงานที่ต้องพึ่งพา context ยาวและการประสานหลายขั้นตอน",
+      "vendor": "Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0djF3QkRVcUtKamVaS19nS0hZX0xVY2dnVnhlODhUQ3V0N2MySWFDVEdMVmVadDZWX2t4emlLNGlaM0FBSTkwVnVXTUxlcHBmeHU0YlBDRjVvWGtVVkE?oc=5"
     }
   ],
-  "model_used": "nvidia/nemotron-3.5-super-vl:free"
+  "model_used": "baidu/ernie-5.5-flash-preview:free"
 }
