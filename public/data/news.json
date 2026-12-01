@@ -1,5 +1,60 @@
 [
   {
+    "id": "or_stepfun_step-5",
+    "timestamp": "2026-11-30T06:15:25.000Z",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "StepFun เปิดตัว Step-5 โมเดล MoE เรือธงสำหรับงานเอเจนต์",
+    "summary_th": "โมเดลภาษาขนาดใหญ่แบบ Sparse MoE 27B active / 600B total parameters จาก StepFun เน้นงานเอเจนต์ที่มีความซับซ้อนสูง | ประสิทธิภาพดีขึ้นในการทำตามขั้นตอนซับซ้อนและการวางแผนงานอัตโนมัติ | นำไปปรับใช้เป็นสมองกลหลักสำหรับสร้าง AI Agent และระบบ Workflow อัตโนมัติ",
+    "url": "https://openrouter.ai/stepfun/step-5",
+    "deep_dive_th": {
+      "highlights": "Step-5 โดดเด่นด้วยสถาปัตยกรรม Sparse MoE ขนาด 27B active จาก 600B total parameters ช่วยให้รัน inference เบากว่าโมเดล dense ขนาดเทียวเท่าแต่ยังเก็บความสามารถของพารามิเตอร์มหาศาล ความต่างสำคัญจากรุ่นก่อนคือการโฟกัดงานเอเจนต์ที่ต้องการการวางแผนหลายขั้นตอน การเรียกเครื่องมือ และการทำตามคำสั่งซ้ำซับซ้อนได้ดีขึ้น",
+      "pros_cons": "ข้อดีคือประสิทธิภาพ inference ดีต่อค่าใช้จ่ายเมื่อเทียบกับ dense model ขนาดใหญ่ และมีความสามารถด้าน agent planning ที่น่าสนใจสำหรับ workflow อัตโนมัติ แต่ข้อควรระวังคือ total weights ยังอาจหนักต่อ GPU memory, routing ของ MoE อาจทำให้ latency ผันผวนตามงานหรือคำสั่ง และความน่าเชื่อถือในการใช้งานเครื่องมือจริงอาจต้องทดสอบต่อเนื่องในสภาพแวดล้อม production",
+      "actionable": "นักพัฒนาสามารถทดลองใช้เป็น orchestration brain สำหรับ multi-step agent ที่มี tool calling, retrieval, และงานวางแผนอัตโนมัติ เช่น auto-ops, research workflow หรือ data pipeline automation ควรตั้งระบบ evaluate จาก benchmark จริงของคุณ วัด success rate, latency ต่อ tool call และ token cost ก่อน แล้วพิจารณา量化 หรือ deploy แบบ quantized/serving optimized หากใช้งานในระดับผลิต"
+    }
+  },
+  {
+    "id": "hn_50703563",
+    "timestamp": "2026-11-30T18:11:45.000Z",
+    "score": 8,
+    "vendor": "Tooling",
+    "category": "Research",
+    "title_th": "DoorDash ลดต้นทุนการค้นหาด้วย LLM ลง 98% โดยความแม่นยำไม่ตก",
+    "summary_th": "บทความกรณีศึกษาเทคนิคการปรับลดค่าใช้จ่ายระบบ LLM Search ของ DoorDash ลงเกือบทั้งหมดโดยรักษาคุณภาพผลลัพธ์ไว้ได้ | ช่วยให้ประหยัดงบประมาณ API และเพิ่มความเร็วในการรัน Production ได้อย่างมหาศาล | นำสถาปัตยกรรมและเทคนิคการแคชหรือสกัดข้อมูลไปประยุกต์ใช้กับระบบ RAG และ LLM ในองค์กร",
+    "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+    "deep_dive_th": {
+      "highlights": "DoorDash ปรับ LLM Search จากการเรียกโมเดลทุกคำถามไปเป็นสถาปัตยกรรมแบบชั้น: ทางถูกก่อน เช่น retrieval/keyword ranking และการแคชคำถามที่ normalize แล้ว แล้วจึงส่งเฉพาะ long-tail หรือคำถามที่ต้องการ semantic reasoning เข้า LLM. เทคนิคหลักที่ทำให้ต้นทุนลด 98% คือลดจำนวน invocation ที่ไม่จำเป็น ร่วมกับแคชและ structured extraction เพื่อรักษาคุณภาพผลลัพธ์. จุดสำคัญคือมีการวัด accuracy ทั้ง offline/online และใช้งานเป็นชั้น fallback เมื่อคำตอบจาก LLM ไม่น่าเชื่อถือ.",
+      "pros_cons": "ข้อดีคือลดค่า API และเพิ่ม throughput/latency ได้อย่างมาก เพราะคำถามส่วนใหญ่ถูกจัดการด้วยทางที่ถูกกว่า LLM และ dễตรวจสอบต้นทุนต่อ query ใน Production. ข้อจำกัดคือความแม่นยำขึ้นกับคุณภาพของ cache invalidation, retrieval metadata และขอบเขต evaluation; ต้องระวัง edge cases/long-tail ที่ต้องอัปเดตบ่อย ตลอดจนความเสี่ยงเรื่อง data leakage และ fallback behavior ก่อนนำไปใช้จริง.",
+      "actionable": "เริ่มจาก instrumentation วัด cost/latency/accuracy ต่อ query แล้วแบ่ง traffic เป็น cheap path ได้แก่ normalized cache, semantic cache และ BM25/vector retrieval และ LLM path สำหรับ low-confidence หรือ ambiguous queries. ทดลอง A/B ใน use case เช่น commerce search, helpdesk หรือ RAG องค์กร โดยตั้งเกณฑ์ per-1k queries, p95 latency และ accuracy floor เพื่อยืนยันว่าต้นทุนลดจริงโดยคุณภาพไม่ตก; ต่อด้วย fallback และ guardrail สำหรับ high-risk queries."
+    }
+  },
+  {
+    "id": "hn_50702171",
+    "timestamp": "2026-11-30T16:45:17.000Z",
+    "score": 7,
+    "vendor": "Tooling",
+    "category": "Research",
+    "title_th": "คู่มือภาพประกอบโครงสร้างและสถาปัตยกรรม Agent Harnesses",
+    "summary_th": "บทความเจาะลึกอธิบายการออกแบบสถาปัตยกรรมตัวควบคุม AI Agent (Agent Harnesses) ด้วยภาพเข้าใจง่าย | เห็นภาพรวมกลไกการทำงาน การจัดการลูป และการควบคุมการทำงานของเอเจนต์ชัดเจนขึ้น | นำไปใช้เป็นแนวทางออกแบบระบบ Multi-agent หรือ framework การรันโค้ดของ AI ในโปรเจกต์จริง",
+    "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses"
+  },
+  {
+    "id": "gn_93a21f3eb865906c",
+    "timestamp": "2026-11-30T21:08:42.000Z",
+    "score": 8,
+    "vendor": "Anthropic",
+    "category": "Model Release",
+    "title_th": "Claude เปิดฟีเจอร์ Projects ทำงานแบบคู่ขนาน (Parallel Threads) ใน Beta",
+    "summary_th": "ฟีเจอร์ใหม่สำหรับแผน Team และ Enterprise ที่ช่วยแบ่งงานใหญ่ (เช่น ตอบ RFP หรือไมเกรตโค้ด) ออกเป็นเธรดย่อยรันพร้อมกัน | ประหยัดเวลาและจัดการงานโปรเจกต์ขนาดใหญ่ได้รวดเร็วกว่าเดิมมาก | นำไปใช้เร่งสปีดงานเอกสารขนาดใหญ่หรือการย้ายโค้ดโปรเจกต์ซับซ้อน",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0djF3QkRVcUtKamVaS19nS0hZX0xVY2dnVnhlODhUQ3V0N2MySWFDVEdMVmVadDZWX2t4emlLNGlaM0FBSTkwVnVXTUxlcHBmeHU0YlBDRjVvWGtVVkE?oc=5",
+    "deep_dive_th": {
+      "highlights": "Claude เพิ่ม Parallel Threads ใน Projects เป็น beta สำหรับ Team และ Enterprise โดยแปลงจากการทำงานแบบเส้นเดียวในบทสนทนาเดียวเป็นการกระจายงานย่อยหลายเธรดให้รันพร้อมกันใต้ project context เดียว ซึ่งมีแนวโน้มเป็นสถาปัตยกรรม orchestration แบบ fan-out/fan-in ที่แต่ละเธรดมี context แยกแต่ยังอ้างอิงไฟล์และ knowledge base ของโปรเจกต์ร่วมกัน ผลลัพธ์จึงลดการชนของ context และการรอแบบ sequential ในงานเอกสารและโค้ด migration ขนาดใหญ่",
+      "pros_cons": "ข้อดีคือเร่งงานใหญ่ได้จริง ลด latency แบบ sequential ลด context pollution และช่วยแบ่งขอบเขตงานตาม role ให้ชัดขึ้นในองค์กร แต่ข้อจำกัดคือยังเป็น beta ทำให้ควบคุม cost/quota และ rate limit ได้ยาก เกิดความเสี่ยงผลลัพธ์ไม่สอดคล้องกันเมื่อรวมเธรด และต้องตรวจสอบ governance permission ความปลอดภัย และ artifact ก่อนใช้งานจริง",
+      "actionable": "ลองใช้แบ่ง RFP เป็นเธรดตามหัวข้อหรือคำถามแล้วมี aggregator ตรวจความขัดแย้งและการอ้างอิง evidence หรือแบ่ง code migration ตาม module พร้อม checklist และ tests อัตโนมัติ ต่อยอดเป็น template workflow ที่กำหนด shared context, prompt schema, ผลลัพธ์ structured JSON และ human-in-the-loop gate ก่อนรวมผลลัพธ์เข้าระบบ"
+    }
+  },
+  {
     "id": "or__moonshotai_kimi-pro-latest",
     "timestamp": "2026-11-30T14:10:03.000Z",
     "score": 5,
@@ -2092,45 +2147,5 @@
     "title_th": "LiquidAI เปิดตัว LFM3-Omni-2B โมเดล Any-to-Any ขนาด 2B",
     "summary_th": "โมเดลปัญญาประดิษฐ์แบบ Any-to-Any รองรับหลายโมดัลในขนาดกะทัดรัดเพียง 2 พันล้านพารามิเตอร์ ทำงานได้เร็ซและประหยัดทรัพยากรมากขึ้น เหมาะสำหรับนำไปพัฒนาแอปพลิเคชัน Edge AI หรือระบบมัลติมีเดียแบบเรียลไทม์",
     "url": "https://huggingface.co/LiquidAI/LFM3-Omni-2B"
-  },
-  {
-    "id": "hn_50351111",
-    "timestamp": "2026-11-03T12:21:17.000Z",
-    "score": 6,
-    "vendor": "OpenSource",
-    "category": "Research",
-    "title_th": "บทวิเคราะห์ตีแผ่ความเข้าใจผิดเรื่อง Astra อ่านและเขียน Weights ของ Qwen",
-    "summary_th": "บทความวิเคราะห์เจาะลึกที่ออกมาแก้ความเข้าใจผิดเกี่ยวกับการปรับแต่งน้ำหนัก (Weights) ของโมเดล Qwen โดย Astra ช่วยให้เข้าใจกลไกภายในของโมเดลภาษาได้ถูกต้องชัดเจนยิ่งขึ้น นำไปประยุกต์ใช้เป็นแนวทางในการศึกษาการปรับจูนโมเดลขั้นสูง",
-    "url": "https://honnibal.dev/blog/astra-read-write-misleading"
-  },
-  {
-    "id": "hn_50353468",
-    "timestamp": "2026-11-03T15:48:35.000Z",
-    "score": 5,
-    "vendor": "OpenSource",
-    "category": "Dev Tool",
-    "title_th": "รวมบันทึกเชิงโต้ตอบเกี่ยวกับ RLHF, Attention, LoRA และ LLM Evals",
-    "summary_th": "เว็บรวมคอนเซปต์และโน้ตแบบอินเทอร์แอกทีฟสำหรับศึกษาหลักการสร้าง AI ช่วยให้เข้าใจกลไกเชิงลึกได้ง่ายผ่านภาพและตัวอย่าง นำไปใช้ทบทวนความรู้และปูพื้นฐานสำคัญก่อนลงมือพัฒนาหรือ fine-tune โมเดลภาษา",
-    "url": "https://concepts.laxmena.com/"
-  },
-  {
-    "id": "gn_24164c753cfa2f26",
-    "timestamp": "2026-11-03T05:14:12.000Z",
-    "score": 8,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "Anthropic ปล่อย FlashProve ไลบรารีโอเพนซอร์สเพื่อการอนุมานแบบ Provable Inference",
-    "summary_th": "ไลบรารีโอเพนซอร์สช่วยตรวจสอบความถูกต้องของการอนุมานโมเดลขนาดใหญ่อย่าง Llama 4 Maverick ได้ดียิ่งขึ้น เพิ่มความน่าเชื่อถือและความปลอดภัยให้กับผลลัพธ์ของโมเดล นำไปใช้ผสานกับระบบ AI Production ที่ต้องการความแม่นยำสูง",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12V2tVSkxqREkzTjZhamZCZ19BT0NCTlo4WTMtNlZKd3dxdkptTHM1dE1ZblZTSlF0RmVMNF9jNzQ0THZ2cEh3cVlWM09Za2lacjdGWl96ODNSZw?oc=5"
-  },
-  {
-    "id": "gn_04d541e5e028b6dd",
-    "timestamp": "2026-11-02T19:06:08.000Z",
-    "score": 8,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "Anthropic เปิดใช้งาน Message threads บน Messages API ในรูปแบบ Public Beta",
-    "summary_th": "ฟีเจอร์เก็บบันทึกบทสนทนาบนฝั่ง Server ของ Claude API | ช่วยลดการส่งข้อมูลซ้ำซ้อนโดยส่งแค่ข้อความใหม่กับ Message ID เดิม ประหยัด Token และแบนด์วิดท์ | นำไปพัฒนาแชทบอทหรือแอปพลิเคชันสนทนาได้อย่างมีประสิทธิภาพและประหยัดต้นทุนยิ่งขึ้น",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52MUdub21DXzlPOUhCQU5qeGp0cnR3a3NpeDlhZ29ybVJTVEtxN21oQ0pQOTV1SXp1RHZ5RkNjVkRocEVaR21YOE4zV1psZlpHd050WWpMMTBQbnhySjg5Yg?oc=5"
   }
 ]
