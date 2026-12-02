@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-01T16:18:21.226Z",
-  "date_th": "1 ธ.ค. 2569",
-  "headline_th": "AI เร่งเครื่อง: เอเจนต์ MoE แรงขึ้น ต้นทุน LLM ถูกลง และงานใหญ่รันแบบคู่ขนาน",
-  "trend_th": "เทรนด์วันนี้คือการทำให้ระบบ AI Agent แรงขึ้นและถูกใน production ผ่านโมเดล MoE เปิด เทคนิคลดค่า LLM Search และการรันงานเอกสารหรือโค้ดขนาดใหญ่แบบคู่ขนาน",
+  "generated_at": "2026-12-02T21:46:11.556Z",
+  "date_th": "3 ธ.ค. 2569",
+  "headline_th": "วันนี้โมเดล AI เรือธงทยอยเปิดตัวทั้งเสียงเรียลไทม์ โอเพนน้ำหนัก และวิชันเนทีฟสำหรับสร้างเอเจนต์",
+  "trend_th": "เทรนด์วันนี้มุ่งสู่โมเดลมัลติโมดอลที่ตอบสนองเรียลไทม์และเปิดให้นักพัฒนาติดตั้งเองได้ เพื่อสร้าง AI Agent และระบบ reasoning ภายในองค์กรอย่างมีอิสระมากขึ้น",
   "top_stories": [
     {
-      "title_th": "StepFun เปิดตัว Step-5 โมเดล MoE เรือธงสำหรับงานเอเจนต์",
-      "why_it_matters": "วิศวกร AI สามารถใช้งานเอเจนต์ซับซ้อนได้จากโมเดลขนาดใหญ่แบบ MoE ที่เปิดให้ใช้ผ่าน OpenRouter นำไปทดลองต่อยอดเป็นสมองหลักของ Agent และ Workflow อัตโนมัติได้เลย",
+      "title_th": "Google เปิดตัว Gemini 4 Live รองรับเสียงเรียลไทม์และโหมด Thinking",
+      "why_it_matters": "วิศวกรสามารถสร้าง Voice Assistant และระบบแปลภาษาพูดเรียลไทม์ที่ตอบสนองเร็ว พร้อมใช้โหมด Thinking สำหรับงานคิดวิเคราะห์ซับซ้อนขณะสนทนา",
+      "vendor": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    {
+      "title_th": "Amazon เปิดตัว Ergo โมเดลโอเพนน้ำหนักสำหรับ Agentic Reasoning",
+      "why_it_matters": "โมเดล MoE ขนาด 1.1T พารามิเตอร์ที่เปิดน้ำหนักให้นำไป Self-host สร้าง Coding Agent และ Workflow อัตโนมัติภายในองค์กรได้เต็มรูปแบบ",
       "vendor": "OpenSource",
-      "url": "https://openrouter.ai/stepfun/step-5"
+      "url": "https://openrouter.ai/amazon/ergo-1.0"
     },
     {
-      "title_th": "DoorDash ลดต้นทุนการค้นหาด้วย LLM ลง 98% โดยความแม่นยำไม่ตก",
-      "why_it_matters": "กรณีนี้แสดงเทคนิคจริงในการลดค่าใช้จ่าย LLM Search แบบ production-ready วิศวกร AI ใช้แนวคิดแคช การสกัดข้อมูล และสถาปัตยกรรม RAG ประยุกต์ลดงบ API ได้อย่างมีนัยสำคัญ",
-      "vendor": "Tooling",
-      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/"
-    },
-    {
-      "title_th": "Claude เปิดฟีเจอร์ Projects ทำงานแบบคู่ขนาน (Parallel Threads) ใน Beta",
-      "why_it_matters": "สำคัญสำหรับทีมที่ต้องประมวลผลงานเอกสารหรือการย้ายโค้ดขนาดใหญ่แบบพร้อมกันหลายเส้นทาง วิศวกร AI สามารถออกแบบ pipeline ที่ใช้ parallel agent threads เร่งงานที่ต้องพึ่งพา context ยาวและการประสานหลายขั้นตอน",
-      "vendor": "Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0djF3QkRVcUtKamVaS19nS0hZX0xVY2dnVnhlODhUQ3V0N2MySWFDVEdMVmVadDZWX2t4emlLNGlaM0FBSTkwVnVXTUxlcHBmeHU0YlBDRjVvWGtVVkE?oc=5"
+      "title_th": "Z.ai เปิดตัว GLM-5.4 โมเดลเรือธงพร้อม Native Vision",
+      "why_it_matters": "สถาปัตยกรรม Loop Transformer และภาพมองเห็นแบบเนทีฟช่วยให้สร้าง AI Agent ที่ทำงานร่วมกับโค้ดและรูปภาพได้มีประสิทธิภาพสูงขึ้น",
+      "vendor": "OpenSource",
+      "url": "https://openrouter.ai/z-ai/glm-5.4"
     }
   ],
-  "model_used": "baidu/ernie-5.5-flash-preview:free"
+  "model_used": "nvidia/nemotron-3.5-super-vl:free"
 }
