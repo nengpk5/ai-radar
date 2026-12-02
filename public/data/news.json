@@ -1,5 +1,65 @@
 [
   {
+    "id": "or_z-ai_glm-5_4",
+    "timestamp": "2026-12-02T04:47:16.000Z",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "Z.ai เปิดตัว GLM-5.4 โมเดลเรือธงรุ่นใหม่พร้อม Native Vision",
+    "summary_th": "โมเดลภาษาเรือธงตัวใหม่จาก Z.ai ที่มาพร้อมความสามารถด้านการมองเห็น (Vision) แบบ Native และสถาปัตยกรรม Loop Transformer ช่วยเพิ่มประสิทธิภาพการคิดวิเคราะห์และการเขียนโค้ดให้ดียิ่งขึ้น | ดีกว่าเดิมด้วยความสามารถในการประมวลผลภาพและตรรกะที่ซับซ้อนในโมเดลเดียว | นำไปประยุกต์ใช้สร้าง AI Agent ที่ทำงานร่วมกับโค้ดและรูปภาพได้มีประสิทธิภาพสูงขึ้น",
+    "url": "https://openrouter.ai/z-ai/glm-5.4",
+    "deep_dive_th": {
+      "highlights": "GLM-5.4 ใช้สถาปัตยกรรม Loop Transformer ร่วมกับ Native Vision ช่วยให้โมเดลประมวลผลภาพและตรรกะขั้นสูงในตัวเดียวได้อย่างมีประสิทธิภาพ แตกต่างจากรุ่นก่อนที่อาจต้องพึ่งโมเดลเสริมสำหรับงานมองเห็น นอกจากนี้ยังเสริมความสามารถด้านการเขียนโค้ดและการคิดวิเคราะห์ที่ซับซ้อนมากขึ้น",
+      "pros_cons": "ข้อดีคือรองรับ Vision แบบ Native ทำให้สร้าง AI Agent ที่จัดการทั้งรูปภาพและโค้ดได้ในโมเดลเดียว ลดความซับซ้อนของระบบ อย่างไรก็ตามในฐานะโมเดลเปิดใหม่ ควรทดสอบความเสถียร หา latency และต้นทุนการให้บริการก่อนนำไปใช้จริงบน Production",
+      "actionable": "นักพัฒนาสามารถเริ่มทดลองผ่าน OpenRouter หรือ Hugging Face โดยสร้าง Agent สำหรับตรวจสอบภาพหน้าจอ UI แล้วเขียนโค้ดแก้ไขอัตโนมัติ หรือต่อยอดเป็นเครื่องมือช่วยเขียนโค้ดที่มองภาพสถาปัตยกรรมระบบแล้วแนะนำการปรับปรุงได้ทันที ควรตั้งชุดทดสอบด้านความถูกต้องของตรรกะและ OCR ก่อน Deploy เพื่อวัดประสิทธิภาพจริง"
+    }
+  },
+  {
+    "id": "hn_50733215",
+    "timestamp": "2026-12-02T18:22:32.000Z",
+    "score": 6,
+    "vendor": "Tooling",
+    "category": "Research",
+    "title_th": "มุมมองใหม่: การนำ AI มาใช้งานจริงเป็นปัญหาเรื่องการออกแบบองค์กร",
+    "summary_th": "บทความวิเคราะห์เกี่ยวกับการนำ AI ไปใช้ในองค์กรว่าแท้จริงแล้วไม่ใช่แค่เรื่องเทคโนโลยี แต่เป็นปัญหาด้านการออกแบบโครงสร้างองค์กร | ช่วยให้เข้าใจปัจจัยเชิงองค์กรที่ทำให้โปรเจกต์ AI สำเร็จหรือล้มเหลว นอกเหนือจากการเลือกใช้โมเดลที่ดี | นำไปใช้เป็นแนวทางปรับโครงสร้างทีมและกระบวนการทำงานเพื่อรองรับการใช้งาน AI ได้อย่างราบรื่น",
+    "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem"
+  },
+  {
+    "id": "hn_50732125",
+    "timestamp": "2026-12-02T17:13:01.000Z",
+    "score": 8,
+    "vendor": "Google",
+    "category": "Model Release",
+    "title_th": "Google เปิดตัว Gemini 4 Live และ Gemini 4 Live Translate รองรับเสียงเรียลไทม์",
+    "summary_th": "โมเดลเสียงตัวใหม่จาก Google ที่รองรับการสนทนาด้วยเสียงอย่างเป็นธรรมชาติ รวดเร็ว พร้อมโหมด Thinking สำหรับงานคิดวิเคราะห์ซับซ้อน และการแปลภาษาพูดข้ามภาษากว่า 70 ภาษาอย่างแม่นยำ | ดีกว่าเดิมด้วยความเร็วและการตอบสนองทางเสียงที่ลื่นไหล พร้อมความสามารถในการคิดวิเคราะห์ระหว่างสนทนา | นำไปพัฒนาแอปพลิเคชันประเภท Voice Assistant, ระบบ Call Center อัจฉริยะ หรือเครื่องมือช่วยแปลภาษาแบบเรียลไทม์",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "deep_dive_th": {
+      "highlights": "Gemini 4 Live เน้นสถาปัตยกรรมเสียงเรียลไทม์ที่ตอบสนองต่อเนื่อง ลด latency และให้การโต้ตอบเสียงเป็นธรรมชาติมากขึ้น ขณะที่ Gemini 4 Live Translate เพิ่มการแปลข้ามภาษาพูดกว่า 70 ภาษาแบบสด จุดเปลี่ยนสำคัญคือโหมด Thinking ที่ช่วยคิดและวิเคราะห์ระหว่างบทสนทนาโดยไม่ต้องแยกขั้นตอนชัดเจนแบบรุ่นก่อน",
+      "pros_cons": "ข้อดีคือประสบการณ์เสียงลื่นรวดเร็ว เหมาะกับ Interactive Voice AI และการแปลพร้อมสนทนาขนาดจริง อย่างไรก็ตาม ข้อจำกัดอาจมาจาก latency ในภาษาที่ซับซ้อน ต้นทุนการเรียกใช้ต่อเซสชัน และความเสี่ยงเรื่อง accuracy/ hallucination หากต้องแปลศัพท์เฉพาะหรือเนื้อหาเชิงธุรกิจบน Production",
+      "actionable": "นักพัฒนาสามารถทดลองเป็น realtime voice copilot หรือ call center assistant ที่ตอบสนองเสียงแล้วสลับโหมด Thinking เมื่อเจอคำถามที่ต้องวิเคราะห์ ต่อยอดเป็น live meeting translator สำหรับทีมข้ามภาษา โดยควรมี fallback เป็นข้อความ ตรวจคำศัพท์เฉพาะ และวัด metrics เช่น latency, WER, translation quality และค่าใช้จ่ายต่อ concurrent session"
+    }
+  },
+  {
+    "id": "hn_50724017",
+    "timestamp": "2026-12-02T01:56:11.000Z",
+    "score": 7,
+    "vendor": "Tooling",
+    "category": "Research",
+    "title_th": "ทำไมภาพประกอบจากโค้ด (Code-driven AI Illustrations) ถึงมีประโยชน์กว่าภาพจาก Image Model",
+    "summary_th": "บทความสำรวจแนวโน้มการให้ LLM สร้างภาพประกอบผ่านโค้ด (เช่น SVG, Mermaid, หรือโค้ดกราฟิก) แทนการใช้ Text-to-Image โมเดลทั่วไป | ดีกว่าเดิมตรงที่แก้ไขดัดแปลงได้ง่าย มีความคมชัดสูง และควบคุมดีเทลเชิงโครงสร้างได้แม่นยำกว่าภาพเรนเดอร์ทั่วไป | นำไปประยุกต์ใช้สร้างไดอะแกรม อินโฟกราฟิก หรือ UI ม็อกอัพในระบบอัตโนมัติได้อย่างแม่นยำ",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+  },
+  {
+    "id": "hn_50731233",
+    "timestamp": "2026-12-02T16:21:27.000Z",
+    "score": 7,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "SubQSavant: LLM ตัวใหม่ที่มาพร้อม Context Window ขนาดมหึมา 4 ล้าน Token",
+    "summary_th": "โมเดลภาษาขนาดใหญ่ที่ออกแบบมาให้รองรับหน้าต่างบริบท (Context Window) ยาวถึง 4 ล้าน Token สำหรับวิเคราะห์ข้อมูลปริมาณมหาศาล | ดีกว่าเดิมในแง่ของการประมวลผลเอกสารขนาดยาวหรือโปรเจกต์โค้ดทั้งชุดได้ในครั้งเดียวโดยไม่ต้องตัดทอน | นำไปใช้สร้าง RAG หรือระบบวิเคราะห์โค้ดดิ้งโปรเจกต์ขนาดใหญ่ที่ต้องการความเข้าใจภาพรวมทั้งหมด",
+    "url": "https://subq.ai/"
+  },
+  {
     "id": "or_amazon_ergo-1_0",
     "timestamp": "2026-12-01T17:50:13.000Z",
     "score": 8,
@@ -2107,55 +2167,5 @@
     "title_th": "OpenAI เข้าซื้อกิจการ Pierre เสริมแกร่งเครื่องมือพัฒนาซอฟต์แวร์สำหรับทีม",
     "summary_th": "คือดีลการเข้าซื้อกิจการสตาร์ตอัปเครื่องมือ Developer แบบ Open-Source อย่าง Pierre ของ OpenAI | ดีกว่าเดิมโดยช่วยเร่งวิสัยทัศน์ของแพลตฟอร์ม Codex ให้ทีมพัฒนาซอฟต์แวร์ทำงานร่วมกับ AI ได้ตั้งแต่ไอเดียแรกจนถึงขั้นตอนการ Deploy | นำไปใช้เป็นเครื่องมือหลักในการสร้างและบริหารจัดการโปรเจกต์โค้ดร่วมกับทีมผ่าน AI ได้อย่างไร้รอยต่อ",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MOExrakJTUF9LYVJLMV85Sk9EVHJXdXlEZlZ0bTVMcjR1Wm1LZFVVejQ0UlZhaE0xNUhXNlh3OUFFTTIwSlVnODNyMmJFZHdiQXRNSFBja0s5UVNIbXUyY01FZkFyZw?oc=5"
-  },
-  {
-    "id": "gn_0f1688dd67846569",
-    "timestamp": "2026-11-04T17:06:16.000Z",
-    "score": 8,
-    "vendor": "Google",
-    "category": "Model Release",
-    "title_th": "Google เปิดตัว Voice Remixing สำหรับ Gemini 3.8 Flash TTS ใน Google AI Studio",
-    "summary_th": "คือฟีเจอร์ปรับแต่งเสียงพูด (Voice Remixing) สำหรับโมเดล Gemini 3.8 Flash TTS ที่รองรับเสียงพรีเซตกว่า 2,000 แบบ | ดีกว่าเดิมตรงที่สามารถใช้ Prompt สั่งปรับแต่งโทนเสียง ระดับเสียง ความเร็ว และสำเนียงได้อย่างละเอียดตามต้องการ | นำไปพัฒนาแอปพลิเคชันเสียงสังเคราะห์ ผู้ช่วยอัจฉริยะ หรือระบบ Voicebot ที่มีความเป็นธรรมชาติสูง",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xajRidGNic0lBRGh6aXZNMXZ3Rm9hbDdFY3VVVS1EaUprOEV1WTNqS1RJQWs4S3prVnpzSGhGa1RubEhBUWE2M0FtbzRrRkxJUGRDMHowQkx2U00?oc=5"
-  },
-  {
-    "id": "hn_50366863",
-    "timestamp": "2026-11-04T15:21:21.000Z",
-    "score": 8,
-    "vendor": "OpenAI",
-    "category": "Dev Tool",
-    "title_th": "OpenAI เข้าซื้อกิจการ Pierre Computer เพื่อขยายตลาดเครื่องมือพัฒนาซอฟต์แวร์",
-    "summary_th": "OpenAI เข้าซื้อกิจการสตาร์ทอัพ Pierre Computer เพื่อนำเทคโนโลยีจัดเก็บโค้ดมาผสานเข้ากับ Codex | ช่วยเสริมความสามารถด้านโครงสร้างพื้นฐานการพัฒนาโค้ดแข่งกับ GitHub | นำไปใช้พัฒนาต่อยอดระบบ AI Coding Assistants และ Agentic Workflows ให้สมบูรณ์ยิ่งขึ้น",
-    "url": "https://twitter.com/pierrecomputer/status/2117999036175188183"
-  },
-  {
-    "id": "or_tencent_hy4",
-    "timestamp": "2026-11-04T04:20:31.000Z",
-    "score": 6,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "เทนเซ็นต์เปิดตัวโมเดล Hy4 อย่างเป็นทางการบน OpenRouter",
-    "summary_th": "โมเดลปัญญาประดิษฐ์รุ่นใหม่จาก Tencent ที่พัฒนาต่อยอดจากรุ่นพรีวิว | มีความสามารถด้าน Agentic และการทำงานระยะยาวในโลกจริงที่ดีขึ้นอย่างเห็นได้ชัด | นำไปประยุกต์ใช้สร้าง AI Agent ที่ซับซ้อนและงานที่ต้องอาศัยการวางแผนหลายขั้นตอนได้ดียิ่งขึ้น",
-    "url": "https://openrouter.ai/tencent/hy4"
-  },
-  {
-    "id": "or_stealth_crouton-alpha",
-    "timestamp": "2026-11-03T01:38:50.000Z",
-    "score": 8,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "เปิดตัว Crouton Alpha โมเดลขนาดเล็กสำหรับงาน Coding และ Agentic โดยเฉพาะ",
-    "summary_th": "โมเดลปัญญาประดิษฐ์น้ำหนักเบาที่ออกแบบมาเพื่อรองรับงานเขียนโค้ด งานเอเจนต์ และมัลติโมดอลโดยเฉพาะ | ทำงานประมวลผลย่อยและการใช้เครื่องมือได้รวดเร็วและคุ้มค่ากว่าเดิม | นำไปประยุกต์ใช้สร้าง Autonomous Agents หรือระบบวิเคราะห์เอกสารในปริมาณมากๆ ได้อย่างมีประสิทธิภาพ",
-    "url": "https://openrouter.ai/stealth/crouton-alpha"
-  },
-  {
-    "id": "hn_50355251",
-    "timestamp": "2026-11-03T17:40:00.000Z",
-    "score": 7,
-    "vendor": "OpenSource",
-    "category": "Research",
-    "title_th": "ทดลองรัน Qwen 3.8 27B บนแล็ปท็อปเพื่อตีความ Weight ของโมเดล AI",
-    "summary_th": "งานทดลองเชิงเทคนิคที่เจาะลึกการใช้โมเดล Open Source ขนาดกลางอย่าง Qwen บนเครื่องส่วนตัวเพื่ออ่านและตีความค่า Weight ภายในโมเดล | ช่วยให้เข้าใจกลไกภายในของโมเดลลึกซึ้งขึ้นโดยไม่ต้องพึ่งพา API คลาวด์ราคาแพง | นำไปใช้ศึกษาความโปร่งใสของโมเดล (Model Interpretability) และตรวจสอบพฤติกรรม AI เชิงลึกได้",
-    "url": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/"
   }
 ]
