@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-02T21:46:11.556Z",
-  "date_th": "3 ธ.ค. 2569",
-  "headline_th": "วันนี้โมเดล AI เรือธงทยอยเปิดตัวทั้งเสียงเรียลไทม์ โอเพนน้ำหนัก และวิชันเนทีฟสำหรับสร้างเอเจนต์",
-  "trend_th": "เทรนด์วันนี้มุ่งสู่โมเดลมัลติโมดอลที่ตอบสนองเรียลไทม์และเปิดให้นักพัฒนาติดตั้งเองได้ เพื่อสร้าง AI Agent และระบบ reasoning ภายในองค์กรอย่างมีอิสระมากขึ้น",
+  "generated_at": "2026-12-04T01:15:24.146Z",
+  "date_th": "4 ธ.ค. 2569",
+  "headline_th": "วันนี้ AI เร่งเครื่องสู่โมเดลมหากาพย์: เสียงเรียลไทม์ โมเดลเปิดขนาดยักษ์ และ Context 4 ล้านโทเคน",
+  "trend_th": "เทรนด์วันนี้คือการแข่งขันเรื่องความสามารถ multimodal เสียงสดและบริบทขนาดมหึมา ทั้งโมเดลปิดและ open-weight เพื่อรองรับเอเจนต์และงานเขียนโค้ดขนาดใหญ่ วิศวกร AI ควรเตรียม pipeline เสียง เครื่องมือประเมินโมเดล และสถาปัตยกรรม context/RAG ให้รับกับขีดความสามารถใหม่",
   "top_stories": [
     {
-      "title_th": "Google เปิดตัว Gemini 4 Live รองรับเสียงเรียลไทม์และโหมด Thinking",
-      "why_it_matters": "วิศวกรสามารถสร้าง Voice Assistant และระบบแปลภาษาพูดเรียลไทม์ที่ตอบสนองเร็ว พร้อมใช้โหมด Thinking สำหรับงานคิดวิเคราะห์ซับซ้อนขณะสนทนา",
+      "title_th": "Google เปิดตัว Gemini 4 Live และ Gemini 4 Live Translate",
+      "why_it_matters": "โมเดลเสียงรุ่นใหม่รองรับบทสนทนาแบบเรียลไทม์และแปลเสียงข้ามภาษากว่า 70 ภาษา พร้อมโหมด Thinking ช่วยให้พัฒนา Voice Assistant ระบบ Call Center และเครื่องมือแปลเสียงคุณภาพสูงได้เร็วขึ้น",
       "vendor": "Google",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
     },
     {
-      "title_th": "Amazon เปิดตัว Ergo โมเดลโอเพนน้ำหนักสำหรับ Agentic Reasoning",
-      "why_it_matters": "โมเดล MoE ขนาด 1.1T พารามิเตอร์ที่เปิดน้ำหนักให้นำไป Self-host สร้าง Coding Agent และ Workflow อัตโนมัติภายในองค์กรได้เต็มรูปแบบ",
+      "title_th": "MiniMax เปิดตัว MiniMax M4 โมเดล Multimodal Reasoning ขนาดใหญ่",
+      "why_it_matters": "โมเดล open-weight ระดับเรือธงที่มี 66B active และ 2.74T total parameters เน้นงานเอเจนต์ซับซ้อนและ tool use เหมาะกับการนำไปพัฒนา AI Agent ขั้นสูงหรือระบบเขียนโค้ดอัตโนมัติ",
       "vendor": "OpenSource",
-      "url": "https://openrouter.ai/amazon/ergo-1.0"
+      "url": "https://openrouter.ai/minimax/minimax-m4"
     },
     {
-      "title_th": "Z.ai เปิดตัว GLM-5.4 โมเดลเรือธงพร้อม Native Vision",
-      "why_it_matters": "สถาปัตยกรรม Loop Transformer และภาพมองเห็นแบบเนทีฟช่วยให้สร้าง AI Agent ที่ทำงานร่วมกับโค้ดและรูปภาพได้มีประสิทธิภาพสูงขึ้น",
+      "title_th": "SubQSavant: LLM ที่รองรับ Context Window 4 ล้าน Token",
+      "why_it_matters": "ความสามารถด้านบริบทขนาดมหึมาช่วยให้วิเคราะห์เอกสารหรืองานโค้ดทั้งชุดได้ในครั้งเดียวโดยไม่ต้องตัดทอน เหมาะนำไปสร้างระบบ RAG หรือวิเคราะห์โค้ดเบสขนาดใหญ่",
       "vendor": "OpenSource",
-      "url": "https://openrouter.ai/z-ai/glm-5.4"
+      "url": "https://subq.ai/"
     }
   ],
-  "model_used": "nvidia/nemotron-3.5-super-vl:free"
+  "model_used": "baidu/ernie-5.5-flash-preview:free"
 }
