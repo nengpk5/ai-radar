@@ -1,5 +1,20 @@
 [
   {
+    "id": "or_qwen_qwen4-35b-a3b",
+    "timestamp": "2026-12-04T02:21:08.000Z",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "เปิดตัว Qwen4 35B A3B โมเดล Open-weight มัลติโมดอลจาก Alibaba บน OpenRouter",
+    "summary_th": "คือโมเดล Open-weight ขนาด 35B สำหรับงานเขียนโค้ดและ AI Agent | ดีกว่าเดิมด้วยสถาปัตยกรรมเดียวกับ Qwen4 Max รองรับงานประมวลผลระยะยาวได้ดีขึ้น | นำไปใช้พัฒนาเครื่องมือ Coding Assistant หรือรัน Agent ทำงานอัตโนมัติในต้นทุนที่ต่ำลง",
+    "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
+    "deep_dive_th": {
+      "highlights": "Qwen4 35B A3B เป็นโมเดล open-weight มัลติโมดอลที่ใช้สถาปัตยกรรมร่วมกับ Qwen4 Max โดยมีรูปแบบ A3B ที่ช่วยลดต้นทุนการ serve เมื่อเทียบกับโมเดล dense ขนาดเดียวกัน และรองรับงานประมวลผลระยะยาวได้ดีขึ้น จึงเหมาะกับงาน coding และ AI Agent ที่ต้องการ context ใหญ่และการตอบสนองหลายรูปแบบ",
+      "pros_cons": "ข้อดีคือเปิดน้ำหนักให้ self-host หรือ fine-tune ได้ ต้นทุน inference ต่ำลงจาก A3B และได้ multimodal กับ long-context ในตัว; ข้อควรระวังคือ open-weight ต้องตรวจ license ความปลอดภัยและคุณภาพเฉพาะงานเอง โดยเฉพาะ long-context, tool-calling และ multimodal ที่ยังต้องวัดความเสถียรบน production ก่อน deploy จริง",
+      "actionable": "เริ่มทดลองบน OpenRouter ด้วย use case Coding Assistant หรือ agent workflow ที่มี repo context ยาวและใช้ multimodal เช่น screenshot/log; ทำ eval เทียบกับ Qwen4 Max หรือรุ่นก่อนในชุดงานจริง แล้วใช้ A3B เป็นตัว routing งานราคาถูกและ escalate งานเฉพาะทางไปโมเดลใหญ่กว่า"
+    }
+  },
+  {
     "id": "gn_696d42e743fe1f2f",
     "timestamp": "2026-12-04T02:06:55.000Z",
     "score": 9,
@@ -2172,15 +2187,5 @@
     "title_th": "GPT Image 2.6 ซันเบิร์สท์และแฟลร์เปิดตัวแล้ว วิ่งเร็วขึ้นเกือบสองเท่า",
     "summary_th": "คืออะไร: โมเดลสร้างภาพเวอร์ชันใหม่จาก OpenAI ประกอบด้วยซันเบิร์สท์และแฟลร์\nดีกว่าเดิมยังไง: ทำงานเร็วขึ้นเกือบสองเท่าจากเวอร์ชัน 2.5 และติดอันดับต้นๆ ใน Text-to-Image Arena\nเอาไปใช้อะไรต่อได้: นำไปประยุกต์ใช้ในแอปด้านสร้างภาพ การ์ตูน และแอนิเมชันได้ทันที",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWTzBfUmlPYzlSaVZDY2xLZEJsZkZpNkdRV3lURDh3OXJQeXNMR0V3NExsVF8tSkNqam5GWXlvWXlEYmp2SklKci04aVVCR1diYlRoVWVUQjBLdw?oc=5"
-  },
-  {
-    "id": "gn_cfd7c6d16496eff8",
-    "timestamp": "2026-11-04T20:52:16.000Z",
-    "score": 8,
-    "vendor": "OpenAI",
-    "category": "Dev Tool",
-    "title_th": "อัปเดตเครื่องมือนักพัฒนา OpenAI ประจำเดือนตุลาคม เปิดตัว Decisions API",
-    "summary_th": "คืออะไร: อัปเดตเครื่องมือสำหรับนักพัฒนา OpenAI ประกอบด้วย Decisions API และแคชพรอมต์ 12 ชั่วโมง\nดีกว่าเดิมยังไง: ช่วยให้แอปและเอเจนต์ตัดสินใจใกล้เรียลไทม์ และนำบริบทกลับมาใช้ซ้ำได้ง่ายขึ้น\nเอาไปใช้อะไรต่อได้: สร้างเอเจนต์ที่ตอบสนองไวและลดต้นทุนโทเค็นจากการแคชบริบทระยะยาว",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhclR0RDlqLUlNR0x5Y3lSUDZvT01wd2F0NEtKQ19FcFRURUc2ZWtIRHJlbWxUQkQ3X1NscFJvdlJyZ3kybmM0TGZSVzB6Rk5RWVR0WDc1Rlc3aEo4LVVvbw?oc=5"
   }
 ]

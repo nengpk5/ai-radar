@@ -1,4 +1,13 @@
 [
+  "or_qwen_qwen4-35b-a3b",
+  "hn_50762585",
+  "hn_50764475",
+  "hn_50760520",
+  "hn_50760716",
+  "hn_50765013",
+  "gn_b1ec2dba8aad67f4",
+  "gn_e70c2da9a7ea6068",
+  "gn_d65e393956008a1f",
   "hf_Qwen_Qwen4-35B-A3B",
   "hf_unsloth_Qwen4-35B-A3B-GGUF",
   "hn_50757517",
@@ -489,14 +498,5 @@
   "hn_50487184",
   "hn_50484658",
   "gn_36d8c9ebf2c40ac5",
-  "gn_70f866ebf338daa5",
-  "gn_c597d29053e37e14",
-  "hn_50481187",
-  "hn_50481220",
-  "bsky_bafyreidhe7povtandtdnahsumx27glopp3zwopmf2kenoh4qeregctnvvu",
-  "gn_029368fdb1e1d96a",
-  "hn_50475713",
-  "bsky_bafyreigoegocsskxwxsuyef2ne22jklhl762ut2csygbbj3zvlnhkmjpeq",
-  "gn_7e64eba070a45f5f",
-  "gn_c06acb927d39e8e3"
+  "gn_70f866ebf338daa5"
 ]
