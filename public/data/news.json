@@ -1,5 +1,35 @@
 [
   {
+    "id": "gn_696d42e743fe1f2f",
+    "timestamp": "2026-12-04T02:06:55.000Z",
+    "score": 9,
+    "vendor": "Google",
+    "category": "Model Release",
+    "title_th": "Google เปิดตัว Gemini 4 Neon สำหรับสมาชิก Pro และ Ultra",
+    "summary_th": "โมเดลใหม่ล่าสุดจาก Google สำหรับใช้งานใน AI Mode รองรับคำถามเชิงซ้อนและงานหลายขั้นตอนได้รวดเร็วและแม่นยำยิ่งขึ้น | ดีกว่าเดิมในด้านความเร็ว การให้คำตอบที่ตรงประเด็นพร้อมข้อมูลอัปเดตจากเว็บ | นำไปประยุกต์ใช้กับแอปพลิเคชันค้นหาข้อมูลอัจฉริยะและระบบผู้ช่วยเสมือนระดับองค์กร",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2OS1WLXVmWktyNmp2c2tFWkJtczZaYW9RX2Jxb2RTR1NfalJXZmN0cWRwQk1nbHNCSHJISDIxb1daSmFOSWtMUGNZWjBFSmNFYkE5SFRzTjZqWFU?oc=5",
+    "deep_dive_th": {
+      "highlights": "Gemini 4 Neon เน้นประสิทธิภาพสำหรับ AI Mode โดยปรับเส้นทางประมวลผลให้ตอบคำถามเชิงซ้อนและงานหลายขั้นตอนได้เร็วขึ้น พร้อมผสานข้อมูลอัปเดตจากเว็บอย่างแม่นยำและตรงประเด็นกว่าเดิม. จุดเปลี่ยนสำคัญจึงอยู่ที่การเพิ่มความเร็วในการ inference และการทำ retrieval grounding แบบเรียลไทม์มากกว่าการเพิ่มขนาดพารามิเตอร์เพียงอย่างเดียว.",
+      "pros_cons": "ข้อดีหลักคือเหมาะกับระบบค้นหาอัจฉริยะและผู้ช่วยเสมือนที่ต้องการคำตอบสด ตรงบริบท และรับงานหลายขั้นตอนได้ไวขึ้น. ข้อควรระวังก่อนใช้บน Production คือการจำกัดสิทธิ์เฉพาะ Pro/Ultra ต้นทุนและ rate limit รวมถึงความเสี่ยงเรื่องความสดใหม่ ความแม่นยำของข้อมูลเว็บ และการป้องกัน hallucination จึงต้องมี guardrail และ evaluation ที่เหมาะสม.",
+      "actionable": "เริ่มนำไปทดลองใน use case อย่าง RAG สำหรับฐานความรู้องค์กร smart search หรือ AI assistant ที่ต้องสรุปงานหลายขั้นตอน. แนะนำให้สร้าง eval ย้อนกลับเรื่อง accuracy latency citations และ hallucination จากนั้นต่อยอดเป็น agentic search workflow ที่ผูกกับเครื่องมือภายในของทีม."
+    }
+  },
+  {
+    "id": "gn_efe1e1ab9cb3a0e6",
+    "timestamp": "2026-12-03T22:43:27.000Z",
+    "score": 8,
+    "vendor": "Anthropic",
+    "category": "Dev Tool",
+    "title_th": "Anthropic เปิดตัว Terraform Provider เข้าสู่สถานะ Public Beta",
+    "summary_th": "เครื่องมือจัดการโครงสร้างพื้นฐานไอทีที่ช่วยให้กำหนดค่า Claude Managed Agents และ Workspace เป็น Code ได้ | ช่วยให้บริหารจัดการและควบคุมการเปลี่ยนแปลงผ่านระบบ Version Control และคำสั่ง terraform plan ได้สะดวกขึ้น | นำไปใช้ทำ Infrastructure as Code สำหรับระบบ AI Agent ในโปรเจกต์ขนาดใหญ่ได้อย่างปลอดภัย",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KR2p0bXd5NzZ4QnozTTlUT0k5YlFwdjNMTWRKSTkyaVA5b2ZtMG9rTXNRN25qQk1mMGs5enhBcnlYT1VhZXJHbXhlbWxxRjMybFhJbndtdmRyNHE4ZEtuWg?oc=5",
+    "deep_dive_th": {
+      "highlights": "Terraform Provider ของ Anthropic ใน Public Beta เปลี่ยนการกำหนดค่า Claude Managed Agents และ Workspace จากการเรียก API/คอนโซลด้วยมือ ให้เป็น declarative resource ผ่าน Terraform state, plan/apply และรอบรับ Git workflow. จุดเปลี่ยนคือทำให้ infrastructure ของ AI agent เป็น versioned configuration ที่ตรวจสอบ diff ก่อน apply และจัดการ drift/dependencies แบบเดียวกับโครงสร้างพื้นฐานทั่วไป. อย่างไรก็ดี ยังเป็น beta provider จึงควรถือว่า schema/ทรัพยากรอาจปรับเปลี่ยนและ coverage อาจไม่ครบทุกฟีเจอร์ของ Claude API.",
+      "pros_cons": "ข้อดีคือทำให้ provisioning หลาย environment, change review, audit trail และ rollback เป็นไปได้ในระบบเดียว ลดความผิดพลาดจากการตั้งค่ามือ. ข้อควรระวังคือสถานะ public beta อาจมี breaking changes, resource coverage ยังไม่สมบูรณ์ และการจัดการ secrets/state/IAM ต้องวางแผนให้ปลอดภัยก่อนขึ้นจริง. ควรทดสอบ provider version แบบ pin และมี migration plan เมื่อ Anthropic อัปเดต schema หรือ promote เป็น GA.",
+      "actionable": "เริ่มจากนิยาม Workspace และ Managed Agent เป็นชุด Terraform modules ใน repo แยก dev/staging/prod แล้วใช้ terraform plan ใน PR เพื่อรีวิว diff ก่อนรวม. ต่อยอดใช้ case เช่น provisioning agent platform แบบ multi-tenant, auto-scaling environment ตามโครงการ และตรวจสอบ drift รายวันเพื่อความสอดคล้องกับ baseline. สำหรับ AI Engineer แนะนำล้อมรอบด้วย policy-as-code, ตรวจ secrets ผ่าน backend ปลอดภัย และวัดผลว่า manual change lead time ลดลงจริงอย่างไรก่อนนำไป production เต็มรูปแบบ."
+    }
+  },
+  {
     "id": "or_minimax_minimax-m4",
     "timestamp": "2026-12-03T15:24:49.000Z",
     "score": 8,
@@ -2152,25 +2182,5 @@
     "title_th": "อัปเดตเครื่องมือนักพัฒนา OpenAI ประจำเดือนตุลาคม เปิดตัว Decisions API",
     "summary_th": "คืออะไร: อัปเดตเครื่องมือสำหรับนักพัฒนา OpenAI ประกอบด้วย Decisions API และแคชพรอมต์ 12 ชั่วโมง\nดีกว่าเดิมยังไง: ช่วยให้แอปและเอเจนต์ตัดสินใจใกล้เรียลไทม์ และนำบริบทกลับมาใช้ซ้ำได้ง่ายขึ้น\nเอาไปใช้อะไรต่อได้: สร้างเอเจนต์ที่ตอบสนองไวและลดต้นทุนโทเค็นจากการแคชบริบทระยะยาว",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhclR0RDlqLUlNR0x5Y3lSUDZvT01wd2F0NEtKQ19FcFRURUc2ZWtIRHJlbWxUQkQ3X1NscFJvdlJyZ3kybmM0TGZSVzB6Rk5RWVR0WDc1Rlc3aEo4LVVvbw?oc=5"
-  },
-  {
-    "id": "gn_aa206f821b89fecd",
-    "timestamp": "2026-11-04T23:35:18.000Z",
-    "score": 7,
-    "vendor": "OpenAI",
-    "category": "Model Release",
-    "title_th": "เปิดตัวโมเดลภาพใหม่ GPT-Image-2.6 Flare และ Sunburst สำหรับนักพัฒนา",
-    "summary_th": "คือโมเดลสร้างภาพตัวใหม่สองตัวจาก OpenAI สำหรับนักพัฒนา ได้แก่ Flare ที่สร้างภาพเร็วสุด 6 วินาที และ Sunburst ที่ให้คุณภาพสูงและสม่ำเสมอเมื่อแก้ไขภาพ | ดีกว่าเดิมตรงที่สร้างภาพเร็วขึ้น 50% รองรับการส่งออก SVG และแก้ไขเฟรมภาพได้ละเอียดขึ้น | เอาไปใช้สร้างคอนเทนต์ภาพในแอป ระบบตัดต่อภาพอัตโนมัติ หรือเพิ่มฟีเจอร์สร้างภาพให้ผู้ใช้งานได้ทันทีผ่าน API",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44bkRvd25vRUpvaFBNLVQ0Rk5mY1hEekN6UHlTNWJvRFd5eUZPQld3QVpDRDZxVGpNUGpVX2VzQVdkRnFONllDVnAyVUFvZDFlM1R5OGZCQ3lpeVk?oc=5"
-  },
-  {
-    "id": "or_ricursiveai_ripple-65b-preview",
-    "timestamp": "2026-11-04T19:03:10.000Z",
-    "score": 8,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "OpenRouter เปิดตัวโมเดล Ripple-65B-Preview รองรับ Native Tool Calling",
-    "summary_th": "คือโมเดลขนาด 65B จาก ricursiveAI ที่ออกแบบมาพร้อมความสามารถในการเรียกใช้เครื่องมือ (Tool Calling) แบบ Native ในตัว | ดีกว่าเดิมด้วยประสิทธิภาพการทำงานในรูปแบบ BF16 ที่แม่นยำและตอบโจทย์งาน Agent มากขึ้น | นำไปประยุกต์ใช้พัฒนา AI Agent ที่ซับซ้อนและการเชื่อมต่อกับภายนอกได้มีประสิทธิภาพสูง",
-    "url": "https://openrouter.ai/ricursiveai/ripple-65b-preview"
   }
 ]
