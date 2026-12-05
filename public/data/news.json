@@ -1,5 +1,45 @@
 [
   {
+    "id": "or_stealth_tinsel-alpha",
+    "timestamp": "2026-12-04T02:40:12.000Z",
+    "score": 7,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "เปิดตัว Tinsel Alpha โมเดลขนาดเล็กเน้นงานเขียนโค้ดและ Tool-use บน OpenRouter",
+    "summary_th": "Tinsel Alpha คือโมเดล AI ขนาดเล็กที่ออกแบบมาเพื่องานเขียนโค้ดและการเรียกใช้เครื่องมือโดยเฉพาะ | ทำงานได้รวดเร็วและแม่นยำสูงในต้นทุนที่ต่ำ เหมาะสำหรับงานแก้ไขโค้ดเฉพาะจุด | นำไปผสานใน Workflow พัฒนาซอฟต์แวร์เพื่อช่วยดึงข้อมูลและจัดการ Tool calls อัตโนมัติ",
+    "url": "https://openrouter.ai/stealth/tinsel-alpha"
+  },
+  {
+    "id": "gn_52142f0e36e49cb4",
+    "timestamp": "2026-12-04T19:29:25.000Z",
+    "score": 8,
+    "vendor": "Anthropic",
+    "category": "Dev Tool",
+    "title_th": "Anthropic อัปเดต Claude Code เพิ่มฟีเจอร์ร่างไฟล์ CLAUDE.md และจัดการตั้งค่าได้ในแอป",
+    "summary_th": "Claude Code เดสก์ท็อปแอปอัปเดตใหม่ ให้ AI ช่วยร่างไฟล์ CLAUDE.md และปรับแต่งค่าความจำกับ settings.json ได้ทันที | ช่วยลดเวลาในการเซ็ตอัพโปรเจกต์และทำให้ AI เข้าบริบทโค้ดเบสได้แม่นยำขึ้น | นำไปใช้ตั้งค่าสภาวะแวดล้อมการทำงานของ Claude ในโปรเจกต์ท้องถิ่นได้อย่างรวดเร็ว",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NZDAzem1ROG5TVEdsSHRBdzZCaVNlX1R6UFFVUG8yTFRwUE9ZWEpZb1hTTGFIYVpwTXBNMzFzUU5pU19LTVR0aU1ybnRGemFDeVhuLVp3SU9zLTZlV3ZSaA?oc=5",
+    "deep_dive_th": {
+      "highlights": "Claude Code เดสก์ท็อปอัปเดตให้ AI ช่วยร่าง CLAUDE.md และจัดการ settings.json ผ่านแอปได้โดยตรง จุดเปลี่ยนคือการย้ายคอนฟิกจากการแก้ไฟล์ด้วยมือไปสู่งาน guided configuration เชิงบริบท. ฟีเจอร์นี้ช่วยกำหนดกฎ โครงสร้างโค้ด และค่าความจำของ Claude ได้เร็วขึ้นก่อนเริ่มเขียนโค้ด",
+      "pros_cons": "ข้อดีคือลดเวลา onboarding, ทำให้ทีมได้มาตรฐาน context แบบเดียวกัน และช่วยให้ AI เข้าใจข้อจำกัดของ repo มากขึ้น. ข้อควรระวังคือ CLAUDE.md หรือ settings.json อาจเผยข้อมูลภายใน ข้อจำกัดพฤติกรรม หรือค่า permissions ที่ไม่ควร sync เข้าคลังรวม จึงต้องรีวิวและคุม version ก่อนใช้งานจริง",
+      "actionable": "นำไปทดลองกับโปรเจกต์เดิมโดยให้ Claude Code ร่าง CLAUDE.md จากสถาปัตยกรรมและคำสั่งทดสอบหลัก แล้วนำ settings.json ไปจำลอง environment สำหรับงาน refactors หรือ code review ต่อเนื่อง. แนะนำเพิ่มขั้นตอน auto-check ว่าไฟล์ที่ AI สร้างไม่มีข้อมูลลับ และอยู่ใต้ pull request review ก่อน merge"
+    }
+  },
+  {
+    "id": "gn_978c66908feab5f4",
+    "timestamp": "2026-12-04T17:01:13.000Z",
+    "score": 8,
+    "vendor": "Google",
+    "category": "Benchmark",
+    "title_th": "GitHub Copilot Fusion ครองแชมป์ Coding Agent Index ด้วยคะแนน 60",
+    "summary_th": "Copilot Fusion เป็นระบบออร์เคสตร้าเรเควสต์ด้วยโมเดลหลากหลายค่ายจาก GitHub | ทำคะแนนนำใน Coding Agent Index ด้วยต้นทุนที่ถูกกว่า Claude Opus 5.5 ถึงสามเท่า | นำไปใช้เป็นแนวทางเลือกใช้ Multi-model routing เพื่อลดต้นทุนงานพัฒนาซอฟต์แวร์",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lNkxkX2dRRTRpQy11RURGRXZiRzJLSkN3cVNCSHY3c1Nwa2k5c21TU2Z4ckd1SU1MamhUa0RkQzdXelRnWXN1SjlJeG0yNWFxSXB1RFgtQzUzQ1hHZy00UWlVN19DSWM?oc=5",
+    "deep_dive_th": {
+      "highlights": "GitHub Copilot Fusion เปลี่ยนจากการใช้โมเดลเดี่ยวเป็นสถาปัตยกรรม multi-model orchestration ที่เลือกและกระจายเรเควสต์ไปยังโมเดลหลายค่ายตามลักษณะงาน ความซับซ้อน และต้นทุน โดยทำ Coding Agent Index ได้คะแนนนำ 60 และอ้างต้นทุนถูกกว่า Claude Opus 5.5 ถึงสามเท่า จุดเปลี่ยนสำคัญคือการยก routing และ orchestration ขึ้นมาเป็นชั้นหลักของระบบ coding agent แทนการพึ่งพาโมเดลใดโมเดลหนึ่งเพียงอย่างเดียว",
+      "pros_cons": "ข้อดีคือลดต้นทุน ลด vendor lock-in และเพิ่มความยืดหยุ่นให้แต่ละงานผ่านโมเดลที่เหมาะสม ข้อจำกัดคือคะแนน benchmark อาจไม่สะท้อนคุณภาพบน repository จริง อีกทั้งมี latency, ความซับซ้อนในการ debug, rủi ด้านความเป็นส่วนตัว และความไม่คงที่ของ prompt/version จากโมเดลหลายค่าย ก่อนใช้บน Production ควรทดสอบบน codebase ภายใน ติด observability และแผน fallback ที่ชัดเจน",
+      "actionable": "นักพัฒนาและ AI Engineer สามารถลองใช้ multi-model routing กับ use case เช่น การเขียน unit test, refactor ไฟล์ขนาดใหญ่, migration framework และ code review โดยตั้ง policy ให้โมเดลราคาถูกทำงาน boilerplate ส่วนโมเดลแข็งทำงานสถาปัตยกรรมหรือประเด็นความปลอดภัย ควรสร้าง eval harness จาก repository จริงวัด pass@1, latency, token cost และอัตรา rework ก่อนขยายเป็น canary deployment"
+    }
+  },
+  {
     "id": "or_qwen_qwen4-35b-a3b",
     "timestamp": "2026-12-04T02:21:08.000Z",
     "score": 8,
@@ -2157,35 +2197,5 @@
     "title_th": "Gemini Omni 1.1 Flash - โมเดลการสร้างวิดีโอแบบมัลติโมดัล",
     "summary_th": "คืออะไร: เป็นโมเดลการสร้างวิดีโอแบบมัลติโมดัลจาก Google ที่รองรับการแปลงภาพเป็นวิดีโอและข้อความเป็นวิดีโอ | ดีกว่าเดิม: มีคุณภาพการสร้างวิดีโอสูงกว่าและรองรับคลิปยาวถึง 15 วินาที | เอาไปใช้: ใช้ในการสร้างเนื้อหาวิดีโอสำหรับแอปพลิเคชันและโครงการสื่อ",
     "url": "https://openrouter.ai/google/gemini-omni-1.1-flash"
-  },
-  {
-    "id": "hn_50381590",
-    "timestamp": "2026-11-05T17:07:57.000Z",
-    "score": 8,
-    "vendor": "OpenAI",
-    "category": "Model Release",
-    "title_th": "GPT-6 Cyber - โมเดลการป้องกันความปลอดภัยขั้นสูง",
-    "summary_th": "คืออะไร: เป็นโมเดลใหม่จาก OpenAI ที่มุ่งเน้นการป้องกันความเสี่ยงในงานความปลอดภัยไซเบอร์ | ดีกว่าเดิม: มีความยั่งยืนในการทำงานและประสิทธิภาพสูงกว่าเมื่อเทียบกับโมเดลก่อนหน้า | เอาไปใช้: ใช้ในการพัฒนาเอเจนเซอร์ความปลอดภัยไซเบอร์และการวิจัยความปลอดภัย",
-    "url": "https://openai.com/index/introducing-gpt-6-cyber/"
-  },
-  {
-    "id": "hn_50380365",
-    "timestamp": "2026-11-05T15:31:43.000Z",
-    "score": 8,
-    "vendor": "OpenAI",
-    "category": "Model Release",
-    "title_th": "Updated Model Spec - โมเดลที่ปรับปรุงเพื่อความสามารถสูงขึ้น",
-    "summary_th": "คืออะไร: เป็นเอกสารระบุรายละเอียดโมเดลใหม่จาก OpenAI ที่เพิ่มประสิทธิภาพและความสามารถ | ดีกว่าเดิม: มีการปรับปรุงอย่างสำคัญให้โมเดลทำงานได้อย่างเชื่อถือได้มากขึ้น | เอาไปใช้: ใช้เป็นฐานสำหรับการพัฒนาโมเดล AI ต่อไปในงานวิจัยและผลิต",
-    "url": "https://openai.com/index/updated-model-spec/"
-  },
-  {
-    "id": "gn_a32236720314b58f",
-    "timestamp": "2026-11-05T00:31:20.000Z",
-    "score": 7,
-    "vendor": "OpenAI",
-    "category": "Model Release",
-    "title_th": "GPT Image 2.6 ซันเบิร์สท์และแฟลร์เปิดตัวแล้ว วิ่งเร็วขึ้นเกือบสองเท่า",
-    "summary_th": "คืออะไร: โมเดลสร้างภาพเวอร์ชันใหม่จาก OpenAI ประกอบด้วยซันเบิร์สท์และแฟลร์\nดีกว่าเดิมยังไง: ทำงานเร็วขึ้นเกือบสองเท่าจากเวอร์ชัน 2.5 และติดอันดับต้นๆ ใน Text-to-Image Arena\nเอาไปใช้อะไรต่อได้: นำไปประยุกต์ใช้ในแอปด้านสร้างภาพ การ์ตูน และแอนิเมชันได้ทันที",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWTzBfUmlPYzlSaVZDY2xLZEJsZkZpNkdRV3lURDh3OXJQeXNMR0V3NExsVF8tSkNqam5GWXlvWXlEYmp2SklKci04aVVCR1diYlRoVWVUQjBLdw?oc=5"
   }
 ]
