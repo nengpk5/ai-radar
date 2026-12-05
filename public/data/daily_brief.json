@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-04T01:15:24.146Z",
-  "date_th": "4 ธ.ค. 2569",
-  "headline_th": "วันนี้ AI เร่งเครื่องสู่โมเดลมหากาพย์: เสียงเรียลไทม์ โมเดลเปิดขนาดยักษ์ และ Context 4 ล้านโทเคน",
-  "trend_th": "เทรนด์วันนี้คือการแข่งขันเรื่องความสามารถ multimodal เสียงสดและบริบทขนาดมหึมา ทั้งโมเดลปิดและ open-weight เพื่อรองรับเอเจนต์และงานเขียนโค้ดขนาดใหญ่ วิศวกร AI ควรเตรียม pipeline เสียง เครื่องมือประเมินโมเดล และสถาปัตยกรรม context/RAG ให้รับกับขีดความสามารถใหม่",
+  "generated_at": "2026-12-05T08:06:13.334Z",
+  "date_th": "5 ธ.ค. 2569",
+  "headline_th": "วันนี้ AI ผงาดด้วยโมเดลใหม่ระดับท็อปและเครื่องมือจัดการ Agent ที่มุ่งลดต้นทุนเพิ่มประสิทธิภาพนักพัฒนา",
+  "trend_th": "เทรนด์วันนี้คือการผสานรวมโมเดลหลายตัวเพื่อตรวจสอบงานและลดต้นทุน พร้อมทั้งโมเดล Open-weight ขนาดกลางที่รองรับงานควบคุมเครื่องมือและเขียนโค้ดได้ดีขึ้น ทำให้วิศวกรสร้างระบบ Agent ได้เร็วและถูกกว่าเดิม",
   "top_stories": [
     {
-      "title_th": "Google เปิดตัว Gemini 4 Live และ Gemini 4 Live Translate",
-      "why_it_matters": "โมเดลเสียงรุ่นใหม่รองรับบทสนทนาแบบเรียลไทม์และแปลเสียงข้ามภาษากว่า 70 ภาษา พร้อมโหมด Thinking ช่วยให้พัฒนา Voice Assistant ระบบ Call Center และเครื่องมือแปลเสียงคุณภาพสูงได้เร็วขึ้น",
+      "title_th": "Google เปิดตัว Gemini 4 Neon สำหรับสมาชิก Pro และ Ultra",
+      "why_it_matters": "โมเดลใหม่ที่ตอบคำถามเชิงซ้อนได้เร็วและแม่นยำขึ้น เหมาะต่อยอดเป็นระบบผู้ช่วยอัจฉริยะหรือแอปค้นหาข้อมูลระดับองค์กรที่ต้องการข้อมูลสดจากเว็บ",
       "vendor": "Google",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2OS1WLXVmWktyNmp2c2tFWkJtczZaYW9RX2Jxb2RTR1NfalJXZmN0cWRwQk1nbHNCSHJISDIxb1daSmFOSWtMUGNZWjBFSmNFYkE5SFRzTjZqWFU?oc=5"
     },
     {
-      "title_th": "MiniMax เปิดตัว MiniMax M4 โมเดล Multimodal Reasoning ขนาดใหญ่",
-      "why_it_matters": "โมเดล open-weight ระดับเรือธงที่มี 66B active และ 2.74T total parameters เน้นงานเอเจนต์ซับซ้อนและ tool use เหมาะกับการนำไปพัฒนา AI Agent ขั้นสูงหรือระบบเขียนโค้ดอัตโนมัติ",
-      "vendor": "OpenSource",
-      "url": "https://openrouter.ai/minimax/minimax-m4"
+      "title_th": "GitHub Copilot Fusion คว้าแชมป์ Coding Agent Index ด้วยคะแนน 60",
+      "why_it_matters": "แสดงให้เห็นถึงพลังของ Multi-model routing ในการลดต้นทุนงานพัฒนา วิศวกรนำไปปรับใช้เลือกโมเดลตามงานเพื่อสร้าง Coding Agent ที่คุ้มค่ามากขึ้น",
+      "vendor": "Google",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lNkxkX2dRRTRpQy11RURGRXZiRzJLSkN3cVNCSHY3c1Nwa2k5c21TU2Z4ckd1SU1MamhUa0RkQzdXelRnWXN1SjlJeG0yNWFxSXB1RFgtQzUzQ1hHZy00UWlVN19DSWM?oc=5"
     },
     {
-      "title_th": "SubQSavant: LLM ที่รองรับ Context Window 4 ล้าน Token",
-      "why_it_matters": "ความสามารถด้านบริบทขนาดมหึมาช่วยให้วิเคราะห์เอกสารหรืองานโค้ดทั้งชุดได้ในครั้งเดียวโดยไม่ต้องตัดทอน เหมาะนำไปสร้างระบบ RAG หรือวิเคราะห์โค้ดเบสขนาดใหญ่",
+      "title_th": "เปิดตัว Qwen4 35B A3B โมเดล Open-weight มัลติโมดอลจาก Alibaba",
+      "why_it_matters": "โมเดลเปิดน้ำหนักขนาด 35B รองรับงานเขียนโค้ดและ Agent เหมาะสำหรับรันบนระบบของตัวเองเพื่อลดต้นทุนและควบคุมข้อมูลได้อย่างเต็มที่",
       "vendor": "OpenSource",
-      "url": "https://subq.ai/"
+      "url": "https://openrouter.ai/qwen/qwen4-35b-a3b"
     }
   ],
-  "model_used": "baidu/ernie-5.5-flash-preview:free"
+  "model_used": "nvidia/nemotron-3.5-super-vl:free"
 }
