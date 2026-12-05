@@ -1,5 +1,50 @@
 [
   {
+    "id": "hn_50775641",
+    "timestamp": "2026-12-05T17:22:31.000Z",
+    "score": 8,
+    "vendor": "Anthropic",
+    "category": "Research",
+    "title_th": "แถลงการณ์ร่วมระหว่าง Anthropic และ OpenAI เกี่ยวกับความก้าวหน้าด้านวิทยาการเข้ารหัสลับ",
+    "summary_th": "แถลงการณ์สำคัญจากสองค่าย AI ยักษ์ใหญ่เกี่ยวกับความก้าวหน้าด้าน Cryptography | ช่วยให้เข้าใจทิศทางความปลอดภัยและการเข้ารหัสในยุค AI ที่กำลังเปลี่ยนผ่าน | นำไปใช้ประเมินความเสี่ยงและวางแผนความปลอดภัยของระบบ AI และข้อมูลองค์กร",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "deep_dive_th": {
+      "highlights": "จุดเด่นของแถลงการณ์คือการยกประเด็นความปลอดภัยของ AI ไปสู่ระดับ cryptography โดยเน้นการเตรียมรับมือ quantum computing ผ่าน post-quantum cryptography (PQC) และการยืนยันต้นทางของโมเดล/ข้อมูล. จากมุมสถาปัตยกรรม ความเปลี่ยนที่ควรจับตาคือการผสาน hardware-backed key storage, enclave/attestation และ crypto-agility เข้ากับ ML pipeline แทนการเข้ารหัสแบบตายตัว. นี่ไม่ใช่การเปิดตัวสเปกโมเดลใหม่ แต่คือสัญญาณว่า security-by-design จะกลายเป็นส่วนหนึ่งของ AI stack อย่างจริงจัง.",
+      "pros_cons": "ข้อดีคือช่วยให้องค์กรประเมินความเสี่ยงระยะยาวจาก quantum และวางแผน crypto-agility ได้ก่อนเกิดเหตุ รวมถึงลดความเสี่ยงด้านต้นทางและการขโมยข้อมูล. ข้อจำกัดคือแถลงการณ์ระดับนโยบายให้รายละเอียดทางเทคนิคน้อย จึงต้องแปลงเป็นมาตรการ production เอง และการย้าย PQC มี overhead/ความเข้ากันใหม่ของ toolchain ที่ต้องทดสอบ. ควรระวังการพึ่งพา crypto primitives ใหม่ที่ immature และเรื่อง key lifecycle โดยไม่มีแผน migration/rollback.",
+      "actionable": "เริ่มจาก inventory การเข้ารหัส/ลายเซ็นใน AI stack แล้วทดลอง hybrid PQC (เช่น ML-KEM) กับ TLS/mTLS และ key management ใน non-prod. ใช้ข้อมูลจริงใน RAG/agent workflow เพื่อทดสอบ latency, token exposure, และ provenance signatures พร้อมเก็บ telemetry. สร้าง kill-switch และแผน fallback เป็น crypto-agility test ก่อนขยายผลไปยัง production ระบบเก็บข้อมูลอ่อนไหว."
+    }
+  },
+  {
+    "id": "hn_50774578",
+    "timestamp": "2026-12-05T15:38:36.000Z",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Dev Tool",
+    "title_th": "Mistral Vibe: Coding Agent สำหรับจัดการโค้ดเบสขนาดใหญ่",
+    "summary_th": "เครื่องมือ Coding Agent จาก Mistral ที่ออกแบบมาเพื่อรองรับโปรเจกต์โค้ดขนาดใหญ่โดยเฉพาะ | ทำงานได้มีประสิทธิภาพและเข้าใจโครงสร้างซอร์สโค้ดขนาดมหึมาได้ดีกว่าเดิม | นำมาใช้เป็นผู้ช่วย AI ในการรีวิว Refactor หรือพัฒนาโปรเจกต์ซอฟต์แวร์ขนาดใหญ่ของทีม",
+    "url": "https://mistral.ai/products/vibe/",
+    "deep_dive_th": {
+      "highlights": "Mistral Vibe วางตำแหน่งเป็น coding agent สำหรับโค้ดเบสขนาดใหญ่ โดยเน้นการเข้าใจโครงสร้างซอร์สโค้ดที่ซับซ้อนและจัดการ context ระดับ repository ได้ดีขึ้นเมื่อเทียบกับเครื่องมือช่วยเขียนโค้ดทั่วไป จุดเด่นคือการทำงานเชิง agent แบบมีขั้นตอน ตั้งแต่สำรวจโครงสร้าง ไปจนถึงสรุปบริบทและแนะนำการแก้ไข ทำให้เหมาะกับงาน large-scale refactoring และการรีวิวโค้ดข้ามโมดูล",
+      "pros_cons": "ข้อดีคือช่วยลดภาระ onboarding และ impact analysis ในโค้ดเบสใหญ่ รองรับงานเปลี่ยนโครงสร้างโค้ดและตรวจทานต้นเรื่องได้เป็นระบบ ข้อควรระวังคือคุณภาพขึ้นอยู่กับความสะอาดของ repository เอกสาร และ test coverage อย่างมาก ทั้งยังต้องมีมนุษย์ verify ผลลัพธ์ก่อน merge เพื่อลด regression ความเสี่ยงด้านความปลอดภัย และการเปลี่ยนแปลงเกินขอบเขต",
+      "actionable": "เริ่มทดลองในโมดูลขนาดย่อยที่มี test coverage ดี เช่น จัดทำ dependency map อัตโนมัติ สรุป impact analysis ก่อน refactor และสร้าง PR draft พร้อมแผนงานย่อย แนะนำให้ผูก CI กับ static analysis และให้ agent อธิบายเหตุผลการเปลี่ยนแปลงทุกครั้งก่อนนำไปใช้กับโค้ดเบสจริง"
+    }
+  },
+  {
+    "id": "hn_50773105",
+    "timestamp": "2026-12-05T13:06:08.000Z",
+    "score": 8,
+    "vendor": "OpenAI",
+    "category": "Dev Tool",
+    "title_th": "OpenAI เปิดตัว mcpfs: เครื่องมือจัดการระบบไฟล์สำหรับ Model Context Protocol (MCP)",
+    "summary_th": "ไลบรารีใหม่จาก OpenAI สำหรับจัดการ Model Context Protocol (MCP) ในรูปแบบระบบไฟล์ (Filesystem) | ช่วยให้ AI สามารถเข้าถึงและจัดการไฟล์ผ่าน Context Protocol ได้อย่างเป็นระเบียบและปลอดภัยยิ่งขึ้น | นำไปใช้พัฒนา Agent ที่ต้องอ่าน เขียน หรือจัดการไฟล์ในโปรเจกต์ได้อย่างมีประสิทธิภาพ",
+    "url": "https://github.com/openai/mcpfs",
+    "deep_dive_th": {
+      "highlights": "mcpfs วาง MCP เป็น filesystem abstraction ที่ทำให้การอ่าน เขียน และจัดการไฟล์ผ่านข้อกำหนดเดียวกัน แทนการผูก Agent กับการเรียกไฟล์โดยตรงหรือสคริปต์เฉพาะโปรเจกต์ จุดเปลี่ยนสำคัญคือการทำให้บริบทไฟล์เป็นทรัพยากรที่มีระเบียบ ตรวจสอบได้ง่าย และต่อยอดกับเครื่องมือ MCP ตัวอื่นได้ โดยเหมาะกับ Agent ที่อยู่ในโปรเจกต์จริงมากกว่างานแชตทั่วไป",
+      "pros_cons": "ข้อดีคือได้ผิวมาตรฐานสำหรับงานไฟล์ ลดการผูกกับ implementation และอาจทำให้ scope permission ชัดขึ้น แต่ข้อจำกัดสำคัญคือยังไม่แทนระบบความปลอดภัยของ OS การเข้าถึง path ภายนอก และการตรวจสอบระดับ production โดยปริยาย ก่อนใช้จริงควรทดสอบ sandbox ตรวจ path traversal จำกัดสิทธิ์อ่าน/เขียน และมี audit log ครบถ้วน",
+      "actionable": "เริ่มจาก Agent ขนาดเล็กที่อ่านโค้ดใน repo แล้วสร้างสรุปหรือไฟล์รายงานโดยใช้ mcpfs ในคอเทนเนอร์ที่มีสิทธิ์ไฟล์จำกัด ต่อด้วย use case RAG indexing, log triage และ project assistant ที่ต้องอ่านไฟล์หลายประเภท ควรวัด accuracy ของการอ้างอิงไฟล์ latency และ false write rate ก่อนเปิดให้ Agent เขียนไฟล์อัตโนมัติ"
+    }
+  },
+  {
     "id": "hf_Qwen_Qwen4-35B-A3B-FP8",
     "timestamp": "2026-12-03T02:46:44.000Z",
     "score": 8,
@@ -2177,35 +2222,5 @@
     "title_th": "Tencent เปิดตัว Hy4 โมเดล AI โอเพนซอร์สระดับแนวหน้า",
     "summary_th": "คือโมเดล AI แบบโอเพนซอร์สตัวใหม่จาก Tencent ที่ถูกจัดอยู่ในกลุ่มโมเดลชั้นนำของโลก | มาพร้อมประสิทธิภาพสูงและเปิดให้นักพัฒนาใช้งานอย่างอิสระ | สามารถนำไปปรับแต่งหรือใช้เป็นพื้นฐานในการสร้างแอปพลิเคชัน AI ได้ทันที",
     "url": "https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/"
-  },
-  {
-    "id": "gn_cf1fb27303995a35",
-    "timestamp": "2026-11-05T16:54:19.000Z",
-    "score": 6,
-    "vendor": "OpenAI",
-    "category": "Dev Tool",
-    "title_th": "OpenAI เปิดตัว Private Safety Processing ตรวจสอบความปลอดภัย API โดยไม่เก็บข้อมูลผู้ใช้",
-    "summary_th": "คือฟีเจอร์ความปลอดภัยใหม่ที่ให้ OpenAI ตรวจสอบคำขอ API ด้านความปลอดภัยโดยไม่เก็บบันทึกคำถามหรือคำตอบของผู้ใช้ | ข้อมูลยังคงอยู่ในสภาพแวดล้อมของผู้ใช้และถูกตรวจสอบโดยระบบอัตโนมัติ ไม่ใช่บุคลากรของ OpenAI | ช่วยให้นักพัฒนาที่กังวลเรื่องความเป็นส่วนตัวสามารถใช้งาน API ได้อย่างมั่นใจมากขึ้น",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mT3ZjcVdkQjJSRi1lcUQ1Y2RMWEJfeHN3MzlabkZjLVJrV09DYml3cU9hY1BOa1I5NWJncDNNOXhNa3RtYWRlanJJaV9EdUZnLTlNa3RrWmRWZnJ0OW5sag?oc=5"
-  },
-  {
-    "id": "gn_6bc1650b876783bc",
-    "timestamp": "2026-11-05T17:10:05.000Z",
-    "score": 7,
-    "vendor": "Google",
-    "category": "Model Release",
-    "title_th": "Gemini Omni 1.2 Flash โมเดลวิดีโอใหม่จาก Google เร็วขึ้นและต้นทุนต่ำลง",
-    "summary_th": "คือโมเดลสร้างวิดีโอเวอร์ชันอัปเดตจาก Google DeepMind ให้ความสอดคล้องและการควบคุมสร้างสรรค์ที่ดีขึ้น | ราคาถูกลงประมาณ 30% สามารถร่างภาพที่ 360p หรือ 720p ในราคาเริ่มต้น 0.07 ดอลลาร์ต่อวินาที | เหมาะสำหรับนักพัฒนาที่ต้องการสร้างหรือแก้ไขวิดีโอด้วย AI แบบหลายรอบพร้อมต้นทุนที่คุ้มค่า",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DaHBTX0JSTExKWXJ0Y0pWaVJQQ1FXc2FEb3Vyd0tKdFlTeTV5TnJWTjc5NnZhNTM1OFhpa0M1VGxQMFRWYU1FNFlQVG51OVNmREZ1b09hcHJFUDg?oc=5"
-  },
-  {
-    "id": "gn_79124b390d45d414",
-    "timestamp": "2026-11-05T17:21:00.000Z",
-    "score": 7,
-    "vendor": "OpenAI",
-    "category": "Model Release",
-    "title_th": "OpenAI เปิดตัว GPT-6 Cyber โมเดลด้านความมั่นคงปลอดภัยไซเบอร์",
-    "summary_th": "คือโมเดลเฉพาะทางด้านความมั่นคงปลอดภัยที่ออกแบบมาเพื่อค้นหาและยืนยันช่องโหว่ภายในขอบเขตการทดสอบที่ได้รับอนุญาต | สามารถค้นพบช่องโหว่ร้ายแรงที่ยังไม่มีใครรู้จักใน Firefox ได้ถึง 81 รายการ | เหมาะสำหรับวิศวกร AI ที่ทำงานด้านระบบรักษาความปลอดภัยหรือการทดสอบการเจาะระบบอัตโนมัติ",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAySGFwS1pIbU95UGNjMHFySXgyR1VaQ2hNVURvcy1ib09PUGF3cUVVbUItMmNxNDhkZTRvMFF0bjR2cTVEOU8xdDlBTHJvTVJmMzVqaENGc2RicFlSZjNOWVpR?oc=5"
   }
 ]
