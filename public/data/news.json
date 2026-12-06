@@ -1,5 +1,15 @@
 [
   {
+    "id": "hf_google_medgemma-2-26B-A4B-it",
+    "timestamp": "2026-12-01T10:30:53.000Z",
+    "score": 7,
+    "vendor": "Google",
+    "category": "Model Release",
+    "title_th": "เปิดตัวโมเดล MedGemma-2-26B บน Hugging Face สำหรับงานการแพทย์",
+    "summary_th": "โมเดลประมวลผลภาพและข้อความขนาด 26B จาก Google ที่ถูกปรับแต่งเฉพาะทางด้านการแพทย์ | มีความสามารถสูงขึ้นในการวิเคราะห์ข้อมูลสุขภาพและภาพทางการแพทย์ | นำไปพัฒนาแอปพลิเคชันช่วยเหลือแพทย์หรือระบบวินิจฉัยโรคเบื้องต้นได้",
+    "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it"
+  },
+  {
     "id": "hn_50778976",
     "timestamp": "2026-12-05T23:13:03.000Z",
     "score": 8,
@@ -2222,15 +2232,5 @@
     "title_th": "Google เปิดตัว Gemini Omni 1.2 Flash สำหรับนักพัฒนา",
     "summary_th": "โมเดลตระกูล Omni รุ่นใหม่เน้นความเร็วและการประมวลผลแบบ Multimodal | ทำงานได้รวดเร็วและมีประสิทธิภาพสูงขึ้นกว่ารุ่นก่อนหน้า เหมาะกับงาน Real-time | นำไปพัฒนาแอปพลิเคชันเสียงและแชทบอทที่ต้องการตอบสนองทันทีได้ดี",
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/"
-  },
-  {
-    "id": "hn_50393235",
-    "timestamp": "2026-11-06T15:07:47.000Z",
-    "score": 7,
-    "vendor": "Tooling",
-    "category": "Dev Tool",
-    "title_th": "Agentic Identity Broker เครื่องมือจัดการ OAuth Delegation สำหรับ AI Agents",
-    "summary_th": "ระบบจัดการสิทธิ์และยืนยันตัวตนสำหรับ AI Agents ผ่าน OAuth | ช่วยให้ตัวแทน AI สามารถขอสิทธิ์เข้าถึงบริการต่างๆ ได้อย่างปลอดภัยและมีการควบคุมที่ดี | นำไปใช้รักษาความปลอดภัยในสถาปัตยกรรมระบบ Multi-Agent ที่ต้องเข้าถึง API ภายนอก",
-    "url": "https://github.com/zalando-incubator/agentic-identity-broker"
   }
 ]

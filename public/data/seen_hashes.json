@@ -1,4 +1,10 @@
 [
+  "hf_google_medgemma-2-26B-A4B-it",
+  "hn_50783703",
+  "hn_50784182",
+  "hn_50755200",
+  "gn_341001f7f077df59",
+  "gn_f5471c80239e2edc",
   "hn_50778976",
   "hn_50780294",
   "hn_50780803",
@@ -492,11 +498,5 @@
   "gn_77c02075ab174b1b",
   "gn_e54797af8968e48c",
   "gn_20c666fc0a20941e",
-  "hn_50510799",
-  "bsky_bafyreielofo2gr762drjs7qy5fggkmn5vpwzfvvxyqnk35sscjqlzasnae",
-  "bsky_bafyreie5ue23eeupzvuphwv4p2e4lagwr2jtdpt7hxwh7tjfj6p2ulajtu",
-  "gn_e9d6e5e1b58b65e2",
-  "gn_28dd6ffdbb2be430",
-  "gn_19ed805c68dc19ee",
-  "hf_unsloth_Qwen3_8-27B-GGUF"
+  "hn_50510799"
 ]
