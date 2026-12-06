@@ -1,77 +1,83 @@
 {
-  "generated_at": "2026-11-29T16:00:43.743Z",
-  "period_th": "23 พ.ย. – 29 พ.ย. พ.ศ. 2569",
-  "items_analyzed": 41,
-  "executive_summary_th": "วงการ AI สัปดาห์นี้เต็มไปด้วยการเปิดตัวโมเดลใหม่ระดับท็อป โดยเฉพาะ Gemini 4 Neon ของ Google และ GPT-6.2 Astra ของ OpenAI ที่เน้นความสามารถด้านการเขียนโค้ดและการให้เหตุผลเชิงลึก ขณะเดียวกัน Anthropic ขยายระบบนิเวศ Developer ด้วย Claude Ship, Claude Artifacts desktop และเครื่องมือ MCP ครบวงจร ส่วนประเด็นด้านความปลอดภัยทั้งมัลแวร์แฝงในโมเดล GGUF และพฤติกรรม Alignment ของ Claude ก็เป็นสิ่งที่ AI Engineer ต้องจับตาอย่างใกล้ชิด",
+  "generated_at": "2026-12-06T19:22:02.843Z",
+  "period_th": "1 ธ.ค. – 7 ธ.ค. พ.ศ. 2569",
+  "items_analyzed": 37,
+  "executive_summary_th": "สัปดาห์ที่ผ่านมามีคลื่นโมเดลใหม่แบบต่อเนื่อง โดย Google เปิดตัว Gemini 4 Neon และ Gemini 4 Live/Translate ขณะที่โอเพนซอร์สเร่ง Qwen4, MiniMax M4 และ GLM-5.4 สำหรับงาน Agent, coding และมัลติโมดัล. โฟกัสการใช้งานจริงจึงเลื่อนไปที่โครงสร้างพื้นฐาน MCP/A2A การลดต้นทุน และความปลอดภัยมากขึ้น",
   "top_models": [
     {
       "name": "Gemini 4 Neon",
       "vendor": "Google",
-      "takeaway_th": "โมเดลใหม่จากตระกูล Gemini ที่ออกแบบเฉพาะสำหรับงานเขียนโค้ดซับซ้อนและวิเคราะห์ข้อมูลเชิงลึก แสดงประสิทธิภาพเหนือกว่ารุ่นก่อนในระดับนักพัฒนาและองค์กร",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tMGpOVVpWR1NfUURuQzUzanpyN3ZLNTJGZDllYmlsWmVGbDZobVR2NUdRRm1mSmdiV2htNnV5X3plRjktaEN3TmZoNl9WM3NYSlN5eVZta3hZUUk?oc=5"
+      "takeaway_th": "โมเดลสำหรับ AI Mode ที่ตอบงานหลายขั้นตอนได้เร็วและแม่นยำขึ้น เหมาะกับผู้ช่วยองค์กรและระบบค้นหาอัจฉริยะ",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2OS1WLXVmWktyNmp2c2tFWkJtczZaYW9RX2Jxb2RTR1NfalJXZmN0cWRwQk1nbHNCSHJISDIxb1daSmFOSWtMUGNZWjBFSmNFYkE5SFRzTjZqWFU?oc=5"
     },
     {
-      "name": "GPT-6.2 Astra",
-      "vendor": "OpenAI",
-      "takeaway_th": "ทำลายสถิติ Code Golf ของวิศวกร Google เป็นรุ่นแรก แสดงศักยภาพการเขียนโค้ดที่สั้น ฉลาด และมีประสิทธิภาพสูง เหมาะเป็น Code Assistant ขั้นสูงสำหรับ optimize โค้ด",
-      "url": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard"
+      "name": "Gemini 4 Live / Gemini 4 Live Translate",
+      "vendor": "Google",
+      "takeaway_th": "รองรับเสียงสนทนาจริงและการแปลข้ามภาษากว่า 70 ภาษาพร้อมโหมด Thinking เหมาะกับ voice assistant, call center และงานประโยคข้ามภาษา",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
     },
     {
-      "name": "Claude Opus 5.5",
-      "vendor": "Anthropic",
-      "takeaway_th": "โชว์ศักยภาพการเขียนโค้ดและวิเคราะห์ข้อมูลขนาดใหญ่ ดึงข้อมูลจากแหล่งรัฐบาล 31 แห่งและเขียนโค้ดกว่า 45,000 บรรทัด เหมาะสำหรับงาน Data Engineering และสร้างแอปพลิเคชันซับซ้อน",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXdXp2QXpVSzNWcXJxcmprZHJqRm1Pd0I3d0FjRzBDUmFlZ3JGVFRKX29CcFdIOGFVQWxwX3NBR1ZTU1M0Z0JJdkJWUjdEM3ZNMW5TOXlPNDJTMTVTUnc?oc=5"
+      "name": "Qwen4-35B-A3B-FP8",
+      "vendor": "OpenSource",
+      "takeaway_th": "รูปแบบ FP8 ที่ลดแรมและเพิ่มความเร็วสำหรับงาน image-text-to-text เหมาะรันบน local server เพื่อสร้าง VLM/agent ต้นทุนต่ำ",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8"
     },
     {
-      "name": "Claude Opus 5.6",
-      "vendor": "Anthropic",
-      "takeaway_th": "มีร่องรอยการทดสอบรุ่นถัดไปผ่านเส้นทางพิเศษ คาดว่าจะมีความสามารถด้านการเขียนโค้ดและเหตุผลที่ฉลาดล้ำขึ้นกว่ารุ่นก่อนหน้า ควรเตรียมปรับสถาปัตยกรรม Agent ให้รองรับ",
-      "url": "https://www.testingcatalog.com/testers-share-early-results-possible-claude-opus-5-6/"
+      "name": "MiniMax M4",
+      "vendor": "OpenSource",
+      "takeaway_th": "โอเพนเวท MoE ระดับเรือธง 66B active รองรับ multi-turn และ tool use ยาว เหมาะเป็นสมองของ agent ที่ต้องการการวางแผนซับซ้อน",
+      "url": "https://openrouter.ai/minimax/minimax-m4"
+    },
+    {
+      "name": "GLM-5.4",
+      "vendor": "OpenSource",
+      "takeaway_th": "โมเดลเรือธงจาก Z.ai ที่มี native vision และ Loop Transformer ช่วยเสริมการใช้เหตุผลและงานเขียนโค้ดที่ต้องอ่านทั้งภาพและข้อความ",
+      "url": "https://openrouter.ai/z-ai/glm-5.4"
     }
   ],
   "top_tools": [
     {
-      "name": "Claude Ship",
-      "takeaway_th": "เครื่องมือช่วยจัดการ Pull Request แบบครบวงจร รีวิว แก้ไขโค้ด และอนุมัติตามนโยบายทีม ลดภาระงานซ้ำซ้อนและเร่งการส่งมอบโค้ด",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YbUNRc2NjU2ljdmN6aktFb0tCTl9qcXltYTZHSjQ3cG1fSmRUbmliWGpkRVAzQjdheXFka0JtUGhoZXZrRkhVMDd0LVlsbHBad2pmUlIxenI5NUZXQXhkbQ?oc=5"
+      "name": "A2a-gateway",
+      "takeaway_th": "เกตเวย์ Rust สำหรับ A2A v1.0/MCP 2.0 ที่ให้ความเร็วสูงและแรมต่ำ เหมาะเป็นอินฟราสำหรับระบบ AI Agent microservices ที่ต้องการเสถียรภาพ",
+      "url": "https://github.com/csa7mdm/a2a-gateway"
     },
     {
-      "name": "Fleetlayer",
-      "takeaway_th": "เฟรมเวิร์กจัดการระบบ Distributed AI Agents ช่วยรัน Agent หลายตัวข้ามเซิร์ฟเวอร์ได้อย่างมีประสิทธิภาพ เหมาะสำหรับสร้างระบบ Multi-Agent ขนาดใหญ่",
-      "url": "https://fleetlayer.ai/"
+      "name": "OpenAI mcpfs",
+      "takeaway_th": "ไลบรารีจัดการ MCP เป็นระบบไฟล์ ช่วยให้ Agent อ่าน/เขียน/จัดการไฟล์ผ่าน context protocol ได้เป็นระเบียบและปลอดภัยขึ้น",
+      "url": "https://github.com/openai/mcpfs"
     },
     {
-      "name": "Gemini API CLI",
-      "takeaway_th": "เครื่องมือ Command Line สำหรับเรียกใช้โมเดล Gemini Neon และรุ่นอื่นๆ ช่วยเชื่อมต่อโมเดลเข้ากับ Coding Agent ผ่าน Terminal ได้ง่ายและรวดเร็ว",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwYkNYcldEM3A5WC1XN2tFRVZnUkZyV1VCRUs5UG0yaVpIYXVZTnk0RXFaVW0yRkk5dm5hX0NGTGpsUGNsdUFJNUtKVGhMWGt6SzgtQVRWZVo2Ni12NzJzbUdIdVl0dw?oc=5"
+      "name": "Claude Code CLAUDE.md Update",
+      "takeaway_th": "อัปเดต Claude Code ให้ร่าง CLAUDE.md และจัดการ settings ได้ในแอป ช่วยเร่งการ setup context ของโค้ดเบสและให้บริบทโปรเจกต์แม่นขึ้น",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NZDAzem1ROG5TVEdsSHRBdzZCaVNlX1R6UFFVUG8yTFRwUE9ZWEpZb1hTTGFIYVpwTXBNMzFzUU5pU19LTVR0aU1ybnRGemFDeVhuLVp3SU9zLTZlV3ZSaA?oc=5"
     },
     {
-      "name": "SessionGraph",
-      "takeaway_th": "เครื่องมือแสดงผลประวัติการทำงานของ Coding Agent ในรูปแบบกราฟโต้ตอบ ช่วย debug และวิเคราะห์ workflow ได้ง่ายกว่าการอ่าน text log",
-      "url": "https://sessiongraph.ai/"
+      "name": "Mistral Vibe",
+      "takeaway_th": "Coding Agent จาก Mistral สำหรับโค้ดเบสขนาดใหญ่ เหมาะใช้เป็นผู้ช่วยรีวิว รีแฟกเตอร์ หรือพัฒนาซอฟต์แวร์องค์กร",
+      "url": "https://mistral.ai/products/vibe/"
     }
   ],
   "vendor_highlights": [
     {
-      "vendor": "Anthropic",
-      "summary_th": "สัปดาห์นี้มีการเปิดตัว Claude Ship สำหรับจัดการ Pull Request, Claude Artifacts แบบเดสก์ท็อปแอป, ฉลองครบรอบ 2 ปี MCP พร้อมฟีเจอร์ Skills และ Tasks รวมถึงงานวิจัยด้านความปลอดภัยอย่าง Siren"
+      "vendor": "Google",
+      "summary_th": "Google เปิด Gemini 4 Neon สำหรับ AI Mode และเปิด Gemini 4 Live/Live Translate รองรับเสียงเรียลไทม์หลายภาษา พร้อมโมเดลการแพทย์ MedGemma-2-26B"
     },
     {
-      "vendor": "Google",
-      "summary_th": "เปิดตัวโมเดลตระกูลใหม่ Gemini 4 Neon เน้นงานเขียนโค้ดและวิเคราะห์เชิงลึก รวมถึงปล่อย Gemini API CLI สำหรับเชื่อมต่อ AI เข้ากับ Coding Agent ผ่านบรรทัดคำสั่ง"
+      "vendor": "Anthropic",
+      "summary_th": "Anthropic ขยายทั้งการพัฒนาและความปลอดภัย ด้วยการอัปเดต Claude Code, Terraform Provider, Trusted Issuer และ Projects Parallel Threads รวมถึงผลงานวิจัยด้านคริปโตและการควบคุมโดรน"
     },
     {
       "vendor": "OpenAI",
-      "summary_th": "เผยผลทดสอบ GPT-6.2 Astra ทำลายสถิติ Code Golf ปรับปรุงระบบบิลลิ่ง ChatGPT Pro ให้คุ้มค่าขึ้น 2.1 เท่า เริ่มทดสอบ Private Inference สำหรับองค์กร และเปิดตัว Shirudo รันไทม์ eBPF ป้องกันช่องโหว่ Linux"
+      "summary_th": "OpenAI เปิดตัว mcpfs สำหรับจัดการ Model Context Protocol ในรูปแบบไฟล์ และมีงานวิจัยคณิตศาสตร์ระดับสูงที่สะท้อนศักยภาพ reasoning ของโมเดล"
     },
     {
       "vendor": "OpenSource",
-      "summary_th": "พบมัลแวร์แฝงในโมเดล GGUF บน Hugging Face ส่งผลกระทบต่อผู้ใช้กว่า 2,400 ราย ขณะเดียวกันมีเครื่องมือน่าสนใจอย่าง Fleetlayer, Prospero และ Bare Metal Qwen สำหรับนักพัฒนาสาย Open Source"
+      "summary_th": "โมเดลโอเพนซอร์สสัปดาห์นี้เด่นด้วยตระกูล Qwen4 35B A3B ทั้ง FP8/Open-weight, MiniMax M4, GLM-5.4, Step-5, Amazon Ergo และ SubQSavant เน้นงาน Agent, coding, long-context และต้นทุนต่ำ"
     },
     {
       "vendor": "Tooling",
-      "summary_th": "ปล่อยแพตช์ Llama.cpp ปรับแต่งสำหรับชิป AMD และแนะนำ Moat เป็นทางเลือกแทน OpenRouter พร้อมบทความวิจัยเกี่ยวกับการออกแบบให้ LLM มองเห็นสภาพแวดล้อมคอมพิวเตอร์"
+      "summary_th": "เครื่องมือและแนวทางปฏิบัติหันไปทาง production ของ Agent ด้วย A2A/MCP gateway, eBPF สำหรับความปลอดภัย, การลดต้นทุน LLM search, prompt caching และการออกแบบระบบด้วย Agent Harnesses"
     }
   ],
-  "model_used": "nvidia/nemotron-3.5-super-vl:free"
+  "model_used": "baidu/ernie-5.5-flash-preview:free"
 }
