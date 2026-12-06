@@ -1,5 +1,40 @@
 [
   {
+    "id": "hn_50785466",
+    "timestamp": "2026-12-06T17:08:35.000Z",
+    "score": 8,
+    "vendor": "Google",
+    "category": "Dev Tool",
+    "title_th": "Gemini API รองรับการอัปเดต System Instructions กลางคันระหว่างสนทนาแล้ว",
+    "summary_th": "ความสามารถใหม่ใน Gemini API ที่ช่วยให้เปลี่ยน System Instructions ได้ระหว่างที่แชทกำลังดำเนินอยู่ | ดีกว่าเดิมเพราะไม่ต้องเริ่มเซสชันใหม่หรือสร้าง Prompt ยาวๆ ซ้ำซ้อน ช่วยให้ควบคุมพฤติกรรม AI แบบไดนามิกได้ง่ายขึ้น | นำไปประยุกต์สร้าง Chatbot ที่ปรับเปลี่ยนบริบทหรือบุคลิกตามสถานการณ์ของผู้ใช้ได้ทันที",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "deep_dive_th": {
+      "highlights": "เปลี่ยนจาก System Instructions ที่ต้องกำหนดตอนแชตเริ่มหรือต่อแต่ละคำขอ มาเป็นค่าที่อัปเดตกลาง session ได้โดยตรง ลดต้นทุนการสร้าง prompt ซ้ำและไม่ต้องรีเซ็ตสถานะบทสนทนา สถาปัตยกรรมจึงเลื่อนเชิง control plane ของ persona/นโยบาย AI เข้ามาใกล้ runtime conversation มากขึ้น",
+      "pros_cons": "ข้อดีคือปรับบุคลิก ขอบเขตงาน หรือนโยบายได้ทันทีตามสถานการณ์ ลด boilerplate และรองรับ A/B testing หรือ personalization ตามช่วงสนทนา แต่ต้องระวัง instruction drift, prompt injection ที่อาจเปลี่ยนคำสั่งระบบ และ model อาจยังตอบตามคำสั่งเดิมชั่วครู่ จึงต้องมี default instruction, versioning, audit log และ regression test ก่อน production",
+      "actionable": "เริ่มจาก chatbot ที่มีโหมด เช่น support ปกติ vs escalation เร่งด่วน แล้วอัปเดต System Instruction เมื่อตรวจจับ sentiment/คำถาม หรือไอเดีย AI tutor ที่ปรับระดับความยากและภาษาการสอนกลางบทเรียน เพิ่ม eval suite ทดสอบการเปลี่ยนโหมดซ้ำ การกลับค่า default และภัยคุกคาม prompt injection"
+    }
+  },
+  {
+    "id": "hn_50785564",
+    "timestamp": "2026-12-06T17:20:26.000Z",
+    "score": 6,
+    "vendor": "Tooling",
+    "category": "Dev Tool",
+    "title_th": "Opsh: ผู้ช่วย AI ใน Terminal สำหรับจัดการ Linux Server ผ่าน SSH",
+    "summary_th": "เครื่องมือ AI บน Command Line สำหรับช่วยดูแลและสั่งการ Linux Server ผ่าน SSH | ดีกว่าเดิมเพราะช่วยแปลงคำสั่งภาษาธรรมชาติให้เป็น Shell script ที่ปลอดภัยและรวดเร็ว | นำไปใช้เป็นเครื่องมือทุ่นแรงในการOps, ตรวจสอบ Log และแก้ปัญหา Server เบื้องต้นได้สะดวกขึ้น",
+    "url": "https://opsh.dev/"
+  },
+  {
+    "id": "bsky_bafyreiavh3xpnytk6ohrpybyx75yn6szihd4qbrnxubbwyac7x5wz53izq",
+    "timestamp": "2026-12-06T21:58:32.219Z",
+    "score": 7,
+    "vendor": "OpenSource",
+    "category": "Dev Tool",
+    "title_th": "Datasette Apps เปิดตัวฟีเจอร์สร้างเว็บแอปพลิเคชันด้วย AI คล้าย Claude Artifacts",
+    "summary_th": "เครื่องมือสร้างแอป HTML-JS ภายใน Datasette ที่ทำงานร่วมกับ AI เพื่อ query ข้อมูลมาแสดงผลได้ทันที | ดีกว่าเดิมเพราะช่วยให้เห็นภาพข้อมูลและสร้างแดชบอร์ดเฉพาะกิจจากฐานข้อมูลได้รวดเร็วโดยไม่ต้องเขียนโค้ดเองทั้งหมด | นำไปใช้ทำ Data Exploration และสร้าง Internal Dashboard แบบอินเทอร์แอกทีฟได้อย่างรวดเร็ว",
+    "url": "https://bsky.app/profile/simonwillison.net/post/3n3zsuwm4fs2j"
+  },
+  {
     "id": "hf_google_medgemma-2-26B-A4B-it",
     "timestamp": "2026-12-01T10:30:53.000Z",
     "score": 7,
@@ -2202,35 +2237,5 @@
     "title_th": "Anthropic เผยแพร่ระบบความจำ Claude ที่จำลองการนอนฝันเพื่อจัดระเบียบข้อมูล",
     "summary_th": "คือบทความวิศวกรรมจาก Anthropic เกี่ยวกับระบบหน่วยความจำที่ให้ Claude \"ฝัน\" เพื่อจัดระเบียบสิ่งที่เรียนรู้ แก้ไขข้อผิดพลาด และดึงข้อมูลได้ดีขึ้น | ดีกว่าเดิมยังไง ช่วยให้โมเดลมีความจำระยะยาวและการเรียนรู้จากประสบการณ์จริงที่มีประสิทธิภาพสูงขึ้น | นำไปประยุกต์ออกแบบระบบ Agent หรือ RAG ที่ต้องการหน่วยความจำขั้นสูงและการเรียนรู้จากประวัติการทำงาน",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZSmNIWUJQYzVFYkQ5X3hUTE16T3pvUUNqZ09EcEVkLUQ2eGRydWFPZkNoRG9VcGRlTkdjc3FrQVFXWFk5bE5xblBRVGgyNXFZS01DLW1zajVERHJtb202Rk9R?oc=5"
-  },
-  {
-    "id": "gn_3f91fd3ea61c6289",
-    "timestamp": "2026-11-06T19:08:57.000Z",
-    "score": 7,
-    "vendor": "OpenSource",
-    "category": "Benchmark",
-    "title_th": "เปิดตัว BioBasicsBench วัดประสิทธิภาพ AI Agent ด้านการวิเคราะห์ห้องปฏิบัติการเปียก",
-    "summary_th": "คือ Benchmark ใหม่ที่พัฒนาขึ้นร่วมกับ Ligo สำหรับทดสอบความสามารถ AI Agent ในงานวิเคราะห์ข้อมูลการทดลองชีววิทยาและออกแบบเอนไซม์ | ดีกว่าเดิมยังไง มีชุดทดสอบจากงานทดลองจริงถึง 100 งาน ช่วยให้วัดผลความแม่นยำของ Agent ในงานวิทยาศาสตร์ได้ชัดเจนขึ้น | นำไปใช้ประเมินและพัฒนา AI Agent สำหรับงานวิจัยด้าน Biotech และห้องปฏิบัติการอัตโนมัติ",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4walprN05lOGczWlNMYTlPOUV1MjNrV2xSNjNIZHVjTHZkV0VNb3JvNVkwUE11cTRDQUd3bC1uRjNWd2JHZGtiMThjOGotR3JmTjR4YUFMZ29QNXM?oc=5"
-  },
-  {
-    "id": "hf_ricursiveAI_Ripple-65B-Preview",
-    "timestamp": "2026-11-04T02:41:21.000Z",
-    "score": 6,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "เปิดตัว Ripple-65B-Preview โมเดลโอเพนซอร์สขนาด 65B บน HuggingFace",
-    "summary_th": "โมเดลภาษาขนาดใหญ่รุ่นพรีวิว 65B ที่กำลังได้รับความนิยมสูงบน HuggingFace | มีขนาดพารามิเตอร์ใหญ่ช่วยให้ความสามารถในการเข้าใจบริบทดีขึ้น | นำไปทดลองรันแบบ Local หรือปรับแต่ง (Fine-tune) สำหรับงานเฉพาะทางได้",
-    "url": "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
-  },
-  {
-    "id": "hn_50392118",
-    "timestamp": "2026-11-06T13:35:27.000Z",
-    "score": 9,
-    "vendor": "Google",
-    "category": "Model Release",
-    "title_th": "Google เปิดตัว Gemini Omni 1.2 Flash สำหรับนักพัฒนา",
-    "summary_th": "โมเดลตระกูล Omni รุ่นใหม่เน้นความเร็วและการประมวลผลแบบ Multimodal | ทำงานได้รวดเร็วและมีประสิทธิภาพสูงขึ้นกว่ารุ่นก่อนหน้า เหมาะกับงาน Real-time | นำไปพัฒนาแอปพลิเคชันเสียงและแชทบอทที่ต้องการตอบสนองทันทีได้ดี",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/"
   }
 ]
