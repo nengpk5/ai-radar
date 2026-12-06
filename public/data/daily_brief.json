@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-05T08:06:13.334Z",
-  "date_th": "5 ธ.ค. 2569",
-  "headline_th": "วันนี้ AI ผงาดด้วยโมเดลใหม่ระดับท็อปและเครื่องมือจัดการ Agent ที่มุ่งลดต้นทุนเพิ่มประสิทธิภาพนักพัฒนา",
-  "trend_th": "เทรนด์วันนี้คือการผสานรวมโมเดลหลายตัวเพื่อตรวจสอบงานและลดต้นทุน พร้อมทั้งโมเดล Open-weight ขนาดกลางที่รองรับงานควบคุมเครื่องมือและเขียนโค้ดได้ดีขึ้น ทำให้วิศวกรสร้างระบบ Agent ได้เร็วและถูกกว่าเดิม",
+  "generated_at": "2026-12-06T07:52:07.720Z",
+  "date_th": "6 ธ.ค. 2569",
+  "headline_th": "OpenAI เปิด mcpfs รองรับไฟล์สำหรับ MCP Mistral จับ Coding Agent โค้ดใหญ่ และยักษ์ AI ร่วมมือด้านเข้ารหัสลับ",
+  "trend_th": "วันนี้เน้นโครงสร้างพื้นฐานสำหรับ AI เอเจนต์และเครื่องมือเขียนโค้ดอัตโนมัติ ขณะที่ความปลอดภัยด้านเข้ารหัสกลายเป็นประเด็นร่วมระหว่างค่าย AI ยักษ์ใหญ่ วิศวกรควรจับตาทั้งประสิทธิภาพและความปลอดภัยของระบบ",
   "top_stories": [
     {
-      "title_th": "Google เปิดตัว Gemini 4 Neon สำหรับสมาชิก Pro และ Ultra",
-      "why_it_matters": "โมเดลใหม่ที่ตอบคำถามเชิงซ้อนได้เร็วและแม่นยำขึ้น เหมาะต่อยอดเป็นระบบผู้ช่วยอัจฉริยะหรือแอปค้นหาข้อมูลระดับองค์กรที่ต้องการข้อมูลสดจากเว็บ",
-      "vendor": "Google",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2OS1WLXVmWktyNmp2c2tFWkJtczZaYW9RX2Jxb2RTR1NfalJXZmN0cWRwQk1nbHNCSHJISDIxb1daSmFOSWtMUGNZWjBFSmNFYkE5SFRzTjZqWFU?oc=5"
+      "title_th": "OpenAI เปิดตัว mcpfs เครื่องมือจัดการระบบไฟล์สำหรับ Model Context Protocol",
+      "why_it_matters": "ช่วยให้เอเจนต์เข้าถึงและจัดการไฟล์ผ่าน MCP ได้อย่างปลอดภัย เหมาะสำหรับสร้างระบบ AI ที่ต้องอ่าน-เขียนไฟล์ในโปรเจกต์จริง",
+      "vendor": "OpenAI",
+      "url": "https://github.com/openai/mcpfs"
     },
     {
-      "title_th": "GitHub Copilot Fusion คว้าแชมป์ Coding Agent Index ด้วยคะแนน 60",
-      "why_it_matters": "แสดงให้เห็นถึงพลังของ Multi-model routing ในการลดต้นทุนงานพัฒนา วิศวกรนำไปปรับใช้เลือกโมเดลตามงานเพื่อสร้าง Coding Agent ที่คุ้มค่ามากขึ้น",
-      "vendor": "Google",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lNkxkX2dRRTRpQy11RURGRXZiRzJLSkN3cVNCSHY3c1Nwa2k5c21TU2Z4ckd1SU1MamhUa0RkQzdXelRnWXN1SjlJeG0yNWFxSXB1RFgtQzUzQ1hHZy00UWlVN19DSWM?oc=5"
-    },
-    {
-      "title_th": "เปิดตัว Qwen4 35B A3B โมเดล Open-weight มัลติโมดอลจาก Alibaba",
-      "why_it_matters": "โมเดลเปิดน้ำหนักขนาด 35B รองรับงานเขียนโค้ดและ Agent เหมาะสำหรับรันบนระบบของตัวเองเพื่อลดต้นทุนและควบคุมข้อมูลได้อย่างเต็มที่",
+      "title_th": "Mistral Vibe Coding Agent รองรับการจัดการโค้ดเบสขนาดใหญ่",
+      "why_it_matters": "ออกแบบมาเพื่อรีวิวและรีฟแทกเตอร์โค้ดในโปรเจกต์ขนาดใหญ่ นำไปใช้เป็นผู้ช่วย AI ในทีมพัฒนาซอฟต์แวร์ได้ทันที",
       "vendor": "OpenSource",
-      "url": "https://openrouter.ai/qwen/qwen4-35b-a3b"
+      "url": "https://mistral.ai/products/vibe/"
+    },
+    {
+      "title_th": "Anthropic และ OpenAI ออกร่วมกันเรื่องความก้าวหน้าด้านเข้ารหัสลับ",
+      "why_it_matters": "ชี้ทิศทางความปลอดภัยในยุค AI ช่วยวิศวกรประเมินความเสี่ยงและวางแผนการเข้ารหัสข้อมูลในระบบ AI องค์กร",
+      "vendor": "Anthropic",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
     }
   ],
   "model_used": "nvidia/nemotron-3.5-super-vl:free"
