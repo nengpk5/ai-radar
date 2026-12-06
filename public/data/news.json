@@ -1,5 +1,45 @@
 [
   {
+    "id": "hn_50778976",
+    "timestamp": "2026-12-05T23:13:03.000Z",
+    "score": 8,
+    "vendor": "Anthropic",
+    "category": "Research",
+    "title_th": "ทดลองให้ Claude ควบคุมโดรนราคา 100 ดอลลาร์ผ่านคำสั่งอัตโนมัติ",
+    "summary_th": "การทดลองนำ Claude มาเชื่อมต่อและสั่งการโดรนจริงผ่านคำสั่งภาษาธรรมชาติ | แสดงให้เห็นถึงศักยภาพของ LLM ในการควบคุมฮาร์ดแวร์ภายนอกและความเข้าใจบริบทเชิงพื้นที่ที่ดีขึ้น | นำไปประยุกต์ใช้กับงาน IoT, ระบบหุ่นยนต์อัตโนมัติ และ Agent ที่ต้องการโต้ตอบกับโลกกายภาพ",
+    "url": "https://oleksgorpynich.com/blog/claude-drone",
+    "deep_dive_th": {
+      "highlights": "การเชื่อม Claude เข้ากับโดรนราคาประมาณ 100 ดอลลาร์ผ่านคำสั่งภาษาธรรมชาติแสดงให้เห็นการเปลี่ยนจาก LLM ที่เน้นข้อความและโค้ด ไปสู่การเรียกใช้ tool/ฟังก์ชันเพื่อสั่งการฮาร์ดแวร์จริง โดยต้องมี closed-loop ระหว่างคำสั่ง สถานะโดรน และข้อมูลเชิงพื้นที่ ความสามารถด้านการเข้าใจบริบทเชิงพื้นที่และการวางแผนการกระทำเป็นจุดที่เปลี่ยนไปชัดจากรุ่นก่อน ซึ่งมักถูกจำกัดอยู่แค่การสร้างสคริปต์หรือคำอธิบาย",
+      "pros_cons": "ข้อดีคือต้นทุนต่ำ ทำให้ทดลอง agentic robotics ได้เร็ว และคำสั่งภาษาธรรมชาติช่วยลดความซับซ้อนในการควบคุมสำหรับงาน IoT หุ่นยนต์อัตโนมัติ และ agent ที่โต้ตอบกับโลกกายภาพ ข้อควรระวังคือ latency ความไม่มีที่ติของการรับรู้และการสั่งการ การขาดการรับประกันความปลอดภัยรูปแบบ 以及 prompt injection หรือคำสั่งผิดพลาดที่อาจทำให้เกิดอุบัติเหตุบนฮาร์ดแวร์จริง ก่อนใช้ Production ควรมี simulation, geofencing, fail-safe, human-in-the-loop และข้อจำกัดขอบเขตการกระทำชัดเจน",
+      "actionable": "เริ่มโดยให้ Claude เรียก drone API ผ่าน function calling ที่มี schema จำกัดคำสั่ง เช่น liftoff, move_to, hover, return_home พร้อมตรวจสอบสถานะและบันทึก telemetry ทุกครั้ง จากนั้นทดสอบในสนามบินในบ้านหรือ simulator ก่อน แล้วค่อยเพิ่มระดับอัตโนมัติแบบมีคนกำกับ แนวทางต่อยอดใช้ได้กับการตรวจสอบสถานที่ การนับพืชผล การจัดส่งของขนาดเล็กในโกดัง และการฝึก vision-language-action agent สำหรับงานอุตสาหกรรม โดยเริ่มจากชุดทดสอบความปลอดภัยและตัวชี้วัด success rate ที่ชัดเจน"
+    }
+  },
+  {
+    "id": "hn_50780294",
+    "timestamp": "2026-12-06T02:30:00.000Z",
+    "score": 7,
+    "vendor": "OpenSource",
+    "category": "Research",
+    "title_th": "Plato's Key เทคนิคช่วยให้ LLM แชร์และเข้าใจ Vector Representation ร่วมกันได้",
+    "summary_th": "งานวิจัยจาก Stanford นำเสนอวิธีการหมุนและปรับสเกลระดับโลกเพื่อให้ LLM ตัวหนึ่งสามารถเข้าใจและใช้เวกเตอร์แทนข้อมูลของโมเดลอื่นได้ | ช่วยให้การผสมผสานความรู้ข้ามโมเดลมีประสิทธิภาพและแม่นยำสูงขึ้นโดยไม่ต้องเทรนใหม่ทั้งหมด | นำไปใช้พัฒนาสถาปัตยกรรมการสื่อสารระหว่างโมเดล AI หลายตัว (Multi-agent representation sharing)",
+    "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
+  },
+  {
+    "id": "hn_50781207",
+    "timestamp": "2026-12-06T05:17:00.000Z",
+    "score": 8,
+    "vendor": "Tooling",
+    "category": "Dev Tool",
+    "title_th": "A2a-gateway เกตเวย์ภาษา Rust สำหรับ A2A v1.0 และ MCP 2.0 ประสิทธิภาพสูง",
+    "summary_th": "เกตเวย์เชื่อมต่อ Agent-to-Agent และ Model Context Protocol เขียนด้วยภาษา Rust ทำความเร็วได้ 973 RPS และใช้แรมเพียง 13.5 MB | ทำงานได้เร็วและประหยัดทรัพยากรมากกว่าเดิมอย่างมาก รองรับสถาปัตยกรรม AI Agent สมัยใหม่ | นำไปใช้เป็น Infrastructure หลักในการสร้างระบบ Microservices สำหรับ AI Agents และ MCP servers ที่ต้องการความเสถียรสูง",
+    "url": "https://github.com/csa7mdm/a2a-gateway",
+    "deep_dive_th": {
+      "highlights": "A2A-gateway เปลี่ยนโครงสร้างจากเกตเวย์ที่ใช้ทรัพยากรสูงเป็นเกตเวย์ Rust สำหรับ A2A v1.0 และ MCP 2.0 ที่เน้น routing/multiplexing ระหว่าง Agent และ MCP server อย่างมีประสิทธิภาพ โดยรายงานความเร็ว 973 RPS และใช้ RAM เพียง 13.5 MB ซึ่งชี้ว่าภาระต่อการเชื่อมต่อถูกลดทอนด้วยความปลอดภัยหน่วยความจำและความสามารถ Concurrent ของ Rust นอกจากนี้ยังออกแบบให้ทำงานเป็น infrastructure สำหรับ Microservices ของ AI Agents ที่เน้นความเสถียรและ latency ต่ำกว่าสถาปัตยกรรมเดิมที่พึ่งพา runtime หนักหรือหลายชั้น proxy มากขึ้น",
+      "pros_cons": "ข้อดีหลักคือประสิทธิภาพสูง ประหยัด RAM เหมาะกับ deployment แบบ sidecar หรือ edge gateway และลดต้นทุนเมื่อต้องรองรับผู้ใช้หลาย Agent หลาย MCP server พร้อมกัน อย่างไรก็ตาม ก่อนขึ้น Production ต้องตรวจสอบ protocol conformance ของ A2A v1.0/MCP 2.0, การรองรับ authentication, authorization, rate limiting, observability, health check และ HA/failover ให้ครบ เพราะเกตเวย์ที่เร็วมากเพียงอย่างเดียวไม่พอต่อระบบที่ต้องการความปลอดภัยและ recoverability ควรทดสอบโหลดจริงและสถานการณ์ข้อผิดพลาดก่อนตัดสินใจใช้เป็น infrastructure หลัก",
+      "actionable": "นักพัฒนาสามารถนำ A2A-gateway ไปวางเป็น ingress/sidecar หน้า MCP server หรือคลัสเตอร์ AI Agent เพื่อรวม routing, auth และ tracing ไว้ที่เดียว แล้วเปรียบเทียบกับ gateway เดิมด้วย k6/vegeta หรือ Locust ในสถานการณ์จริง เช่น tool-calling, streaming, retry และ timeout Use case ที่น่าทดลองคือ MCP server aggregator สำหรับทีมภายใน ระบบ Agent orchestration แบบ event-driven และแพลตฟอร์ม multi-agent ที่ต้องมี rate limiting และ policy enforcement ทำงานเร็วในต้นทาง ก่อนนำไปใช้จริงให้ตั้งค่า observability แบบ Prometheus/OpenTelemetry และ security ตั้งแต่ต้นเพื่อลดความเสี่ยงบน Production"
+    }
+  },
+  {
     "id": "hf_AtomicChat_Qwen4-35B-A3B-Uncensored-GGUF",
     "timestamp": "2026-12-04T06:23:33.000Z",
     "score": 6,
@@ -2192,35 +2232,5 @@
     "title_th": "Agentic Identity Broker เครื่องมือจัดการ OAuth Delegation สำหรับ AI Agents",
     "summary_th": "ระบบจัดการสิทธิ์และยืนยันตัวตนสำหรับ AI Agents ผ่าน OAuth | ช่วยให้ตัวแทน AI สามารถขอสิทธิ์เข้าถึงบริการต่างๆ ได้อย่างปลอดภัยและมีการควบคุมที่ดี | นำไปใช้รักษาความปลอดภัยในสถาปัตยกรรมระบบ Multi-Agent ที่ต้องเข้าถึง API ภายนอก",
     "url": "https://github.com/zalando-incubator/agentic-identity-broker"
-  },
-  {
-    "id": "hn_50389990",
-    "timestamp": "2026-11-06T09:13:30.000Z",
-    "score": 6,
-    "vendor": "Anthropic",
-    "category": "Research",
-    "title_th": "รายงานเจาะลึกการใช้ Claude สำหรับงานวิจัยทางวิทยาศาสตร์จาก Anthropic",
-    "summary_th": "บทความและกรณีศึกษาการนำ Claude ไปประยุกต์ใช้ในงานวิจัยเชิงวิทยาศาสตร์ | ช่วยให้นักวิจัยวิเคราะห์ข้อมูลและสังเคราะห์องค์ความรู้ได้มีประสิทธิภาพขึ้น | นำมาเป็นแนวทางในการออกแบบ Prompt หรือ Workflow สำหรับงานวิจัยและวิเคราะห์ข้อมูลเชิงลึก",
-    "url": "https://www.anthropic.com/research/how-researchers-use-claude"
-  },
-  {
-    "id": "bsky_bafyreigyhofl6tytiejqiofeiblninhtmqwijtae5p3ovewaqypygbwneu",
-    "timestamp": "2026-11-06T04:30:06.957991+00:00",
-    "score": 8,
-    "vendor": "OpenAI",
-    "category": "Model Release",
-    "title_th": "สรุปประเด็นร้อนวงการ AI: OpenAI เปิดตัว GPT-6 Cyber พร้อมเทคโนโลยีอัปเดตโมเดล",
-    "summary_th": "อัปเดตข่าวสารและเครื่องมือ AI ใหม่รวมถึง GPT-6 Cyber จาก OpenAI | ช่วยให้มีความสามารถด้านความปลอดภัยและประสิทธิภาพการประมวลผลสูงขึ้น | นำไปประยุกต์ใช้กับงานระบบความปลอดภัยไซเบอร์และพัฒนาเอเจนต์ขั้นสูงได้",
-    "url": "https://bsky.app/profile/altryne.bsky.social/post/3mzmkclp5522h"
-  },
-  {
-    "id": "gn_64bec8ad64e0dc78",
-    "timestamp": "2026-11-05T17:08:19.000Z",
-    "score": 8,
-    "vendor": "Google",
-    "category": "Model Release",
-    "title_th": "เปิดตัว Gemini Omni 1.2 Flash ประสิทธิภาพสูงขึ้นและคุ้มค่ากว่าเดิม",
-    "summary_th": "โมเดล Multimodal เล็กรุ่นใหม่จาก Google ที่เพิ่มความคุ้มค่าด้านต้นทุน ขยายขีดจำกัดการสร้างวิดีโอเป็น 15 วินาทีพร้อมความต่อเนื่องของฉากที่ดีขึ้น | ดีกว่าเดิมด้วยการประหยัดต้นทุนและปรับปรุงเสียงตัวละครให้สมจริงยิ่งขึ้น | เหมาะสำหรับนำไปพัฒนาแอปพลิเคชันด้านวิดีโอ การตัดต่ออัตโนมัติ และระบบสนทนาเสียงแบบเรียลไทม์",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPSkVZVExtVGJfeHR4dFBVeFZPVkYwRlNTQkZLUlpoeHN0all6WEE2RUdGYnB4UUZ1bnFGVzRZcnBwZFdoek9OakZiSml0d2VIdnNxY3FZWC13S0ExMHc?oc=5"
   }
 ]
