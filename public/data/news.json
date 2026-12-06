@@ -1,5 +1,25 @@
 [
   {
+    "id": "hf_AtomicChat_Qwen4-35B-A3B-Uncensored-GGUF",
+    "timestamp": "2026-12-04T06:23:33.000Z",
+    "score": 6,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "เปิดตัวโมเดลโอเพนซอร์ส AtomicChat Qwen4-35B-A3B-Uncensored รูปแบบ GGUF บน HuggingFace",
+    "summary_th": "เป็นโมเดลภาษาขนาดใหญ่ (LLM) แบบ Uncensored ขนาด 35B ที่ถูกแปลงเป็นไฟล์ GGUF | รันบนฮาร์ดแวร์ท้องถิ่นได้ยืดหยุ่นขึ้นโดยไม่มีการจำกัดเนื้อหาจากระบบกรอง | นำไปใช้พัฒนาแชทบอทส่วนตัวหรือระบบรันภายในองค์กรที่ต้องการอิสระสูง",
+    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
+  },
+  {
+    "id": "bsky_bafyreiggnzv2tee4xio4wsjexdhqsdythhoxd4plin6rtb3iiqg3emzxfu",
+    "timestamp": "2026-12-06T00:07:56.214Z",
+    "score": 5,
+    "vendor": "Tooling",
+    "category": "Dev Tool",
+    "title_th": "แนะนำ Datasette Agent ปลั๊กอิน AI สำหรับช่วยวิเคราะห์และสร้างกราฟจากฐานข้อมูล SQLite",
+    "summary_th": "เป็น AI Assistant ปลั๊กอินสำหรับ Datasette ที่ช่วยวิเคราะห์ข้อมูลใน SQLite และสร้างหรือใส่คำอธิบายกราฟอัตโนมัติ | ช่วยลดเวลาในการเขียนคำสั่ง SQL และสำรวจข้อมูลดิบด้วยภาษามนุษย์ | นำไปประยุกต์ทำระบบ Data Exploration และแดชบอร์ดอัจฉริยะสำหรับนักพัฒนา",
+    "url": "https://bsky.app/profile/simonwillison.net/post/3n3xjnfhork26"
+  },
+  {
     "id": "hn_50775641",
     "timestamp": "2026-12-05T17:22:31.000Z",
     "score": 8,
@@ -2202,25 +2222,5 @@
     "title_th": "เปิดตัว Gemini Omni 1.2 Flash ประสิทธิภาพสูงขึ้นและคุ้มค่ากว่าเดิม",
     "summary_th": "โมเดล Multimodal เล็กรุ่นใหม่จาก Google ที่เพิ่มความคุ้มค่าด้านต้นทุน ขยายขีดจำกัดการสร้างวิดีโอเป็น 15 วินาทีพร้อมความต่อเนื่องของฉากที่ดีขึ้น | ดีกว่าเดิมด้วยการประหยัดต้นทุนและปรับปรุงเสียงตัวละครให้สมจริงยิ่งขึ้น | เหมาะสำหรับนำไปพัฒนาแอปพลิเคชันด้านวิดีโอ การตัดต่ออัตโนมัติ และระบบสนทนาเสียงแบบเรียลไทม์",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPSkVZVExtVGJfeHR4dFBVeFZPVkYwRlNTQkZLUlpoeHN0all6WEE2RUdGYnB4UUZ1bnFGVzRZcnBwZFdoek9OakZiSml0d2VIdnNxY3FZWC13S0ExMHc?oc=5"
-  },
-  {
-    "id": "hf_Lightricks_LTX-2_5",
-    "timestamp": "2026-07-23T07:55:24.000Z",
-    "score": 7,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "Lightricks เปิดตัว LTX-2.5 โมเดลสร้างวิดีโอจากภาพยอดนิยมบน HuggingFace",
-    "summary_th": "คือโมเดล Image-to-Video ที่กำลังมาแรงบน HuggingFace มีผู้กดถูกใจกว่า 10,000 ครั้ง | ให้คุณภาพการสร้างวิดีโอจากภาพที่ดีและเป็นที่จับตามองในชุมชนโอเพนซอร์ส | เหมาะสำหรับนักพัฒนา AI ที่ต้องการทดลองหรือนำไปต่อยอดงานสร้างวิดีโอโดยอัตโนมัติ",
-    "url": "https://huggingface.co/Lightricks/LTX-2.5"
-  },
-  {
-    "id": "hn_50383963",
-    "timestamp": "2026-11-05T20:21:43.000Z",
-    "score": 6,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "Tencent เปิดตัว Hy4 โมเดล AI โอเพนซอร์สระดับแนวหน้า",
-    "summary_th": "คือโมเดล AI แบบโอเพนซอร์สตัวใหม่จาก Tencent ที่ถูกจัดอยู่ในกลุ่มโมเดลชั้นนำของโลก | มาพร้อมประสิทธิภาพสูงและเปิดให้นักพัฒนาใช้งานอย่างอิสระ | สามารถนำไปปรับแต่งหรือใช้เป็นพื้นฐานในการสร้างแอปพลิเคชัน AI ได้ทันที",
-    "url": "https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/"
   }
 ]

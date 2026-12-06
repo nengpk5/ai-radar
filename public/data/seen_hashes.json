@@ -1,4 +1,13 @@
 [
+  "hf_AtomicChat_Qwen4-35B-A3B-Uncensored-GGUF",
+  "hn_50779419",
+  "hn_50777949",
+  "hn_50777628",
+  "hn_50735798",
+  "bsky_bafyreiggnzv2tee4xio4wsjexdhqsdythhoxd4plin6rtb3iiqg3emzxfu",
+  "bsky_bafyreifbvvjlm3gfs6xytktzfhzqdloebsnqseud7gj4pqm7kcqvdpipfa",
+  "gn_49039dca1bb39472",
+  "gn_4b01072fffc3d197",
   "hn_50775641",
   "hn_50774578",
   "hn_50773867",
@@ -489,14 +498,5 @@
   "hn_50506940",
   "bsky_bafyreiayze7243uuntawh6fyuppk66rqhmgnfjvhtuhx2e7itnz2ur2asq",
   "bsky_bafyreien3t3hyc7w5ikt4pvjisk6a2mvbxrgw6nhiasohyraloyt36ya7i",
-  "hf_thinkingmachines_Inkling-2-Small",
-  "hn_50507303",
-  "hn_50507517",
-  "gn_8238dbd8b7f38ad0",
-  "gn_605968ef9ede628f",
-  "hn_50503930",
-  "gn_3e26bfbf4a12959d",
-  "gn_983e3d81d97c3bd1",
-  "bsky_bafyreiejpbkvifnuvf3qb4wzq4xted77myky3t7ycl4ox7f35mwz5fo2c4",
-  "bsky_bafyreig7zy4pqlpjwd5on3hny54iv7dnvsxn225ype72mrpdyrmgi5bawi"
+  "hf_thinkingmachines_Inkling-2-Small"
 ]
