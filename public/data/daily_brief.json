@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-06T07:52:07.720Z",
-  "date_th": "6 ธ.ค. 2569",
-  "headline_th": "OpenAI เปิด mcpfs รองรับไฟล์สำหรับ MCP Mistral จับ Coding Agent โค้ดใหญ่ และยักษ์ AI ร่วมมือด้านเข้ารหัสลับ",
-  "trend_th": "วันนี้เน้นโครงสร้างพื้นฐานสำหรับ AI เอเจนต์และเครื่องมือเขียนโค้ดอัตโนมัติ ขณะที่ความปลอดภัยด้านเข้ารหัสกลายเป็นประเด็นร่วมระหว่างค่าย AI ยักษ์ใหญ่ วิศวกรควรจับตาทั้งประสิทธิภาพและความปลอดภัยของระบบ",
+  "generated_at": "2026-12-07T08:38:22.249Z",
+  "date_th": "7 ธ.ค. 2569",
+  "headline_th": "Gemini เปิดให้แก้ System Instructions กลางสนทนา พร้อมเกตเวย์ AI Agent ประสิทธิภาพสูง และ Claude ควบคุมโดรนจริงได้แล้ว",
+  "trend_th": "เทรนด์วันนี้มุ่งสู่ AI Agent ที่ควบคุมได้แบบไดนามิกทั้งซอฟต์แวร์และฮาร์ดแวร์ พร้อมโปรโตคอล Agent-to-Agent และ MCP ที่เน้นประสิทธิภาพสูงและใช้ทรัพยากรต่ำ",
   "top_stories": [
     {
-      "title_th": "OpenAI เปิดตัว mcpfs เครื่องมือจัดการระบบไฟล์สำหรับ Model Context Protocol",
-      "why_it_matters": "ช่วยให้เอเจนต์เข้าถึงและจัดการไฟล์ผ่าน MCP ได้อย่างปลอดภัย เหมาะสำหรับสร้างระบบ AI ที่ต้องอ่าน-เขียนไฟล์ในโปรเจกต์จริง",
-      "vendor": "OpenAI",
-      "url": "https://github.com/openai/mcpfs"
+      "title_th": "Gemini API อัปเดต System Instructions กลางการสนทนาได้แล้ว",
+      "why_it_matters": "วิศวกรสามารถเปลี่ยนบุคลิกหรือบริบทของ AI ได้ทันทีโดยไม่ต้องรีสตาร์ตเซสชัน เหมาะสำหรับสร้าง Chatbot ที่ปรับตัวตามสถานการณ์ผู้ใช้แบบเรียลไทม์",
+      "vendor": "Google",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
     },
     {
-      "title_th": "Mistral Vibe Coding Agent รองรับการจัดการโค้ดเบสขนาดใหญ่",
-      "why_it_matters": "ออกแบบมาเพื่อรีวิวและรีฟแทกเตอร์โค้ดในโปรเจกต์ขนาดใหญ่ นำไปใช้เป็นผู้ช่วย AI ในทีมพัฒนาซอฟต์แวร์ได้ทันที",
-      "vendor": "OpenSource",
-      "url": "https://mistral.ai/products/vibe/"
+      "title_th": "A2a-gateway เกตเวย์ Rust รองรับ A2A v1.0 และ MCP 2.0 ประสิทธิภาพสูง",
+      "why_it_matters": "ให้โครงสร้างพื้นฐานสำหรับระบบ AI Agent แบบ Microservices ที่เร็วถึง 973 RPS ใช้แรมน้อย เหมาะเป็นเกตเวย์กลางเชื่อมต่อ Agent และ MCP Server ในสภาพแวดล้อมจริง",
+      "vendor": "Tooling",
+      "url": "https://github.com/csa7mdm/a2a-gateway"
     },
     {
-      "title_th": "Anthropic และ OpenAI ออกร่วมกันเรื่องความก้าวหน้าด้านเข้ารหัสลับ",
-      "why_it_matters": "ชี้ทิศทางความปลอดภัยในยุค AI ช่วยวิศวกรประเมินความเสี่ยงและวางแผนการเข้ารหัสข้อมูลในระบบ AI องค์กร",
+      "title_th": "Claude ควบคุมโดรนราคา 100 ดอลลาร์ผ่านคำสั่งภาษาธรรมชาติ",
+      "why_it_matters": "พิสูจน์ศักยภาพ LLM ในการควบคุมฮาร์ดแวร์ภายนอกและเข้าใจบริบทเชิงพื้นที่ ปูทางสู่ Agent ที่โต้ตอบกับโลกกายภาพและงานหุ่นยนต์อัตโนมัติ",
       "vendor": "Anthropic",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+      "url": "https://oleksgorpynich.com/blog/claude-drone"
     }
   ],
   "model_used": "nvidia/nemotron-3.5-super-vl:free"
