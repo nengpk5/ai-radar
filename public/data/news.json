@@ -1,5 +1,35 @@
 [
   {
+    "id": "hn_50792703",
+    "timestamp": "2026-12-07T08:28:33.000Z",
+    "score": 6,
+    "vendor": "DeepSeek",
+    "category": "Dev Tool",
+    "title_th": "DeepSeek v4.1 Flash ทำงานเร็วกว่าบน B200 เมื่อเทียบกับ GB300",
+    "summary_th": "คือโมเดล DeepSeek-v4.1-Flash ที่ปรับแต่งโดย Maxwell ให้รันเร็วกว่าฮาร์ดแวร์ระดับ GB300 เมื่ออยู่บน B200\nดีกว่าเดิมตรงที่ลดเวลาและต้นทุนการสรุปผล (inference) บนฮาร์ดแวร์ที่มีอยู่\nเอาไปใช้เร่งการ deploy โมเดล AI บนระบบเดิมได้ทันที",
+    "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware"
+  },
+  {
+    "id": "gn_d4845cc02e9c3da2",
+    "timestamp": "2026-12-07T11:51:07.000Z",
+    "score": 7,
+    "vendor": "Google",
+    "category": "Dev Tool",
+    "title_th": "Google อัปเดตระบบแคช Gemini ทำให้อัตราการเข้าถึงแคชสูงขึ้น",
+    "summary_th": "คืออัปเดตระบบแคชของ Gemini ทำให้อัตรา hit rate สูงขึ้นกว่า 10% และลด cache misses ลงครึ่งหนึ่ง พร้อมแคชถาวรบน SSD สำหรับ Gemini 4\nดีกว่าเดิมตรงที่ลดต้นทุนและหน่วงเวลาในการเรียกใช้โมเดลซ้ำๆ\nเอาไปใช้ลดค่าใช้จ่าย API และตอบสนองเร็วขึ้นในแอปที่อาศัยแคชเยอะ",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VM2hVTDI0UUlrRmNwSnBVbWlzbFQwZ0U3RjJMbFFyamRiazBUZ2VLY2NMaVlsTTQxc21QdVBuVm4xelA1UkhhRWtIWEUxNi1vSkVvVXpzLWhhc3VUN0VR?oc=5"
+  },
+  {
+    "id": "gn_9e9e6e935565376d",
+    "timestamp": "2026-12-07T12:22:44.000Z",
+    "score": 7,
+    "vendor": "Anthropic",
+    "category": "Dev Tool",
+    "title_th": "Anthropic เปิดตัว Auto model router สำหรับ Claude Enterprise",
+    "summary_th": "คือระบบเลือกโมเดลอัตโนมัติใหม่ที่ให้ Claude ตัดสินใจว่าแต่ละแชทควรใช้โมเดลใด\nดีกว่าเดิมตรงที่ลดการเลือกโมเดลด้วยมือและปรับสมดุลต้นทุนกับประสิทธิภาพได้เอง\nเอาไปใช้จัดการโหลดงานหลายโมเดลในระบบ Claude Enterprise ได้ชาญฉลาดขึ้น",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ORW9TVEZKbElMUU9qMThFMUtMYmdzRVR5a2laSjNfZ0ppTDJSMXotTVVjSU9pSVgwLWRoRHpKLW1leDM5Q3JqaUNkR2M2Z1Zham1ERjJJZ0NOaVp2UFRMb2k2cTdrUQ?oc=5"
+  },
+  {
     "id": "hn_50785466",
     "timestamp": "2026-12-06T17:08:35.000Z",
     "score": 8,
@@ -2207,35 +2237,5 @@
     "title_th": "เจาะลึกองค์ประกอบสำคัญของหน่วยความจำสำหรับ AI Agent จาก Anthropic",
     "summary_th": "บทความวิจัยจาก Anthropic ที่อธิบายโครงสร้างและองค์ประกอบของระบบความจำ (Memory) สำหรับ AI Agent | ช่วยให้เข้าใจวิธีออกแบบหน่วยความจำระยะสั้นและระยะยาว ทำให้ Agent จดจำบริบทได้ดีขึ้น | นำไปประยุกต์ใช้กับการสร้าง Multi-turn Agent ที่ซับซ้อนและต้องการความต่อเนื่องสูง",
     "url": "https://www.anthropic.com/research/components-of-agent-memory"
-  },
-  {
-    "id": "gn_59ce6c6b440d5b71",
-    "timestamp": "2026-11-06T19:58:33.000Z",
-    "score": 8,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "Claude Code รองรับการตั้งค่าสภาพแวดล้อมและบันทึก Session บนคลาวด์อัตโนมัติ",
-    "summary_th": "อัปเดตฟีเจอร์ใหม่ใน Claude Code ที่ช่วยตรวจจับ Dependencies, เครือข่าย และ API Keys แล้วบันทึกสภาพแวดล้อมบนคลาวด์ไว้ใช้ต่อได้ทันที | สะดวกและประหยัดเวลาในการตั้งค่าโปรเจกต์ใหม่บน Pro, Max และ Ultra | นำไปใช้พัฒนาซอฟต์แวร์ผ่าน Cloud Session ได้อย่างรวดเร็วโดยไม่ต้องตั้งค่าซ้ำซ้อน",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CWTRoNVBiTzN4aG1fUDVLRHpXQ0dqT0hmbWRuNF9Oc3N2M04tU3EzWERNeUk4SXp6d2kwV20yMktOeG1KMkdBX1FJWmlFQzk4Y2NDMkctOHczcUNFN1RCZA?oc=5"
-  },
-  {
-    "id": "or_liquid_lfm-3-1_7b",
-    "timestamp": "2026-11-06T23:57:57.000Z",
-    "score": 7,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "เปิดตัว LiquidAI LFM3-1.7B โมเดลจิ๋วขนาด 1.7B พารามิเตอร์ แต่รองรับ Context ยาวถึง 256K",
-    "summary_th": "คือโมเดลภาษาขนาดเล็ก 1.7B พารามิเตอร์ที่ถูกปรับแต่งมาเพื่องงาน Agent, การเรียกใช้งาน Tool และ Structured Outputs โดยเฉพาะ | ดีกว่าเดิมด้วยความสามารถในการคิดวิเคราะห์ก่อนตอบ (Reasoning) และรองรับ Context Window สูงถึง 256K ในขนาดที่กะทัดรัด | นำไปประยุกต์ใช้สร้างระบบ Agent ท้องถิ่น หรือระบบประมวลผลเอกสารขนาดยาวที่ประหยัดต้นทุนได้",
-    "url": "https://openrouter.ai/liquid/lfm-3-1.7b"
-  },
-  {
-    "id": "gn_e6b644b8302deaea",
-    "timestamp": "2026-11-06T21:16:17.000Z",
-    "score": 8,
-    "vendor": "Anthropic",
-    "category": "Research",
-    "title_th": "Anthropic เผยแพร่ระบบความจำ Claude ที่จำลองการนอนฝันเพื่อจัดระเบียบข้อมูล",
-    "summary_th": "คือบทความวิศวกรรมจาก Anthropic เกี่ยวกับระบบหน่วยความจำที่ให้ Claude \"ฝัน\" เพื่อจัดระเบียบสิ่งที่เรียนรู้ แก้ไขข้อผิดพลาด และดึงข้อมูลได้ดีขึ้น | ดีกว่าเดิมยังไง ช่วยให้โมเดลมีความจำระยะยาวและการเรียนรู้จากประสบการณ์จริงที่มีประสิทธิภาพสูงขึ้น | นำไปประยุกต์ออกแบบระบบ Agent หรือ RAG ที่ต้องการหน่วยความจำขั้นสูงและการเรียนรู้จากประวัติการทำงาน",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZSmNIWUJQYzVFYkQ5X3hUTE16T3pvUUNqZ09EcEVkLUQ2eGRydWFPZkNoRG9VcGRlTkdjc3FrQVFXWFk5bE5xblBRVGgyNXFZS01DLW1zajVERHJtb202Rk9R?oc=5"
   }
 ]
