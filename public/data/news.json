@@ -1,5 +1,20 @@
 [
   {
+    "id": "or_qwen_qwen4-35b-a3b_tee",
+    "timestamp": "2026-12-04T02:21:08.000Z",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "เปิดตัว Qwen4 35B A3B โมเดล Open-weight รองรับมัลติโมดัลจาก Alibaba บน OpenRouter",
+    "summary_th": "โมเดล Open-weight ขนาด 35B จากทีม Qwen ที่เก่งด้านการเขียนโค้ด ทำงานร่วมกับ Agent และงานความรู้ระยะยาว | ดีกว่าเดิมด้วยสถาปัตยกรรมระดับเดียวกับ Qwen4 Max แต่ขนาดกะทัดรัดกว่า | นำไปใช้พัฒนา AI Agent หรือระบบช่วยเขียนโค้ดที่รันแบบประหยัดต้นทุนได้",
+    "url": "https://openrouter.ai/qwen/qwen4-35b-a3b:tee",
+    "deep_dive_th": {
+      "highlights": "Qwen4 35B A3B ใช้สถาปัตยกรรมระดับเดียวกับ Qwen4 Max แต่ขนาดกะทัดรัดกว่า โดยมาพร้อมน้ำหนัก 35 พันล้านพารามิเตอร์แบบ Open-weight รองรับมัลติโมดัลและทำงานร่วมกับ Agent ได้อย่างมีประสิทธิภาพ โครงสร้างนี้ช่วยรีดประสิทธิภาพด้านการเขียนโค้ดและงานความรู้ระยะยาวได้ดีกว่ารุ่นก่อนหน้าในขนาดโมเดลที่เล็กลง",
+      "pros_cons": "ข้อดีคือเป็น Open-weight นำไปปรับแต่งและโฮสต์เองได้ ต้นทุนการรันต่ำกว่ามอเดลขนาดใหญ่ และเหมาะกับงาน Agent รวมถึงระบบช่วยเขียนโค้ด ข้อจำกัดคือขนาด 35B ยังต้องการทรัพยากร GPU ค่อนข้างสูง และควรทดสอบความเสถียรของผลลัพธ์ก่อนนำไปใช้บน Production จริง",
+      "actionable": "เริ่มต้นทดลองผ่าน OpenRouter แล้วนำมาต่อยอดเป็น AI Agent ช่วยเขียนโค้ดหรือฐานความรู้ภายในองค์กร วิศวกรสามารถ Fine-tune น้ำหนักเปิดให้เหมาะกับโดเมนเฉพาะ และประเมิน latency กับต้นทุนต่อโทเคนก่อนตัดสินใจ Deploy บนสภาพแวดล้อมจริง"
+    }
+  },
+  {
     "id": "hn_50792703",
     "timestamp": "2026-12-07T08:28:33.000Z",
     "score": 6,
@@ -2227,15 +2242,5 @@
     "title_th": "Apple นำ Xcode เข้าสู่ Claude Code เป็นแพลกอินอย่างเป็นทางการ ติดตั้งในไดเรกทอรี่ปลั๊กอินของ Claude Code",
     "summary_th": "แพลกอินของ Apple ที่รวม Xcode เข้ากับ Claude Code เพื่อให้สามารถพัฒนาแอป iOS ได้ภายในสภาพแวดล้อมเดียว | ดีกว่าเดิมเพราะรวมฟังก์ชัน Build, การเรนเดอร์ SwiftUI preview, และการขับเคลื่อน simulator/อุปกรณ์จริงเข้าด้วยกัน ลดขั้นตอนสลับเครื่องมือ | ใช้งานได้ทันทีสำหรับ AI Engineer ที่พัฒนาแอป iOS โดยใช้ Claude Code เป็นศูนย์กลางกระบวนการ",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qUDVYR2ZBY0VKTWVzMXRsci1hWFVQREN2aG14MmJKQWJNVGxsaXd2SzR4d09jajRwRHFNaTgxcXNBYkxTZ2xYVWprZV9sNXgxTjE5SS1LTW1GeVV0QVJRLXJxT0lodTg?oc=5"
-  },
-  {
-    "id": "hn_50402212",
-    "timestamp": "2026-11-07T06:39:04.000Z",
-    "score": 8,
-    "vendor": "Anthropic",
-    "category": "Research",
-    "title_th": "เจาะลึกองค์ประกอบสำคัญของหน่วยความจำสำหรับ AI Agent จาก Anthropic",
-    "summary_th": "บทความวิจัยจาก Anthropic ที่อธิบายโครงสร้างและองค์ประกอบของระบบความจำ (Memory) สำหรับ AI Agent | ช่วยให้เข้าใจวิธีออกแบบหน่วยความจำระยะสั้นและระยะยาว ทำให้ Agent จดจำบริบทได้ดีขึ้น | นำไปประยุกต์ใช้กับการสร้าง Multi-turn Agent ที่ซับซ้อนและต้องการความต่อเนื่องสูง",
-    "url": "https://www.anthropic.com/research/components-of-agent-memory"
   }
 ]
