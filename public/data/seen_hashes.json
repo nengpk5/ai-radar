@@ -1,4 +1,10 @@
 [
+  "or_amazon_ergo-1_0_tee",
+  "hf_CohereLabs_cohere-transcribe-2_0",
+  "hn_50809692",
+  "gn_c09ffb762a4c9716",
+  "gn_78b7170a29f13271",
+  "gn_f412925c2e5e4c3d",
   "or_qwen_qwen4-35b-a3b_tee",
   "hf_openbmb_MiniCPM5-15B-A2_5B",
   "hf_google_medgemma-2-E4B-it",
@@ -492,11 +498,5 @@
   "hn_50535230",
   "hn_50536468",
   "hn_50535740",
-  "bsky_bafyreifuu2y6jbrukz6i35t5xguralbwc2u3fcm43ge34izmn7thsw2tki",
-  "bsky_bafyreicq5r4ds74tf66xfx22kghvuc6izjozw63w4k4phbxsajy4sde7yq",
-  "bsky_bafyreibmayoqfhno2xw5vuoh7nliisyr6t4iuacpzigo2eeyiy5dvi4fpi",
-  "hf_facebook_sam3",
-  "hn_50533270",
-  "hn_50529612",
-  "bsky_bafyreidorqpxwkjsgo6ty6sz7lsywhpg2whbuzxqrxl3z6bhemdxn6wabi"
+  "bsky_bafyreifuu2y6jbrukz6i35t5xguralbwc2u3fcm43ge34izmn7thsw2tki"
 ]

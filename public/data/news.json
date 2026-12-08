@@ -1,5 +1,20 @@
 [
   {
+    "id": "or_amazon_ergo-1_0_tee",
+    "timestamp": "2026-12-01T17:50:13.000Z",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "Amazon เปิดตัว Ergo-1.0 โมเดล Open-weight สำหรับงาน Agent และ Developer",
+    "summary_th": "คือโมเดล Mixture-of-Experts ขนาด 1.1 ล้านล้านพารามิเตอร์ (55B Active) ที่เน้นงาน Agent และซอฟต์แวร์โดยเฉพาะ | ดีกว่าเดิมด้วยสถาปัตยกรรมเปิดที่ทรงพลัง เหมาะสำหรับงานองค์กรขนาดใหญ่ | นำไป deploy เป็น Self-hosted LLM สำหรับระบบ Automation และ Software Development ขององค์กร",
+    "url": "https://openrouter.ai/amazon/ergo-1.0:tee",
+    "deep_dive_th": {
+      "highlights": "Ergo-1.0 ใช้สถาปัตยกรรม Mixture-of-Experts ขนาด 1.1 ล้านล้านพารามิเตอร์ โดยมี Active Parameters เพียง 55B ช่วยรีดประสิทธิภาพงาน Agent และซอฟต์แวร์ได้สูง ลดภาระการคำนวณเมื่อเทียบกับโมเดล Dense ขนาดเท่ากัน ออกแบบมาเพื่อรองรับระบบองค์กรขนาดใหญ่โดยเฉพาะ",
+      "pros_cons": "ข้อดีหลักคือเป็น Open-weight นำไป Self-hosted เต็มรูปแบบ ควบคุมข้อมูลและความปลอดภัยภายในองค์กรได้เอง ข้อจำกัดคือต้องการทรัพยากรฮาร์ดแวร์ระดับ Enterprise และความชำนาญในการปรับแต่ง Inference จึงจะเสถียรพอสำหรับ Production",
+      "actionable": "เริ่มต้นทดลองใช้เป็น Agent ช่วยเขียนโค้ดหรือผู้ช่วยอัตโนมัติในระบบ CI/CD ภายในองค์กร เหมาะสำหรับสร้าง workflow ซ่อมบำรุงโค้ด ตรวจสอบ Log และจัดการทรัพยากรคลาวด์ แนะนำทดสอบ Deploy บน GPU Cluster ก่อนขยายสู่การใช้งานจริง"
+    }
+  },
+  {
     "id": "or_qwen_qwen4-35b-a3b_tee",
     "timestamp": "2026-12-04T02:21:08.000Z",
     "score": 8,
@@ -2232,15 +2247,5 @@
     "title_th": "ช่องโหว่ใน Claude Code เผยรหัสผ่านบน GitHub สาธารณะ",
     "summary_th": "ฟีเจอร์ 'Don't Ask Again' ของ Claude Code ทำข้อมูลรั่วไหล | เตือนภัยความปลอดภัยสำหรับการใช้ AI coding agents | นำไปใช้ตรวจสอบและตั้งค่าความปลอดภัย ป้องกันการหลุดของ API keys และรหัสผ่าน",
     "url": "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again"
-  },
-  {
-    "id": "gn_61419da2e911e1a9",
-    "timestamp": "2026-11-07T12:24:21.000Z",
-    "score": 7,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "Apple นำ Xcode เข้าสู่ Claude Code เป็นแพลกอินอย่างเป็นทางการ ติดตั้งในไดเรกทอรี่ปลั๊กอินของ Claude Code",
-    "summary_th": "แพลกอินของ Apple ที่รวม Xcode เข้ากับ Claude Code เพื่อให้สามารถพัฒนาแอป iOS ได้ภายในสภาพแวดล้อมเดียว | ดีกว่าเดิมเพราะรวมฟังก์ชัน Build, การเรนเดอร์ SwiftUI preview, และการขับเคลื่อน simulator/อุปกรณ์จริงเข้าด้วยกัน ลดขั้นตอนสลับเครื่องมือ | ใช้งานได้ทันทีสำหรับ AI Engineer ที่พัฒนาแอป iOS โดยใช้ Claude Code เป็นศูนย์กลางกระบวนการ",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qUDVYR2ZBY0VKTWVzMXRsci1hWFVQREN2aG14MmJKQWJNVGxsaXd2SzR4d09jajRwRHFNaTgxcXNBYkxTZ2xYVWprZV9sNXgxTjE5SS1LTW1GeVV0QVJRLXJxT0lodTg?oc=5"
   }
 ]
