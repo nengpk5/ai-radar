@@ -1,5 +1,50 @@
 [
   {
+    "id": "or_google_gemini-nano-banana-3",
+    "timestamp": "2026-12-08T17:02:46.000Z",
+    "score": 8,
+    "vendor": "Google",
+    "category": "Model Release",
+    "title_th": "Google เปิดตัว Nano Banana 3 โมเดลสร้างและแก้ไขภาพรุ่นใหม่ล่าสุด",
+    "summary_th": "โมเดลสร้างและแก้ไขรูปภาพรุ่นใหม่จาก Google ที่รองรับทั้งข้อความและรูปภาพเป็นอินพุต | มีความสามารถในการแก้ไขภาพด้วยความแม่นยำสูงและเพิ่มสไตล์ใหม่ๆ ดีกว่ารุ่นก่อนหน้า | นำไปใช้พัฒนาฟีเจอร์สร้างรูปภาพและแต่งภาพอัตโนมัติในแอปพลิเคชันต่างๆ ได้ทันที",
+    "url": "https://openrouter.ai/google/gemini-nano-banana-3",
+    "deep_dive_th": {
+      "highlights": "โมเดล Nano Banana 3 รองรับ multimodal input ทั้งข้อความและภาพพร้อมกัน ทำให้แก้ไขภาพด้วยคำสั่งภาษาธรรมชาติได้แม่นยำกว่ารุ่นก่อน สถาปัตยกรรมใหม่ช่วยเพิ่มความสอดคล้องของรายละเอียดและสไตล์ในภาพผลลัพธ์ ลด artefact และเร่งเวลาการสรุปผลเมื่อเทียบกับเวอร์ชันก่อนหน้า",
+      "pros_cons": "ข้อดีคือแก้ไขภาพแบบละเอียดสูง รองรับสไตล์หลากหลาย และพร้อมใช้ผ่าน API ทันที อย่างไรก็ตาม ควรระวังเรื่องลิขสิทธิ์ภาพต้นทาง ความสม่ำเสมอของตัวละครหรือข้อความในภาพ และต้นทุนการเรียกใช้ API ในระดับผลิตจำนวนมาก",
+      "actionable": "เริ่มต้นโดยเรียกผ่าน OpenRouter API สร้างฟีเจอร์แต่งภาพอัตโนมัติในแอป เช่น เปลี่ยนพื้นหลัง หรือเพิ่มเอฟเฟกต์ตามคำสั่งผู้ใช้ แนะนำสร้าง pipeline ตรวจสอบคุณภาพภาพก่อนแสดงผล และเก็บ prompt-template ไว้เวอร์ชันควบคุมเพื่อปรับปรุงผลลัพธ์อย่างต่อเนื่อง"
+    }
+  },
+  {
+    "id": "gn_1316569c19e00b37",
+    "timestamp": "2026-12-08T19:04:11.000Z",
+    "score": 8,
+    "vendor": "Anthropic",
+    "category": "Research",
+    "title_th": "Anthropic เผยแพร่บทความวิเคราะห์ Anti-patterns ของ Agent Harness ที่ฉุดประสิทธิภาพ Claude",
+    "summary_th": "บทความวิเคราะห์ข้อผิดพลาดและรูปแบบการออกแบบระบบ Agent (Anti-patterns) ที่มักลดประสิทธิภาพการทำงานของ Claude พร้อมเครื่องมือช่วยตรวจสอบ | ช่วยให้เข้าใจวิธีจูนระบบรับส่งคำสั่งและจัดการ Context ให้ดียิ่งขึ้น | นำไปปรับปรุงโครงสร้าง Agent Framework ของระบบตัวเองให้รันได้มีประสิทธิภาพและแม่นยำขึ้น",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5cGtPdURjSEN0SlljdVRsdzJHdElna2FiQ3FXZTJIc1o4aDJsUXFhUWp0LWo3aTNHS0hpUFZfLUNrWnJKTEt1OElzZmh6eVZ0b1ptUVpwMVpWODVoUGRJTg?oc=5",
+    "deep_dive_th": {
+      "highlights": "บทความวิเคราะห์ Anti-patterns ของ Agent Harness ที่ส่งผลต่อประสิทธิภาพของ Claude โดยเน้นรูปแบบออกแบบระบบ Agent ที่ผิดพลาด. พร้อมเครื่องมือตรวจสอบและจูนระบบรับส่งคำสั่ง รวมถึงการจัดการ Context ให้เหมาะสมยิ่งขึ้น. ช่วยให้นักพัฒนาปรับสถาปัตยกรรม Agent ให้ทันสมัยและลดคอขวดของระบบได้",
+      "pros_cons": "ข้อดีคือช่วยให้นักพัฒนามองเห็นจุดบอดของระบบ Agent และปรับปรุงประสิทธิภาพ Claude ได้อย่างตรงจุด. แต่ข้อจำกัดคือเป็นข้อเสนอแนะเชิงวิเคราะห์ ไม่ใช่เครื่องมืออัตโนมัติ. จึงจำเป็นต้องทดสอบและวัดผลในสภาพแวดล้อม Production ก่อนนำไปใช้จริง",
+      "actionable": "นักพัฒนาสามารถนำกรอบแนวคิดนี้ไปตรวจสอบ Agent Harness ที่ใช้งานอยู่ และปรับระบบจัดการ Context ให้เหมาะสม. เหมาะสำหรับ Use case เช่น การสร้าง Agent สำหรับงานซับซ้อนที่ต้องการความแม่นยำสูง. หรือต่อยอดสร้างเครื่องมือตรวจจับ Anti-patterns อัตโนมัติใน CI/CD pipeline"
+    }
+  },
+  {
+    "id": "gn_2e12aaad7e93ab4d",
+    "timestamp": "2026-12-08T17:50:23.000Z",
+    "score": 8,
+    "vendor": "Anthropic",
+    "category": "Dev Tool",
+    "title_th": "Claude Managed Agents รองรับ Workload Authorization Grants (WAG) ในสถานะ Beta",
+    "summary_th": "มาตรฐานเปิดใหม่ที่ Anthropic ร่วมผลักดัน ช่วยให้ AI Agent สามารถเข้าถึงระบบภายนอกด้วยตัวตน (Identity) ของตัวเองได้อย่างปลอดภัย | ปลอดภัยและยืดหยุ่นกว่าการแชร์ Token แบบเดิมในการเชื่อมต่อระบบ | นำไปใช้สร้างสถาปัตยกรรม Agent ที่ต้องการความปลอดภัยสูงและการตรวจสอบสิทธิ์ระดับองค์กร",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ITVJTVnFDUnZJWS1WT3phVWNRMU9GYXlRSWdvNnpoeFdsQ0NEckJFVVNFcDQ3dkt4dTBlRzZtMlkyQUwxUVFHT1Jac2xaM3lCNERrLTBjaHVza0tSRWJuaA?oc=5",
+    "deep_dive_th": {
+      "highlights": "WAG เป็นมาตรฐานเปิดที่ช่วยให้ Claude Managed Agent ใช้ตัวตนของ workload แทนการแชร์ Token แบบเดิม รองรับการเข้าถึงระบบภายนอกอย่างปลอดภัยโดยไม่ต้องฝัง credential ไว้ใน Agent ออกแบบมาเพื่อแทนที่รูปแบบ authentication รุ่นก่อนที่อ่อนแอต่อการรั่วไหลของคีย์",
+      "pros_cons": "ข้อดีคือปลอดภัยกว่า ยืดหยุ่น และเหมาะกับสถาปัตยกรรมองค์กรที่ต้องการตรวจสอบสิทธิ์ระดับ workload ข้อจำกัดคือยังอยู่ในสถานะ Beta อาจมีการเปลี่ยนแปลง API หรือฟีเจอร์ไม่ครบถ้วน ควรระวังการนำไปใช้บน Production จนกว่าจะมีการเผยแพร่เวอร์ชันเสถียร",
+      "actionable": "เริ่มทดลองในสภาพแวดล้อม development หรือ staging ก่อนเพื่อประเมินการเชื่อมต่อกับระบบ IAM ที่มีอยู่ เหมาะสำหรับสร้าง Agent ที่ต้องเข้าถึงฐานข้อมูล หรือ API ภายนอกด้วยสิทธิ์เฉพาะตัว แนะนำออกแบบให้รองรับการหมุนเวียน credential และบันทึก log การเข้าถึงเพื่อความโปร่งใส"
+    }
+  },
+  {
     "id": "or_amazon_ergo-1_0_tee",
     "timestamp": "2026-12-01T17:50:13.000Z",
     "score": 8,
@@ -2217,35 +2262,5 @@
     "title_th": "ข้อเสนอรูปแบบ Open Agent Memory Format สำหรับจัดการหน่วยความจำของ AI Agent",
     "summary_th": "มาตรฐานกลางในการจัดเก็บและจัดการหน่วยความจำของ AI Agent | ช่วยให้ระบบ Agent สามารถบันทึก ดึงข้อมูล และแชร์ context ข้ามระบบได้ดีขึ้น | นำไปใช้พัฒนาสถาปัตยกรรม Multi-agent ที่ต้องการระบบจัดการ Memory แบบเป็นมาตรฐานเดียวกัน",
     "url": "https://www.lorekit.io/blog/open-agent-memory-format"
-  },
-  {
-    "id": "hn_50410107",
-    "timestamp": "2026-11-08T03:11:48.000Z",
-    "score": 5,
-    "vendor": "Anthropic",
-    "category": "Research",
-    "title_th": "เจาะลึกมุมมองนักพัฒนาที่ย้ายจากการใช้งาน Claude ไปสู่ Pi",
-    "summary_th": "บทความแชร์ประสบการณ์การเปลี่ยนผ่านการใช้งานเครื่องมือ AI จาก Claude มาเป็น Pi | ช่วยให้เห็นข้อดีข้อเสียเปรียบเทียบในมุมมองการทำงานจริง | นำไปประเมินเลือกใช้โมเดลและเครื่องมือให้เหมาะกับงานพัฒนาได้ดีขึ้น",
-    "url": "https://caleb.software/posts/claude-to-pi.html"
-  },
-  {
-    "id": "gn_7e3570634302e73c",
-    "timestamp": "2026-11-07T18:17:43.000Z",
-    "score": 6,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "การประยุกต์ใช้ Claude Code ช่วยออกแบบชิ้นงานเฟอร์นิเจอร์และคำนวณรายการวัสดุ",
-    "summary_th": "การใช้ Claude Code ช่วยออกแบบเฟอร์นิเจอร์ทีละชิ้นพร้อมทำรายการวัสดุ (BOM) เพื่อสั่งซื้อ | ช่วยลดขั้นตอนการทำงานและประหยัดต้นทุนกว่าซื้อแบรนด์สำเร็จรูป | นำไปประยุกต์ใช้สร้างระบบ Agent ช่วยออกแบบทางวิศวกรรมหรือสถาปัตยกรรมเบื้องต้นได้",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnLUhfYWF6aC1uaS1ESjhSRHJtQmNMQUFMemY0NWZyWVZmd0ktU0p2TU91Q2VfbEdKb25ibXVIYmh2OUxSRjlhZnFvZlNhcVMtNGpWVUFCRlh3Q0NwY0E?oc=5"
-  },
-  {
-    "id": "hn_50407882",
-    "timestamp": "2026-11-07T20:45:32.000Z",
-    "score": 8,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "ช่องโหว่ใน Claude Code เผยรหัสผ่านบน GitHub สาธารณะ",
-    "summary_th": "ฟีเจอร์ 'Don't Ask Again' ของ Claude Code ทำข้อมูลรั่วไหล | เตือนภัยความปลอดภัยสำหรับการใช้ AI coding agents | นำไปใช้ตรวจสอบและตั้งค่าความปลอดภัย ป้องกันการหลุดของ API keys และรหัสผ่าน",
-    "url": "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again"
   }
 ]
