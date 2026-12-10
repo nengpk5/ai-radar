@@ -1,5 +1,55 @@
 [
   {
+    "id": "hn_50841026",
+    "timestamp": "2026-12-10T17:17:34.000Z",
+    "score": 8,
+    "vendor": "Google",
+    "category": "Model Release",
+    "title_th": "เปิดตัว Gemini Transcribe 1 โมเดลแปลงเสียงพูดเป็นข้อความรุ่นใหม่จาก Google",
+    "summary_th": "นี่คือโมเดลแปลงเสียงพูดเป็นข้อความ (Transcription) ตัวใหม่ล่าสุดจาก Google | มีความแม่นยำสูงขึ้น รองรับการถอดเสียงที่ซับซ้อนและภาษาหลากหลายได้ดีกว่าเดิม | นำไปประยุกต์ใช้สร้างระบบถอดเสียงประชุม, สรุปบทสนทนา หรือทำ Voice Assistant ได้อย่างมีประสิทธิภาพ",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "deep_dive_th": {
+      "highlights": "โมเดลนี้ถูกสร้างบนสถาปัตยกรรม Gemini แบบ end-to-end neural ที่ปรับให้เหมาะกับงานแปลงเสียงพูดเป็นข้อความโดยเฉพาะ ทำให้จับบริบทเสียงที่ซับซ้อน ลดอัตราคำผิด (WER) และรองรับภาษาหลากหลายได้ดีกว่ารุ่นก่อนหน้า นอกจากนี้ยังรองรับการถอดเสียงแบบเรียลไทม์และแยกผู้พูดได้แม่นยำยิ่งขึ้น",
+      "pros_cons": "ข้อดีคือความแม่นยำสูง รองรับภาษาและสภาพแวดล้อมเสียงที่หลากหลาย พร้อมระบบนิเวศของ Google Cloud ที่ผสานรวมง่าย ข้อจำกัดคืออาจมีต้นทุนการใช้งานสูงเมื่อประมวลผลปริมาณมาก และควรทดสอบความหน่วงก่อนนำไปใช้บน Production จริง",
+      "actionable": "นักพัฒนาสามารถเริ่มทดลองผ่าน Google AI Studio หรือ Vertex AI โดยสร้างระบบถอดเสียงประชุมอัตโนมัติ พร้อมต่อยอดทำสรุปบทสนทนาด้วย LLM แนะนำให้สร้าง pipeline แปลงเสียงเป็นข้อความแล้วส่งเข้าโมเดลภาษาเพื่อดึงข้อมูลสำคัญหรือทำ Voice Assistant ได้ทันที"
+    }
+  },
+  {
+    "id": "hn_50837516",
+    "timestamp": "2026-12-10T12:50:21.000Z",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "Qwen-SVG โมเดลโอเพนซอร์สเฉพาะทางสำหรับการสร้างภาพกราฟิก SVG",
+    "summary_th": "เครื่องมือโอเพนซอร์สจากทีม Qwen สำหรับสร้างโค้ดและไฟล์ภาพ SVG โดยเฉพาะ | ออกแบบมาให้เข้าใจโครงสร้างเวกเตอร์ ทำงานร่วมกับ LLM ได้แม่นยำกว่าการใช้โมเดลทั่วไปวาดภาพ | นำไปใช้สร้างกราฟิกอัตโนมัติ, UI Mockup หรือระบบ Generative Design ผ่านโค้ด SVG",
+    "url": "https://github.com/QwenLM/Qwen-SVG",
+    "deep_dive_th": {
+      "highlights": "Qwen-SVG เป็นโมเดลโอเพนซอร์สเฉพาะทางที่ฝึกมาเพื่อสร้างโค้ด SVG โดยตรง แทนการสร้างภาพพิกเซล เหมาะสำหรับงานเวกเตอร์ที่ต้องการความแม่นยำสูงและแก้ไขได้ โครงสร้างสถาปัตยกรรมออกแบบมาให้เข้าใจแท็กและอะทริบิวต์ SVG ทำงานร่วมกับ LLM ได้แม่นยำกว่าโมเดลสร้างภาพทั่วไป",
+      "pros_cons": "ข้อดีคือไฟล์ SVG ที่ได้ขยายขนาดได้ไม่แตก ลดต้นทุนการเก็บไฟล์ภาพ และนำไปแก้ไขต่อในเครื่องมือกราฟิกได้ง่าย ข้อจำกัดคืออาจยังไม่รองรับเอฟเฟกต์กราฟิกซับซ้อนทั้งหมด และควรตรวจสอบความถูกต้องของโค้ดก่อนนำไปใช้งานจริง",
+      "actionable": "นักพัฒนาสามารถนำมาทดลองสร้างไอคอน UI, โลโก้ หรือแผนภูมิแบบอัตโนมัติผ่าน API แล้วเรนเดอร์บนเว็บได้ทันที ไอเดียต่อยอดคือเชื่อมต่อกับระบบ Generative Design ให้ผู้ใช้ปรับพารามิเตอร์แล้วสร้างกราฟิกเฉพาะบุคคลแบบเรียลไทม์"
+    }
+  },
+  {
+    "id": "hf_ideogram-ai_Ideogram-4_6-dev",
+    "timestamp": "2026-12-01T19:10:20.000Z",
+    "score": 7,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "Ideogram 4.6 dev โมเดล Image-to-Image และสร้างภาพยอดฮิตบน HuggingFace",
+    "summary_th": "โมเดลปัญญาประดิษฐ์สำหรับจัดการและสร้างภาพผ่านกระบวนการ Image-to-Image จาก Ideogram | มีความสามารถในการจัดวางตัวอักษรในภาพและปรับปรุงดีเทลได้ดีขึ้นอย่างก้าวกระโดด | นำไปต่อยอดสร้างงานศิลปะ, แบนเนอร์โฆษณา หรือระบบแต่งภาพอัตโนมัติ",
+    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
+  },
+  {
+    "id": "hn_50840628",
+    "timestamp": "2026-12-10T16:47:56.000Z",
+    "score": 6,
+    "vendor": "OpenSource",
+    "category": "Benchmark",
+    "title_th": "Cekura เฟรมเวิร์กใหม่สำหรับประเมินความฉลาดทางอารมณ์ (EQ) ใน Voice AI",
+    "summary_th": "ชุดเครื่องมือและเบนช์มาร์กสำหรับวัดระดับความฉลาดทางอารมณ์ของระบบปัญญาประดิษฐ์เสียงพูด | ช่วยให้เห็นจุดอ่อนด้านน้ำเสียง, จังหวะ และการตอบสนองเชิงอารมณ์ที่โมเดลทั่วไปมักมองข้าม | นำไปใช้ทดสอบและปรับจูน Voice Bot ให้มีความเป็นมนุษย์และเห็นอกเห็นใจผู้ใช้มากขึ้น",
+    "url": "https://news.ycombinator.com/item?id=50840628"
+  },
+  {
     "id": "hn_50829443",
     "timestamp": "2026-12-09T21:50:25.000Z",
     "score": 6,
@@ -2232,45 +2282,5 @@
     "title_th": "Meta เปิดตัว Muse Ember โมเดลขนาดเล็กเน้นงานเอเจนต์และการเรียกใช้งาน Tool",
     "summary_th": "คือโมเดลขนาดกะทัดรัดและมีประสิทธิภาพสูงจาก Meta ออกแบบมาเพื่อเน้นการทำ Complex Reasoning และงานเอเจนต์โดยเฉพาะ | ดีกว่าเดิมคือประหยัดทรัพยากร เหมาะกับการทำ Tool calls และงานย่อยของ Coding agents ได้อย่างรวดเร็ว | นำไปใช้เป็นสมองกลควบคุมระบบ Agentic workflows และงาน Routing อัตโนมัติ",
     "url": "https://openrouter.ai/meta/muse-ember"
-  },
-  {
-    "id": "hn_50422628",
-    "timestamp": "2026-11-09T08:17:49.000Z",
-    "score": 6,
-    "vendor": "OpenAI",
-    "category": "Dev Tool",
-    "title_th": "ChatGPT Desktop ส่งต่อ SSH agent ไปยังเครื่องระยะไกล",
-    "summary_th": "ฟีเจอร์ของ ChatGPT Desktop ที่ส่งต่อ SSH agent ไปยังเครื่องระยะไกลโดยอัตโนมัติ | ช่วยให้การเชื่อมต่อและสั่งการเซิร์ฟเวอร์ผ่าน AI สะดวกขึ้น แต่ต้องระวังเรื่องความปลอดภัยในการเข้าถึงสิทธิ์ | นำไปใช้จัดการ Dev Environment หรือรีโมทเซิร์ฟเวอร์ผ่าน AI Assistant",
-    "url": "https://news.ycombinator.com/item?id=50422628"
-  },
-  {
-    "id": "gn_ada8a63ddbb48331",
-    "timestamp": "2026-11-08T14:07:40.000Z",
-    "score": 6,
-    "vendor": "DeepSeek",
-    "category": "Dev Tool",
-    "title_th": "DeepSeek เผยความคืบหน้าคอมมูนิตี้ Plugin สำหรับ DeepSeek Harness",
-    "summary_th": "การขยายระบบนิเวศ Plugin บนแพลตฟอร์ม DeepSeek Harness ที่เปิดให้นักพัฒนาต่อยอดความสามารถได้มากขึ้น | ช่วยให้นักพัฒนาปรับแต่ง AI ให้เข้ากับเวิร์กโฟลว์เฉพาะตัวได้ดีขึ้น | นำไปพัฒนาปลั๊กอินเชื่อมต่อเครื่องมือภายในองค์กรเข้ากับ DeepSeek",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXVzVjT195bGkwWHRNWG9nWV83bVlySFFkeXFMNzJ1c2RnM0tZa2txbjZxMjlCcThnX1NEUEY2SkNuTWhubkMzYlR3TDJYSDlMZFFiNDBzSHp3bGh4Ty1FclJWV3RQVEk?oc=5"
-  },
-  {
-    "id": "hf_NousResearch_Arete-27B",
-    "timestamp": "2026-11-06T19:31:28.000Z",
-    "score": 6,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "โมเดลโอเพนซอร์สใหม่ NousResearch/Arete-27B บน Hugging Face",
-    "summary_th": "โมเดลภาษาขนาด 27B ตัวใหม่จาก NousResearch ที่ได้รับความนิยมสูง | มีประสิทธิภาพที่ดีขึ้นในการสร้างข้อความและประมวลผลงานเฉพาะด้าน | นำไป fine-tune หรือปรับใช้รันเป็นโมเดลท้องถิ่นสำหรับงานประมวลผลภาษาธรรมชาติ",
-    "url": "https://huggingface.co/NousResearch/Arete-27B"
-  },
-  {
-    "id": "gn_180239031dfdebed",
-    "timestamp": "2026-11-08T18:10:03.000Z",
-    "score": 7,
-    "vendor": "DeepSeek",
-    "category": "Model Release",
-    "title_th": "DeepSeek เผยตัวเลขการใช้งานโครงสร้างพื้นฐาน AI Agent ที่เติบโตอย่างรวดเร็ว",
-    "summary_th": "รายงานความคืบหน้าและอัตราการใช้งานระบบ AI Agent ของ DeepSeek ที่ท้าทายผู้นำตลาด | แสดงให้เห็นถึงประสิทธิภาพของระบบที่รองรับการใช้งานจริงในสเกลใหญ่ด้วยต้นทุนที่ต่ำลง | นำมาศึกษาแนวทางการสร้างสถาปัตยกรรม Agent และปรับใช้เทคโนโลยีโอเพนซอร์สร่วมด้วย",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUelkydzkzNERWVHd4Q1BTbFJtQ3F5N0JZUEhDbU5qVFdkMHIwNk5QX3lVc1MzS21GeDZNYVZYRGk3ZUo5OEJpR3VmN1FNS01vQU5IMktBWVlVU0JYdnc?oc=5"
   }
 ]
