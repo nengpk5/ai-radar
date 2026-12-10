@@ -1,5 +1,25 @@
 [
   {
+    "id": "hn_50829443",
+    "timestamp": "2026-12-09T21:50:25.000Z",
+    "score": 6,
+    "vendor": "Anthropic",
+    "category": "Dev Tool",
+    "title_th": "Anthropic เปิดตัว Explore หน้าสำหรับแชร์และค้นหา Claude Artifacts",
+    "summary_th": "ฟีเจอร์ใหม่ใน Claude สำหรับค้นหา คัดลอก และสร้าง Artifacts ที่แชร์โดยผู้ใช้คนอื่นได้ง่ายขึ้น | ช่วยให้แชร์แอปพลิเคชันตัวอย่างและเครื่องมือขนาดเล็กได้สะดวก มีหน้า Explore ส่วนตัวสำหรับทีม Enterprise | นำไปประยุกต์ใช้แชร์ Interactive tool หรือ UI components ภายในองค์กรได้อย่างรวดเร็ว",
+    "url": "https://claude.com/resources/articles/explore-artifacts"
+  },
+  {
+    "id": "bsky_bafyreicw2nx6ee7q3uunwcyxydh4x24uspkk2fdtuiqv43d7ixlrdc5u64",
+    "timestamp": "2026-12-10T01:02:55.638Z",
+    "score": 7,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "Qwen 3.5 4B และ Qwen 4 35B-A3B พร้อมรันแบบ Local แล้ว",
+    "summary_th": "โมเดล Open Weights ขนาดเล็กถึงกลางจากตระกูล Qwen ที่รองรับการรันบนเครื่องตัวเองเพื่อทำงานร่วมกับ Datasette Agent | มีความสามารถด้าน SQL และการสร้าง Custom HTML+JS dashboard ได้ดีขึ้นในขนาดที่เล็กลง | นำไปใช้พัฒนา AI Agent ทำงานกับฐานข้อมูลแบบ Local โดยไม่ต้องพึ่งพา Cloud API",
+    "url": "https://bsky.app/profile/simonwillison.net/post/3n4bolfv4jk24"
+  },
+  {
     "id": "bsky_bafyreic7z5c3rf5jl4phzuttdfmpptw66gxyaej6wvkftxohf3haizxhnq",
     "timestamp": "2026-12-09T02:14:45.907Z",
     "score": 6,
@@ -2252,25 +2272,5 @@
     "title_th": "DeepSeek เผยตัวเลขการใช้งานโครงสร้างพื้นฐาน AI Agent ที่เติบโตอย่างรวดเร็ว",
     "summary_th": "รายงานความคืบหน้าและอัตราการใช้งานระบบ AI Agent ของ DeepSeek ที่ท้าทายผู้นำตลาด | แสดงให้เห็นถึงประสิทธิภาพของระบบที่รองรับการใช้งานจริงในสเกลใหญ่ด้วยต้นทุนที่ต่ำลง | นำมาศึกษาแนวทางการสร้างสถาปัตยกรรม Agent และปรับใช้เทคโนโลยีโอเพนซอร์สร่วมด้วย",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUelkydzkzNERWVHd4Q1BTbFJtQ3F5N0JZUEhDbU5qVFdkMHIwNk5QX3lVc1MzS21GeDZNYVZYRGk3ZUo5OEJpR3VmN1FNS01vQU5IMktBWVlVU0JYdnc?oc=5"
-  },
-  {
-    "id": "gn_ea0df59a139519d7",
-    "timestamp": "2026-11-08T14:12:21.000Z",
-    "score": 7,
-    "vendor": "Google",
-    "category": "Model Release",
-    "title_th": "Google ซุ่มพัฒนา Gemini Agent รุ่นถัดไปสำหรับองค์กร",
-    "summary_th": "การพัฒนา Gemini Agent เจเนอเรชันใหม่สำหรับภาคธุรกิจที่กำลังทดสอบภายใน Google | มีความสามารถในการทำงานอัตโนมัติที่ซับซ้อนและเข้าใจบริบทองค์กรได้ดีขึ้น | เตรียมพร้อมนำไปบูรณาการระบบอัตโนมัติและเครื่องมือช่วยทำงานภายในองค์กรเมื่อเปิดให้บริการ",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FRVJiWXBacklramhLTV8zYjcwd0kyam9BckdFTktKSVZyRVp4VGdEc2tRWUJZMWVHTGhYM1dtR2lkMkdfYkNiSzViU0pkN084em9sdDJXUWk5b0FoT0ZnQkpkaGxlZw?oc=5"
-  },
-  {
-    "id": "hn_50415628",
-    "timestamp": "2026-11-08T18:16:07.000Z",
-    "score": 6,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "Goldman Sachs สั่งถอด Claude Code ออกจากการใช้งานของวาณิชธนากรและเทรดเดอร์",
-    "summary_th": "ข่าวการจำกัดการใช้เครื่องมือ Claude Code ภายในองค์กรการเงินใหญ่ | สะท้อนข้อจำกัดด้านความปลอดภัยและการควบคุมข้อมูลองค์กร | AI Engineer ต้องคำนึงถึงนโยบายความปลอดภัยและการปฏิบัติตามกฎระเบียบเมื่อนำ AI มาใช้ในภาคการเงิน",
-    "url": "https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers"
   }
 ]
