@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-09T11:44:22.070Z",
-  "date_th": "9 ธ.ค. 2569",
-  "headline_th": "คลื่นโมเดลโอเพนเวทและโครงสร้างพื้นฐาน Agent กำลังเปลี่ยนโฉมการพัฒนา AI ในปีนี้",
-  "trend_th": "เทรนด์วันนี้มุ่งสู่โมเดล Open-weight ขนาดใหญ่สำหรับ Agent และระบบนิเวศ Agent-to-Agent (A2A) รวมถึงมาตรฐาน MCP ที่ช่วยให้วิศวกรสร้างระบบ AI อัตโนมัติที่ปลอดภัย ขยายตัวได้ และทำงานข้ามโมเดลอย่างมีประสิทธิภาพ",
+  "generated_at": "2026-12-10T14:39:03.967Z",
+  "date_th": "10 ธ.ค. 2569",
+  "headline_th": "โมเดล Open-weight รุ่นใหม่ลงตลาด AI Agent พร้อมอัปเดตเครื่องมือควบคุมระบบกลางการสนทนา",
+  "trend_th": "วิศวกร AI กำลังหันมาใช้โมเดลโอเพนน้ำหนักขนาดใหญ่สำหรับสร้างระบบ Agent พร้อมให้ความสำคัญกับการออกแบบกรอบ Agent ที่ปลอดภัยและปรับพฤติกรรมโมเดลได้แบบไดนามิกระหว่างการสนทนา",
   "top_stories": [
     {
-      "title_th": "Amazon เปิดตัว Ergo-1.0 โมเดล Open-weight สำหรับงาน Agent และ Developer",
-      "why_it_matters": "โมเดล Mixture-of-Experts ขนาด 1.1T พารามิเตอร์ที่เปิดน้ำหนัก ช่วยให้วิศวกร Deploy self-hosted LLM สำหรับระบบ Automation และซอฟต์แวร์องค์กรโดยไม่ต้องพึ่งโมเดลปิดได้ทันที",
+      "title_th": "Amazon เปิดตัว Ergo-1.0 โมเดล Open-weight สำหรับงาน Agent และนักพัฒนา",
+      "why_it_matters": "โมเดล MoE ขนาดใหญ่ที่เน้นงาน Agent โดยเฉพาะ วิศวกรสามารถโฮสต์เองได้เพื่อสร้างระบบอัตโนมัติและเครื่องมือพัฒนาซอฟต์แวร์โดยไม่ต้องพึ่ง API ปิด",
       "vendor": "OpenSource",
       "url": "https://openrouter.ai/amazon/ergo-1.0:tee"
     },
     {
-      "title_th": "Anthropic เผยแพร่บทความวิเคราะห์ Anti-patterns ของ Agent Harness ที่ฉุดประสิทธิภาพ Claude",
-      "why_it_matters": "ช่วยระบุข้อผิดพลาดในการออกแบบ Agent Framework และปรับจูน Context ให้ Claude ทำงานมีประสิทธิภาพและแม่นยำยิ่งขึ้น ลดปัญหาประสิทธิภาพในระบบ Agent จริง",
+      "title_th": "Anthropic เผย Anti-patterns ของ Agent Harness ที่ทำให้ Claude ทำงานช้าลง",
+      "why_it_matters": "ช่วยให้วิศวกรมองหารูปแบบออกแบบที่ผิดพลาดในระบบ Agent และปรับปรุงการจัดการ Context ให้ทำงานแม่นยำและมีประสิทธิภาพยิ่งขึ้น",
       "vendor": "Anthropic",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5cGtPdURjSEN0SlljdVRsdzJHdElna2FiQ3FXZTJIc1o4aDJsUXFhUWp0LWo3aTNHS0hpUFZfLUNrWnJKTEt1OElzZmh6eVZ0b1ptUVpwMVpWODVoUGRJTg?oc=5"
     },
     {
-      "title_th": "A2a-gateway เกตเวย์ภาษา Rust สำหรับ A2A v1.0 และ MCP 2.0 ประสิทธิภาพสูง",
-      "why_it_matters": "เกตเวย์ Rust แรงเร็ว 973 RPS ใช้แรมน้อย รองรับ A2A v1.0 และ MCP 2.0 เหมาะเป็น Infrastructure หลักสำหรับสร้าง Microservices ของ AI Agents และเซิร์ฟเวอร์ MCP ที่ต้องการความเสถียรสูง",
-      "vendor": "Tooling",
-      "url": "https://github.com/csa7mdm/a2a-gateway"
+      "title_th": "Gemini API อัปเดต System Instructions ได้กลางคันระหว่างสนทนาแล้ว",
+      "why_it_matters": "ช่วยให้เปลี่ยนบุคลิกหรือบริบทของ AI ได้ทันทีโดยไม่ต้องเริ่มเซสชันใหม่ เหมาะสำหรับสร้าง Chatbot ที่ปรับตัวตามสถานการณ์ของผู้ใช้ได้ไดนามิก",
+      "vendor": "Google",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
     }
   ],
   "model_used": "nvidia/nemotron-3.5-super-vl:free"
