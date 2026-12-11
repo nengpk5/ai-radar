@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-10T14:39:03.967Z",
-  "date_th": "10 ธ.ค. 2569",
-  "headline_th": "โมเดล Open-weight รุ่นใหม่ลงตลาด AI Agent พร้อมอัปเดตเครื่องมือควบคุมระบบกลางการสนทนา",
-  "trend_th": "วิศวกร AI กำลังหันมาใช้โมเดลโอเพนน้ำหนักขนาดใหญ่สำหรับสร้างระบบ Agent พร้อมให้ความสำคัญกับการออกแบบกรอบ Agent ที่ปลอดภัยและปรับพฤติกรรมโมเดลได้แบบไดนามิกระหว่างการสนทนา",
+  "generated_at": "2026-12-11T15:27:15.814Z",
+  "date_th": "11 ธ.ค. 2569",
+  "headline_th": "GPT-6.2 เขียนโค้ดวิเคราะห์โปรตีน 3D ได้เอง ขณะ Claude Duet และ Qwen-SVG ขยายอาณาเขต AI Agent และ Generative Design",
+  "trend_th": "เทรนด์หลักวันนี้คือโมเดลที่ไม่ใช่แค่ตอบคำถาม แต่เขียนโค้ดและทำงานแบบ Agent เชิงรุกเพื่อแก้ปัญหาเฉพาะทางได้จริง วิศวกรควรจับตาการผสานโมเดลพื้นฐานกับเครื่องมือเฉพาะด้านทั้งแบบปิดและโอเพนซอร์ส",
   "top_stories": [
     {
-      "title_th": "Amazon เปิดตัว Ergo-1.0 โมเดล Open-weight สำหรับงาน Agent และนักพัฒนา",
-      "why_it_matters": "โมเดล MoE ขนาดใหญ่ที่เน้นงาน Agent โดยเฉพาะ วิศวกรสามารถโฮสต์เองได้เพื่อสร้างระบบอัตโนมัติและเครื่องมือพัฒนาซอฟต์แวร์โดยไม่ต้องพึ่ง API ปิด",
-      "vendor": "OpenSource",
-      "url": "https://openrouter.ai/amazon/ergo-1.0:tee"
+      "title_th": "GPT-6.2 Astra เขียนโค้ดวิเคราะห์โครงสร้างโปรตีน 3D ได้เอง",
+      "why_it_matters": "แสดงให้เห็นว่า LLM รุ่นใหม่สามารถเขียนซอฟต์แวร์เฉพาะทางเพื่อเร่งงานวิจัยเชิงคำนวณได้ วิศวกรสามารถนำรูปแบบนี้ไปสร้างเครื่องมือวิเคราะห์ภาพหรือข้อมูลเชิงวิทยาศาสตร์อัตโนมัติได้",
+      "vendor": "OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uSHlMY1AzU1RoN1VUSk9fOWhGTjVYNV9XSlItbGctNEV4VmZ4OUdIUDlscUZnUGwzSkhUQThfZlNpbGU1OElFOVlOQktTQzdNNk13aVpjLUV6dzA?oc=5"
     },
     {
-      "title_th": "Anthropic เผย Anti-patterns ของ Agent Harness ที่ทำให้ Claude ทำงานช้าลง",
-      "why_it_matters": "ช่วยให้วิศวกรมองหารูปแบบออกแบบที่ผิดพลาดในระบบ Agent และปรับปรุงการจัดการ Context ให้ทำงานแม่นยำและมีประสิทธิภาพยิ่งขึ้น",
+      "title_th": "Anthropic เปิดตัว Claude Duet ตัวช่วย Agent เชิงรุกจัดการอีเมลและปฏิทิน",
+      "why_it_matters": "เป็นก้าวสำคัญของ Proactive Agent ที่ทำงานล่วงหน้าโดยไม่ต้องรอคำสั่ง วิศวกรสามารถศึกษาและต่อยอดสร้างระบบจัดการเวิร์กโฟลว์อัตโนมัติในองค์กรได้",
       "vendor": "Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5cGtPdURjSEN0SlljdVRsdzJHdElna2FiQ3FXZTJIc1o4aDJsUXFhUWp0LWo3aTNHS0hpUFZfLUNrWnJKTEt1OElzZmh6eVZ0b1ptUVpwMVpWODVoUGRJTg?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aWnNJN1NzOU5ROW95UjJyMTFOS09jZEUtVGdZYXFLY1prdy1GQ1hxOFhKNU9FNDBtWE90STMyWHBKVVQzUTBBNlR2SFA4WUFBVDlxdjNBNzZGMlF4aXc?oc=5"
     },
     {
-      "title_th": "Gemini API อัปเดต System Instructions ได้กลางคันระหว่างสนทนาแล้ว",
-      "why_it_matters": "ช่วยให้เปลี่ยนบุคลิกหรือบริบทของ AI ได้ทันทีโดยไม่ต้องเริ่มเซสชันใหม่ เหมาะสำหรับสร้าง Chatbot ที่ปรับตัวตามสถานการณ์ของผู้ใช้ได้ไดนามิก",
-      "vendor": "Google",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+      "title_th": "Qwen-SVG โอเพนซอร์สโมเดลสร้างภาพกราฟิก SVG เฉพาะทาง",
+      "why_it_matters": "เปิดทางใหม่ให้สร้างกราฟิกและ UI ผ่านโค้ดเวกเตอร์ด้วย LLM ได้แม่นยำกว่าโมเดลวาดภาพทั่วไป เหมาะสำหรับระบบ Generative Design และเครื่องมือออกแบบอัตโนมัติ",
+      "vendor": "OpenSource",
+      "url": "https://github.com/QwenLM/Qwen-SVG"
     }
   ],
   "model_used": "nvidia/nemotron-3.5-super-vl:free"
