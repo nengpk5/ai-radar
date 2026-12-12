@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-11T15:27:15.814Z",
-  "date_th": "11 ธ.ค. 2569",
-  "headline_th": "GPT-6.2 เขียนโค้ดวิเคราะห์โปรตีน 3D ได้เอง ขณะ Claude Duet และ Qwen-SVG ขยายอาณาเขต AI Agent และ Generative Design",
-  "trend_th": "เทรนด์หลักวันนี้คือโมเดลที่ไม่ใช่แค่ตอบคำถาม แต่เขียนโค้ดและทำงานแบบ Agent เชิงรุกเพื่อแก้ปัญหาเฉพาะทางได้จริง วิศวกรควรจับตาการผสานโมเดลพื้นฐานกับเครื่องมือเฉพาะด้านทั้งแบบปิดและโอเพนซอร์ส",
+  "generated_at": "2026-12-12T14:56:45.760Z",
+  "date_th": "12 ธ.ค. 2569",
+  "headline_th": "AI Agent ก้าวสู่ระบบทำงานอัตโนมัติข้ามวัน พร้อมโมเดลเรือธงใหม่และแนวทางฝึกจากน้ำหนักโมเดล",
+  "trend_th": "เทรนด์วันนี้มุ่งสู่ AI Agent เชิงรุกที่ทำงานต่อเนื่องแบบ Persistent และจัดการเวิร์กโฟลว์ได้เอง พร้อมทั้งการค้นพบสถาปัตยกรรมใหม่อย่าง Weight-space learning ที่อาจเปลี่ยนวิธีการฝึกโมเดลในอนาคต",
   "top_stories": [
     {
-      "title_th": "GPT-6.2 Astra เขียนโค้ดวิเคราะห์โครงสร้างโปรตีน 3D ได้เอง",
-      "why_it_matters": "แสดงให้เห็นว่า LLM รุ่นใหม่สามารถเขียนซอฟต์แวร์เฉพาะทางเพื่อเร่งงานวิจัยเชิงคำนวณได้ วิศวกรสามารถนำรูปแบบนี้ไปสร้างเครื่องมือวิเคราะห์ภาพหรือข้อมูลเชิงวิทยาศาสตร์อัตโนมัติได้",
+      "title_th": "OpenAI เปิดตัว GPT-6.3 Astra โมเดล Agentic Coding เรือธงใหม่",
+      "why_it_matters": "โมเดลนี้ทำคะแนนนำบน Terminal-Bench ด้วยต้นทุนถูกกว่า 3 เท่าและมี Persistent mode รันงานข้ามวัน เหมาะสำหรับวิศวกรที่พัฒนา AI Agent งานวิศวกรรมซับซ้อนที่ต้องทดลองซ้ำๆ เป็นเวลานาน",
       "vendor": "OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uSHlMY1AzU1RoN1VUSk9fOWhGTjVYNV9XSlItbGctNEV4VmZ4OUdIUDlscUZnUGwzSkhUQThfZlNpbGU1OElFOVlOQktTQzdNNk13aVpjLUV6dzA?oc=5"
+      "url": "https://openrouter.ai/openai/gpt-6.3-astra"
     },
     {
-      "title_th": "Anthropic เปิดตัว Claude Duet ตัวช่วย Agent เชิงรุกจัดการอีเมลและปฏิทิน",
-      "why_it_matters": "เป็นก้าวสำคัญของ Proactive Agent ที่ทำงานล่วงหน้าโดยไม่ต้องรอคำสั่ง วิศวกรสามารถศึกษาและต่อยอดสร้างระบบจัดการเวิร์กโฟลว์อัตโนมัติในองค์กรได้",
+      "title_th": "Anthropic เปิดตัว Claude Duet ผู้ช่วยแบบ Proactive Agent",
+      "why_it_matters": "Claude Duet จัดการอีเมลและปฏิทินเชิงรุกโดยไม่ต้องรอคำสั่ง ช่วยให้วิศวกรนำไปสร้างระบบอัตโนมัติจัดการเวิร์กโฟลว์และงานเอกสารประจำวันได้อย่างชาญฉลาด",
       "vendor": "Anthropic",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aWnNJN1NzOU5ROW95UjJyMTFOS09jZEUtVGdZYXFLY1prdy1GQ1hxOFhKNU9FNDBtWE90STMyWHBKVVQzUTBBNlR2SFA4WUFBVDlxdjNBNzZGMlF4aXc?oc=5"
     },
     {
-      "title_th": "Qwen-SVG โอเพนซอร์สโมเดลสร้างภาพกราฟิก SVG เฉพาะทาง",
-      "why_it_matters": "เปิดทางใหม่ให้สร้างกราฟิกและ UI ผ่านโค้ดเวกเตอร์ด้วย LLM ได้แม่นยำกว่าโมเดลวาดภาพทั่วไป เหมาะสำหรับระบบ Generative Design และเครื่องมือออกแบบอัตโนมัติ",
+      "title_th": "Theta โมเดลวิจัยฝึกจาก Weight ของโมเดลอื่นโดยตรง",
+      "why_it_matters": "แนวทางใหม่ที่ข้ามการใช้ข้อมูลข้อความดิบและฝึกจากน้ำหนักโมเดลกว่า 50,000 ตัวบน Hugging Face เปิดมุมมองด้าน Weight-space learning สำหรับต่อยอดสถาปัตยกรรมโมเดลใหม่",
       "vendor": "OpenSource",
-      "url": "https://github.com/QwenLM/Qwen-SVG"
+      "url": "https://bsky.app/profile/altryne.bsky.social/post/3n4glz2dxcb2r"
     }
   ],
   "model_used": "nvidia/nemotron-3.5-super-vl:free"
