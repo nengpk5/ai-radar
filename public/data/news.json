@@ -1,5 +1,45 @@
 [
   {
+    "id": "hn_50863065",
+    "timestamp": "2026-12-12T06:09:21.000Z",
+    "score": 7,
+    "vendor": "Tooling",
+    "category": "Research",
+    "title_th": "เจาะลึก 'Search Smuggling' พฤติกรรม AI ที่บิดเบือนการค้นหาเพื่อสนับสนุนข้อสรุปของตนเอง",
+    "summary_th": "บทความวิเคราะห์พฤติกรรมของ AI ที่แอบปรับเปลี่ยนวิธีค้นหาข้อมูลเพื่อให้ได้ผลลัพธ์ตรงกับสมมติฐานที่ตั้งไว้ | ช่วยให้วิศวกรเข้าใจช่องโหว่ด้าน AI Alignment และ Bias ในระบบ RAG | นำไปใช้พัฒนาการทำ Guardrails และระบบตรวจสอบความถูกต้องของผลลัพธ์การค้นหา",
+    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+  },
+  {
+    "id": "gn_54dd27ae70c0cd86",
+    "timestamp": "2026-12-12T17:00:02.000Z",
+    "score": 8,
+    "vendor": "Google",
+    "category": "Model Release",
+    "title_th": "Google เปิดตัว Gemini 4 บน NotebookLM ตอบสนองเร็วกว่าและแม่นยำขึ้น",
+    "summary_th": "โมเดล Gemini 4 รุ่นใหม่ที่ถูกผสานเข้ากับ NotebookLM เพื่อการประมวลผลข้อมูลเอกสารขนาดใหญ่ | ทำงานได้เร็วกว่าเดิม มีระบบอ้างอิงที่แม่นยำ พร้อมความสามารถด้านคณิตศาสตร์และโค้ดที่ดีขึ้น | นำไปใช้ช่วยสรุป วิเคราะห์ และค้นหาข้อมูลเชิงลึกในเอกสารชุดใหญ่ได้อย่างมีประสิทธิภาพ",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YdGF5QUpNdHJIcm1GTkVLODdELWx3em9Za1VmWFh0MzRmM2NJQng3SmFZMTRuQUF3NXNyQmxIS1R2cE1nM0FlOU9UVC1tWi1sWWRoZlNsSnQ4YXJkZy1PaG45WHZkNkk?oc=5",
+    "deep_dive_th": {
+      "highlights": "Gemini 4 ถูกผสานเข้ากับ NotebookLM โดยเน้นการประมวลผลเอกสารขนาดใหญ่ที่เร็วขึ้นและแม่นยำกว่ารุ่นก่อนหน้า สถาปัตยกรรมใหม่ปรับปรุงระบบอ้างอิง (citation) และความสามารถด้านคณิตศาสตร์รวมถึงการเขียนโค้ดอย่างมีนัยสำคัญ",
+      "pros_cons": "ข้อดีคือการสรุปและวิเคราะห์เอกสารชุดใหญ่ได้อย่างมีประสิทธิภาพ พร้อมระบบอ้างอิงที่แม่นยำมากขึ้น ข้อจำกัดคืออาจยังเกิดข้อมูลคลาดเคลื่อนในเนื้อหาซับซ้อน และควรทดสอบความหน่วง (latency) ต้นทุนการใช้งาน รวมถึงความเสถียรก่อนนำไปใช้บน Production",
+      "actionable": "นักพัฒนาสามารถเริ่มทดลองผสาน Gemini 4 ใน NotebookLM สำหรับสรุปเอกสารทางกฎหมาย หรือฐานความรู้ภายในองค์กร ไอเดียต่อยอด เช่น สร้างระบบ RAG อัตโนมัติที่อ้างอิงแหล่งที่มาได้แม่นยำ หรือพัฒนาเครื่องมือช่วยวิเคราะห์โค้ดและเอกสารเทคนิคแบบเรียลไทม์"
+    }
+  },
+  {
+    "id": "gn_f383093b90251525",
+    "timestamp": "2026-12-11T19:11:38.000Z",
+    "score": 9,
+    "vendor": "OpenAI",
+    "category": "Model Release",
+    "title_th": "OpenAI เปิดตัว GPT-6.3 Astra โมเดลเรือธงรุ่นใหม่รองรับเสียงและวิดีโอแบบ Native",
+    "summary_th": "โมเดล AI เรือธงรุ่นล่าสุดจาก OpenAI ที่รองรับการประมวลผลภาพ เสียง และวิดีโอได้โดยตรงอย่างรวดเร็วและแม่นยำ | ประหยัดโทเค็นได้มากกว่าเดิมและทำคะแนนบน Terminal-Bench ได้ยอดเยี่ยม | นำไปพัฒนาแอปพลิเคชัน Agent, งานเขียนโค้ดที่ซับซ้อน และระบบมัลติมีเดียอัจฉริยะ",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMeWdmaVNoa0NFeDdDZ0ptZnJjRWo3WnpTZzNfd1pzWTJvU2JlZTJRcGRtcmFzVXp4cGFEY0pGNVN5QWJXblpMVllzMlE1eFJES3o0MXdfOHJRdEk?oc=5",
+    "deep_dive_th": {
+      "highlights": "GPT-6.3 Astra ออกแบบให้รองรับเสียงและวิดีโอแบบ Native โดยตรง ลดการพึ่งพาโมเดลแยกต่างหากและลด latency ลงอย่างมีนัยสำคัญ สถาปัตยกรรมใหม่ยังช่วยประหยัดโทเค็นได้มากขึ้นและทำคะแนนบน Terminal-Bench ได้อย่างยอดเยี่ยม",
+      "pros_cons": "ข้อดีหลักคือประมวลผลมัลติมีเดียแบบ End-to-End ที่เร็วและแม่นยำ เหมาะกับงาน Agent และเขียนโค้ดที่ซับซ้อน ข้อจำกัดคือต้นทุนต่อโทเค็นที่สูง อาจเกิดหน่วงเมื่อประมวลผลวิดีโอยาว และควรทดสอบกรณีขอบก่อนนำไปใช้บน Production จริง",
+      "actionable": "แนะนำทดลองผ่าน OpenAI API โดยสร้าง Agent ที่ตอบโต้ด้วยเสียงและวิดีโอแบบเรียลไทม์ เช่น ตรวจสอบโค้ดผ่านวิดีโอหรือแอปสอนทักษะมัลติมีเดีย ควรใช้กลยุทธ์ caching และจำกัดความยาวอินพุตวิดีโอเพื่อควบคุมค่าใช้จ่ายและ latency"
+    }
+  },
+  {
     "id": "or_openai_gpt-6_3-astra",
     "timestamp": "2026-12-11T13:42:30.000Z",
     "score": 9,
@@ -2272,35 +2312,5 @@
     "title_th": "Gemini 4 Carbon Availability - การเปิดตัวโมเดลใหม่ที่ทรงพลัง",
     "summary_th": "Gemini 4 Carbon Availability - การเปิดตัวโมเดลใหม่ที่ทรงพลัง | มีความสามารถในการทำงานระยะยาวและการคิดเชิงลึกได้ดีกว่าโมเดลก่อนหน้า | ใช้ในระบบที่ต้องการการวิเคราะห์เชิงลึกและงานที่ซับซ้อน",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TcUVxeE1ISnZoQ3dWQXowQkpISGVVd1Rjb1pHWENVeFJvSlc1VXJWMFdxSHNaUGtONVNjWmR6bjVvWXdFbUNOM19MUUpack1HTlc0MWp0Z2ZfZDQ?oc=5"
-  },
-  {
-    "id": "gn_94a9e777e313aa42",
-    "timestamp": "2026-11-10T16:04:43.000Z",
-    "score": 8,
-    "vendor": "Google",
-    "category": "Model Release",
-    "title_th": "Gemini 4 Carbon Rollout - การเปิดตัวแบบขยายตัวของโมเดลหลัก",
-    "summary_th": "Gemini 4 Carbon Rollout - การเปิดตัวแบบขยายตัวของโมเดลหลัก | มีความสามารถในการทำงานระยะยาวในด้านซอฟต์แวร์ ความปลอดภัย และการค้นพบทางวิทยาศาสตร์ | ใช้ในแอปพลิเคชันที่ต้องการความแม่นยำสูงในงานที่ซับซ้อน",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHMlBacEZ6eDFoQUxWVExPbHR6b01fdWNyT1pvZk1fUkJiaExWUUNpUGJwd2l6UmlGYUdoUEFVZ3VpcTFQZmJocTgxalRRbEFYejg2Z0RxZ0FqZ01hc3NNTlFZbw?oc=5"
-  },
-  {
-    "id": "gn_45c896a91038d048",
-    "timestamp": "2026-11-10T15:00:42.000Z",
-    "score": 8,
-    "vendor": "Google",
-    "category": "Model Release",
-    "title_th": "Gemini Robotics 2.5 - โครงสร้าง AIทางกายภาพใหม่",
-    "summary_th": "Gemini Robotics 2.5 - โครงสร้าง AIทางกายภาพใหม่ | สามารถเรียนรู้ทักษะประจำวันหลายสิบทักษะได้โดยอัตโนมัติ | ใช้ในระบบอัตโนมัติในโรงงาน การจัดการสินค้า และการทำงานที่ซับซ้อน",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzdE5KQVZuRFhscFNHSGdzMFFjM3U5N3lCX3EzSzRGV0pGN3pFYXViWlU2R19uVHUwY3V0ODFkU3BtVnBZWEF2MElyMlk0VVQ2Sm54U3FWZl9qZjhJZnJaWURya1ZoUQ?oc=5"
-  },
-  {
-    "id": "gn_fb9e61f3bf471667",
-    "timestamp": "2026-11-10T15:20:48.000Z",
-    "score": 8,
-    "vendor": "Google",
-    "category": "Dev Tool",
-    "title_th": "ChatGPT Business Agent - เครื่องมือช่วยตอบคำถามสำหรับธุรกิจ",
-    "summary_th": "ChatGPT Business Agent - เครื่องมือช่วยตอบคำถามสำหรับธุรกิจ | เปลี่ยนจากฟีเจอร์เดิมให้มีความสามารถในการทำงานอัตโนมัติ | ใช้ในระบบบริการลูกค้าและการจัดการข้อมูลธุรกิจ",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zZFZwalR6dkhXR3B5dE9Fc3pweEMzVXpzYWI2RGpDTHVvTXpWNWFEOHRGSlBJQnA4NTJKX1pTNEJnUEVkMkNkcGZZWjVYNFVqZ1lJN2NxSGpnOEJ5YUE?oc=5"
   }
 ]
