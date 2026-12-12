@@ -1,5 +1,35 @@
 [
   {
+    "id": "or_openai_gpt-6_3-astra",
+    "timestamp": "2026-12-11T13:42:30.000Z",
+    "score": 9,
+    "vendor": "OpenAI",
+    "category": "Model Release",
+    "title_th": "OpenAI เปิดตัว GPT-6.3 Astra โมเดลเรือธงรุ่นใหม่สำหรับงาน Agentic Coding และงานวิศวกรรม",
+    "summary_th": "โมเดลเรือธงตระกูลใหม่จาก OpenAI ที่โดดเด่นด้าน Agentic Coding, งานวิศวกรรมฟิสิกส์ และมีฟีเจอร์ Persistent mode ทำงานข้ามวันได้ | ทำคะแนนนำบน Terminal-Bench 4.1 เหนือคู่แข่งด้วยต้นทุนที่ถูกกว่าถึง 3 เท่า | นำไปใช้พัฒนา AI Agent ขั้นสูงที่ต้องรันงานซับซ้อนและทดลองซ้ำๆ เป็นเวลานานได้",
+    "url": "https://openrouter.ai/openai/gpt-6.3-astra",
+    "deep_dive_th": {
+      "highlights": "GPT-6.3 Astra มาพร้อมสถาปัตยกรรมที่ปรับให้เหมาะกับ Agentic Coding และงานวิศวกรรมฟิสิกส์โดยเฉพาะ รองรับ Persistent mode ที่ทำงานต่อเนื่องข้ามวันโดยไม่สูญเสียบริบท และทำคะแนนนำบน Terminal-Bench 4.1 ด้วยต้นทุนต่ำกว่าคู่แข่งถึง 3 เท่า",
+      "pros_cons": "ข้อดีหลักคือประสิทธิภาพงานเขียนโค้ดและวิศวกรรมสูง ต้นทุนต่อการใช้งานถูก และรองรับภารกิจระยะยาวได้อย่างต่อเนื่อง อย่างไรก็ตาม Persistent mode อาจสะสมบริบทเก่าจนทำให้เกิดการหลอนหรือค่าใช้จ่ายแอบแฝง จึงควรทดสอบความเสถียรและตั้งเพดานงบประมาณก่อน Deploy สู่ Production",
+      "actionable": "นักพัฒนาสามารถทดลองใช้สร้าง AI Agent ที่เขียน รีฟักเตอร์ และแก้ไขบั๊กในโค้ดฐานขนาดใหญ่โดยอัตโนมัติ เหมาะสำหรับเชื่อมต่อกับ CI/CD pipeline ให้ช่วย debug ข้ามวันหรือทำงานซ้ำซ้อนในระยะยาว นอกจากนี้ยังสามารถต่อยอดเป็นเครื่องมือจำลองระบบฟิสิกส์หรือวิศวกรรมสำหรับทีม AI Engineer ได้อีกด้วย"
+    }
+  },
+  {
+    "id": "bsky_bafyreibad6mlufqeoeyghbv2dldp3csffrrb6pc6b2o7iyzqpcahrgos4e",
+    "timestamp": "2026-12-12T00:00:10.700193+00:00",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Research",
+    "title_th": "Theta จาก Weight Space Labs โมเดลแปลกใหม่ที่ฝึกจาก Weight ของโมเดลอื่นโดยตรง",
+    "summary_th": "โมเดล AI วิจัยตัวใหม่ที่ถูกฝึกโดยใช้ Weight (น้ำหนักโมเดล) ของโมเดลบน Hugging Face กว่า 50,000 ตัวแทนการใช้ข้อมูล Text แบบเดิม | ข้ามขั้นตอนการใช้ข้อมูลดิบมหาศาลในการเทรน เปิดมุมมองใหม่ให้วงการสถาปัตยกรรมโมเดล | ใช้เป็นแนวทางศึกษาต่อยอดด้าน Weight-space learning และการผสมผสานโมเดล",
+    "url": "https://bsky.app/profile/altryne.bsky.social/post/3n4glz2dxcb2r",
+    "deep_dive_th": {
+      "highlights": "Theta ใช้แนวคิด Weight-space Learning โดยฝึกโมเดลจากน้ำหนักของโมเดลบน Hugging Face มากกว่า 50,000 ตัวโดยตรง แทนการใช้ข้อความดิบจำนวนมหาศาล สถาปัตยกรรมนี้ทำงานในพื้นที่พารามิเตอร์โดยตรง เปิดมิติใหม่ให้การเรียนรู้และการผสานโมเดลแบบไม่ต้องพึ่งพาข้อมูลเทรนแบบเดิม",
+      "pros_cons": "ข้อดีคือเป็นแนวทางวิจัยแปลกใหม่ที่อาจลดการพึ่งพาข้อมูลข้อความขนาดใหญ่ และเปิดทางให้การผสานโมเดลอัตโนมัติ อย่างไรก็ตามยังอยู่ในระดับงานวิจัย ประสิทธิภาพบน Production ยังไม่ผ่านการพิสูจน์ ควรระวังเรื่องความเสถียร การตีความผล และการ generalize ไปยังโดเมนใหม่",
+      "actionable": "นักพัฒนาสามารถทดลองนำ Theta มาเป็น Baseline สำหรับงาน Weight-space Learning หรือผสมกับเทคนิค Model Merging ที่มีอยู่ แนะนำให้ทดสอบบนงาน downstream จริงก่อนใช้งาน Production และศึกษา APIs การแปลง Weight ของโมเดลจาก Hugging Face เพื่อต่อยอดเป็นเครื่องมืออัตโนมัติ"
+    }
+  },
+  {
     "id": "hf_strata-engine_Qwen4-35B-A3B-Strata",
     "timestamp": "2026-12-04T05:44:10.000Z",
     "score": 7,
@@ -2272,25 +2302,5 @@
     "title_th": "ChatGPT Business Agent - เครื่องมือช่วยตอบคำถามสำหรับธุรกิจ",
     "summary_th": "ChatGPT Business Agent - เครื่องมือช่วยตอบคำถามสำหรับธุรกิจ | เปลี่ยนจากฟีเจอร์เดิมให้มีความสามารถในการทำงานอัตโนมัติ | ใช้ในระบบบริการลูกค้าและการจัดการข้อมูลธุรกิจ",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zZFZwalR6dkhXR3B5dE9Fc3pweEMzVXpzYWI2RGpDTHVvTXpWNWFEOHRGSlBJQnA4NTJKX1pTNEJnUEVkMkNkcGZZWjVYNFVqZ1lJN2NxSGpnOEJ5YUE?oc=5"
-  },
-  {
-    "id": "or_nex-agi_nex-n2_6",
-    "timestamp": "2026-11-10T03:46:19.000Z",
-    "score": 8,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "Nex AGI เปิดตัว Nex-N2.6 โมเดล OpenRouter ขนาดใหญ่สำหรับงานเอเจนต์และการเขียนโค้ด",
-    "summary_th": "คือโมเดลเอเจนต์ขนาด 321B พารามิเตอร์ต่อยอดจาก GLM-5.3-Flash | เก่งขึ้นในด้านการใช้งานคอมพิวเตอร์ การเขียนโค้ด และงานระยะยาวที่ต้องใช้เครื่องมือ | นำไปประยุกต์สร้าง AI Agent ที่ซับซ้อนและทำงานอัตโนมัติบนคอมพิวเตอร์ได้มีประสิทธิภาพสูงขึ้น",
-    "url": "https://openrouter.ai/nex-agi/nex-n2.6"
-  },
-  {
-    "id": "hn_50429068",
-    "timestamp": "2026-11-09T18:01:10.000Z",
-    "score": 9,
-    "vendor": "Anthropic",
-    "category": "Model Release",
-    "title_th": "เปิดตัว Claude Fable 5.2 และ Mythos 5.2",
-    "summary_th": "โมเดล AI ล่าสุดจาก Anthropic ที่ทดสอบแล้วแรงกว่า Opus 5.5 เกือบทุกด้าน | ตอบคำถามชัดเจนขึ้น และสร้างผลลัพธ์เร็วขึ้นสูงสุด 30% เมื่อเทียบกับรุ่น 5.1 | เหมาะสำหรับนักพัฒนานำไปสร้างแอป AI งานเขียนโค้ด และวิเคราะห์ข้อมูลเชิงลึกได้ทันที",
-    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
   }
 ]
