@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-12T14:56:45.760Z",
-  "date_th": "12 ธ.ค. 2569",
-  "headline_th": "AI Agent ก้าวสู่ระบบทำงานอัตโนมัติข้ามวัน พร้อมโมเดลเรือธงใหม่และแนวทางฝึกจากน้ำหนักโมเดล",
-  "trend_th": "เทรนด์วันนี้มุ่งสู่ AI Agent เชิงรุกที่ทำงานต่อเนื่องแบบ Persistent และจัดการเวิร์กโฟลว์ได้เอง พร้อมทั้งการค้นพบสถาปัตยกรรมใหม่อย่าง Weight-space learning ที่อาจเปลี่ยนวิธีการฝึกโมเดลในอนาคต",
+  "generated_at": "2026-12-13T13:39:14.066Z",
+  "date_th": "13 ธ.ค. 2569",
+  "headline_th": "AI วิศวกรรมเน้นต้นทุนต่ำ โมเดลเล็กพิเศษ และการพิสูจน์คณิตศาสตร์ด้วย AI คือจุดเด่นวันนี้",
+  "trend_th": "แนวโน้มวันนี้มุ่งสู่โมเดลที่มีประสิทธิภาพสูงแต่ใช้ทรัพยากรน้อยลง รวมถึงการนำ AI ไปพิสูจน์ทฤษฎีซับซ้อนและรันบน Edge Device วิศวกรควรให้ความสำคัญกับต้นทุนต่อ Task และความสามารถในการ Deploy บนอุปกรณ์ขอบเครือข่าย",
   "top_stories": [
     {
-      "title_th": "OpenAI เปิดตัว GPT-6.3 Astra โมเดล Agentic Coding เรือธงใหม่",
-      "why_it_matters": "โมเดลนี้ทำคะแนนนำบน Terminal-Bench ด้วยต้นทุนถูกกว่า 3 เท่าและมี Persistent mode รันงานข้ามวัน เหมาะสำหรับวิศวกรที่พัฒนา AI Agent งานวิศวกรรมซับซ้อนที่ต้องทดลองซ้ำๆ เป็นเวลานาน",
+      "title_th": "OpenAI เผยงานวิจัยคณิตศาสตร์ 12 ชิ้น อ้างแก้ Extended Riemann Hypothesis สำเร็จ",
+      "why_it_matters": "แสดงศักยภาพ AI ในการพิสูจน์ทฤษฎีระดับโลกผ่าน Formal Proof บน Lean วิศวกรสามารถนำแนวทางนี้ไปประยุกต์ใช้ตรวจสอบความถูกต้องของระบบและงานวิจัยเชิงลึกได้",
       "vendor": "OpenAI",
-      "url": "https://openrouter.ai/openai/gpt-6.3-astra"
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HcHRxVjJqRTRvdkdsV0xWRGZTbVphWkFuUFZOaHVGdnpOV044Q2lDU01jQUlnM1dQdkd0aDFmRWFvQ3BPa3hnaUJkMWhxdEQ5dVJmX1ItSHRyWkQ1ZGh3Ym5n?oc=5"
     },
     {
-      "title_th": "Anthropic เปิดตัว Claude Duet ผู้ช่วยแบบ Proactive Agent",
-      "why_it_matters": "Claude Duet จัดการอีเมลและปฏิทินเชิงรุกโดยไม่ต้องรอคำสั่ง ช่วยให้วิศวกรนำไปสร้างระบบอัตโนมัติจัดการเวิร์กโฟลว์และงานเอกสารประจำวันได้อย่างชาญฉลาด",
-      "vendor": "Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aWnNJN1NzOU5ROW95UjJyMTFOS09jZEUtVGdZYXFLY1prdy1GQ1hxOFhKNU9FNDBtWE90STMyWHBKVVQzUTBBNlR2SFA4WUFBVDlxdjNBNzZGMlF4aXc?oc=5"
+      "title_th": "OpenAI เปิดตัว GPT-6.3 Astra (Max) โมเดลเรือธงประหยัดต้นทุนสูง",
+      "why_it_matters": "ให้ประสิทธิภาพใกล้เคียงรุ่นท็อปแต่ถูกกว่า 2.7 เท่า เหมาะสำหรับพัฒนา Enterprise AI Agent ที่ต้องเรียกใช้ API จำนวนมากโดยควบคุมค่าใช้จ่ายได้",
+      "vendor": "OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03MHNuT0pkUl8tYjNpS1cyMV9xemwxdGdXWENrd0tLU0F2TG5ybHFaNVhWV1lmT0ZuQkJ1SktQV2JRXzRXaUV1UVMwLXlFbERYR0VtUTZRVEJPdw?oc=5"
     },
     {
-      "title_th": "Theta โมเดลวิจัยฝึกจาก Weight ของโมเดลอื่นโดยตรง",
-      "why_it_matters": "แนวทางใหม่ที่ข้ามการใช้ข้อมูลข้อความดิบและฝึกจากน้ำหนักโมเดลกว่า 50,000 ตัวบน Hugging Face เปิดมุมมองด้าน Weight-space learning สำหรับต่อยอดสถาปัตยกรรมโมเดลใหม่",
+      "title_th": "เปิดตัว Nanbeige4.3-3B โมเดล Open Source 4B วนเลเยอร์ซ้ำรันบน Raspberry Pi ได้",
+      "why_it_matters": "โมเดลขนาดเล็กแค่ 4B ให้ความลึกในการคิดเทียบเท่ารุ่นใหญ่ เหมาะสำหรับ Edge AI และ Agent ที่ต้องการโมเดลเบา ประหยัด และ Deploy บนอุปกรณ์พกพาได้จริง",
       "vendor": "OpenSource",
-      "url": "https://bsky.app/profile/altryne.bsky.social/post/3n4glz2dxcb2r"
+      "url": "https://bsky.app/profile/altryne.bsky.social/post/3n4j4hvtmol2f"
     }
   ],
   "model_used": "nvidia/nemotron-3.5-super-vl:free"
