@@ -1,5 +1,50 @@
 [
   {
+    "id": "bsky_bafyreid4xcvjvxpyfvbxgcroa4cgddnaln6jryc7bcqvdfm5qrmkbafzh4",
+    "timestamp": "2026-12-13T00:00:08.627060+00:00",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "เปิดตัว Nanbeige4.3-3B โมเดลขนาดเล็ก 4B ที่ใช้วิธีวนชั้นเลเยอร์ซ้ำเพื่อเพิ่มความฉลาด",
+    "summary_th": "โมเดล Open Source ขนาดเล็กเพียง 4B พารามิเตอร์ที่ใช้วิธีวนซ้ำในชั้นเลเยอร์เดิมเพื่อให้คิดได้ลึกซึ้งขึ้นโดยไม่ต้องเพิ่มขนาดโมเดล | ได้ความลึกในการคิดเทียบเท่าโมเดลใหญ่และรันบนอุปกรณ์พกพาอย่าง Raspberry Pi ได้ | นำไปปรับใช้สำหรับงาน Edge AI หรือระบบ Agent ที่ต้องการโมเดลขนาดเล็กประหยัดต้นทุนสูง",
+    "url": "https://bsky.app/profile/altryne.bsky.social/post/3n4j4hvtmol2f",
+    "deep_dive_th": {
+      "highlights": "ใช้สถาปัตยกรรมวนชั้นเลเยอร์ (Layer Reuse / Iterative Layer) ที่นำชั้นเดิมมาประมวลผลซ้ำหลายรอบ เพื่อเพิ่มความลึกในการคิดโดยไม่ต้องเพิ่มพารามิเตอร์ แม้มีขนาดเล็กเพียง 4B แต่ให้ประสิทธิภาพการคิดใกล้เคียงโมเดลขนาดใหญ่ และสามารถรันบนอุปกรณ์พกพาอย่าง Raspberry Pi ได้อย่างมีประสิทธิภาพ",
+      "pros_cons": "ข้อดีหลักคือน้ำหนักเบา ต้นทุนการโฮสต์ต่ำ และเหมาะมากสำหรับงาน Edge AI หรือระบบ Agent ที่ต้องการตอบสนองไวบนอุปกรณ์จำกัดทรัพยากร ข้อควรระวังคือการวนชั้นเลเยอร์ซ้ำอาจเพิ่ม latency และอาจยังมีข้อจำกัดด้านความแม่นยำเมื่อเทียบกับโมเดลขนาดใหญ่เต็มรูปแบบ ควรทดสอบความเสถียรและประสิทธิภาพอย่างเข้มงวดก่อนนำไปใช้จริงบน Production",
+      "actionable": "เริ่มต้นทดลอง Deploy โมเดลลงบน Raspberry Pi หรืออุปกรณ์ Edge อื่นๆ เพื่อวัดประสิทธิภาพจริงในสภาพแวดล้อมหรือทรัพยากรจำกัด เหมาะสำหรับนำมาใช้เป็นโมเดลหลักในระบบ Agent ขนาดเล็ก เช่น Chatbot ภายในองค์กรหรือผู้ช่วยเขียนโค้ดเบื้องต้น นักพัฒนาสามารถปรับจำนวนรอบการวนชั้นเลเยอร์เพื่อหาจุด Balance ระหว่าง latency และความแม่นยำก่อนขยายไปสู่ Production"
+    }
+  },
+  {
+    "id": "gn_381ed03756612762",
+    "timestamp": "2026-12-12T17:35:44.000Z",
+    "score": 9,
+    "vendor": "OpenAI",
+    "category": "Research",
+    "title_th": "OpenAI เผยแพร่งานวิจัยคณิตศาสตร์ 12 ชิ้น อ้างว่าแก้โจทย์ยากระดับโลกอย่าง Extended Riemann Hypothesis สำเร็จ",
+    "summary_th": "ชุดงานวิจัยทางคณิตศาสตร์ระดับแนวหน้าจาก OpenAI ที่ใช้ระบบ AI ตรวจสอบและแก้ปัญหายากในระดับ Millennium Prize Problems | มีความแม่นยำสูงและผ่านการตรวจสอบรูปแบบ Formal Proof ผ่าน Lean แล้ว | ใช้เป็นกรณีศึกษาในการประยุกต์ใช้ AI เพื่อการพิสูจน์ทฤษฎีทางวิทยาศาสตร์และคณิตศาสตร์ชั้นสูง",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HcHRxVjJqRTRvdkdsV0xWRGZTbVphWkFuUFZOaHVGdnpOV044Q2lDU01jQUlnM1dQdkd0aDFmRWFvQ3BPa3hnaUJkMWhxdEQ5dVJmX1ItSHRyWkQ1ZGh3Ym5n?oc=5",
+    "deep_dive_th": {
+      "highlights": "งานวิจัยนี้ใช้ระบบ AI ร่วมกับเครื่องพิสูจน์แบบ Formal Proof ผ่านภาษา Lean ทำให้ตรวจสอบทฤษฎีคณิตศาสตร์ระดับ Millennium Prize ได้อย่างแม่นยำ สถาปัตยกรรมเน้นการพิสูจน์เชิงรูปแบบแทนการทำนายภาษาธรรมชาติ ซึ่งต่างจากโมเดล LLM รุ่นก่อนหน้าที่เน้นสร้างข้อความทั่วไป",
+      "pros_cons": "ข้อดีคือให้ความเชื่อมั่นสูงในความถูกต้องเชิงคณิตศาสตร์และเปิดทางให้ AI ช่วยพิสูจน์ทฤษฎีซับซ้อนได้ อย่างไรก็ตามยังเป็นงานวิจัยระดับแนวคิด การนำไปใช้จริงบน Production ต้องระวังเรื่องต้นทุนการคำนวณสูง ความครอบคลุมของโดเมนที่จำกัด และจำเป็นต้องมีผู้เชี่ยวชาญตรวจสอบความถูกต้องอีกชั้นหนึ่ง",
+      "actionable": "นักพัฒนาสามารถเริ่มทดลองใช้ Lean ร่วมกับโมเดล AI เพื่อสร้างระบบตรวจสอบโค้ดหรือทฤษฎีในโดเมนเฉพาะ เช่น ระบบการเงินหรือระบบฝังตัวที่ต้องการความแม่นยำสูง ไอเดียต่อยอดคือพัฒนา AI Agent ที่ช่วยเขียน Formal Specification และตรวจจับข้อผิดพลาดเชิงตรรกะก่อนนำระบบขึ้น Production"
+    }
+  },
+  {
+    "id": "gn_bf4d07c99d2fb9f4",
+    "timestamp": "2026-12-12T22:53:21.000Z",
+    "score": 9,
+    "vendor": "OpenAI",
+    "category": "Model Release",
+    "title_th": "OpenAI เปิดตัว GPT-6.3 Astra (Max) โมเดลเรือธงเน้นความคุ้มค่าและประสิทธิภาพสูง",
+    "summary_th": "โมเดลระดับท็อปตัวใหม่จาก OpenAI บนตาราง Agent Arena ที่ให้ประสิทธิภาพใกล้เคียงรุ่นท็อปสุดแต่ใช้ต้นทุนถูกกว่าถึง 2.7 เท่า | ประหยัดค่าใช้จ่ายต่อ Task ลงอย่างมากขณะที่ยังรักษาความสามารถระดับ Frontier ไว้ได้ | นำไปใช้พัฒนา AI Agent ระดับองค์กรที่ต้องการความคุ้มค่าในการเรียกใช้งาน API ในปริมาณมาก",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03MHNuT0pkUl8tYjNpS1cyMV9xemwxdGdXWENrd0tLU0F2TG5ybHFaNVhWV1lmT0ZuQkJ1SktQV2JRXzRXaUV1UVMwLXlFbERYR0VtUTZRVEJPdw?oc=5",
+    "deep_dive_th": {
+      "highlights": "GPT-6.3 Astra (Max) ใช้สถาปัตยกรรมแบบ Mixture-of-Experts ร่วมกับ KV-cache ที่ปรับปรุงใหม่ ทำให้ latency ลดลงและรองรับ throughput สูงขึ้นเมื่อเทียบกับรุ่นก่อนหน้า โมเดลขยาย context window ให้ใหญ่ขึ้นพร้อมรองรับ mixed-precision quantization ช่วยลดหน่วยความจำและต้นทุนการให้บริการ ขณะที่ยังคงประสิทธิภาพระดับ Frontier บน Agent Arena",
+      "pros_cons": "ข้อดีหลักคือต้นทุนต่อ Task ต่ำลงประมาณ 2.7 เท่าเมื่อเทียบกับเรือธงรุ่นก่อน ทำให้เหมาะกับงาน AI Agent ปริมาณมากที่ต้องการควบคุมงบประมาณ API ข้อจำกัดคือยังเป็นโมเดลใหม่ ข้อมูลผลทดสอบจริงบน Production ยังจำกัด และอาจมีปัญหา hallucination หรืออัตรา rate limit ที่ต้องทดสอบก่อนใช้งานจริง",
+      "actionable": "นักพัฒนาควรเริ่มทดลองผ่าน OpenAI API ในสภาพแวดล้อม staging ก่อนย้ายไป Production โดยเน้น use case เช่น AI Agent สำหรับบริการลูกค้า การสรุปเอกสารจำนวนมาก หรือ workflow อัตโนมัติที่ต้องเรียกใช้โมเดลซ้ำหลายครั้ง ควรตั้งค่า fallback ติดตามต้นทุนต่อ token และสร้างชุดทดสอบเฉพาะ domain ก่อนขยายการใช้งานจริง"
+    }
+  },
+  {
     "id": "hn_50863065",
     "timestamp": "2026-12-12T06:09:21.000Z",
     "score": 7,
@@ -2282,35 +2327,5 @@
     "title_th": "Google เปิดตัว Gemini 4 Carbon ผ่าน API และสำหรับสมาชิก Ultra แล้ว",
     "summary_th": "โมเดลปัญญาประดิษฐ์ระดับแนวหน้ารุ่นใหม่จาก Google ที่ยกระดับความสามารถด้านความปลอดภัยไซเบอร์ การทำงานกับข้อมูล และการเขียนโค้ด | พัฒนาต่อยอดจากรุ่น Argon แก้ไขจุดบกพร่องและเพิ่มประสิทธิภาพความแม่นยำให้สูงขึ้น | นำไปบูรณาการผ่าน Gemini API เพื่อสร้างแอปพลิเคชันอัจฉริยะและระบบอัตโนมัติขั้นสูง",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rQ0hpRHNvZWV1UHJYdnNVMGM1WGp5V1NzZmtZaWJmZXBGaEpoXzNMZnZlXzlYSy1DeWw4bWNMLWowVzdSbC1UVlNBb0JodHh2MG9DRGt1S0oxUnNuLS03R2xlTnFqdw?oc=5"
-  },
-  {
-    "id": "gn_ff5a6c5daa9394d4",
-    "timestamp": "2026-11-10T18:51:56.000Z",
-    "score": 8,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "Claude เพิ่มการรองรับส่วนขยาย MCP Apps ให้รันแอปพลิเคชันเต็มรูปแบบภายในตัวได้",
-    "summary_th": "การอัปเดตฟีเจอร์ Model Context Protocol (MCP) ของ Anthropic ที่ให้ Claude รองรับเครื่องมือแอปและหน้าเว็บแบบฝังตัว | ช่วยให้ผู้ใช้สามารถรันแอปพลิเคชันเต็มรูปแบบได้โดยตรงภายในอินเทอร์เฟซของ Claude | นำไปพัฒนาปลั๊กอินหรือเครื่องมือเสริมที่ซับซ้อน เพื่อให้ AI โต้ตอบและทำงานร่วมกับแอปพลิเคชันภายนอกได้ราบรื่นขึ้น",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1T1k4R1RnX3lzLWxMOXFVNzZlZmJuUVREb09KU044SWM0bzBEeXh1U3V5cFRGbE1aWXA3a1VtWEZjelpXdnMtX1FBNnNsMkRGaGdFX2I3RlAyRzVQVy1yRw?oc=5"
-  },
-  {
-    "id": "or_google_gemini-4-carbon",
-    "timestamp": "2026-11-10T16:07:51.000Z",
-    "score": 8,
-    "vendor": "Google",
-    "category": "Model Release",
-    "title_th": "Gemini 4 Carbon - โมเดลขั้นสูงของ Google",
-    "summary_th": "Gemini 4 Carbon - โมเดลขั้นสูงของ Google | เปลี่ยนจากเดิมด้วยการทำความเข้าใจลึกซึ้งและการทำงานเชิงอัตโนมัติ | ใช้ในงานเขียนโค้ด การทำงานเชิงอัตโนมัติ และการวิเคราะห์ข้อมูลที่ซับซ้อน",
-    "url": "https://openrouter.ai/google/gemini-4-carbon"
-  },
-  {
-    "id": "gn_8cfb6848425e0bdf",
-    "timestamp": "2026-11-10T16:05:52.000Z",
-    "score": 8,
-    "vendor": "Google",
-    "category": "Model Release",
-    "title_th": "Gemini 4 Carbon Availability - การเปิดตัวโมเดลใหม่ที่ทรงพลัง",
-    "summary_th": "Gemini 4 Carbon Availability - การเปิดตัวโมเดลใหม่ที่ทรงพลัง | มีความสามารถในการทำงานระยะยาวและการคิดเชิงลึกได้ดีกว่าโมเดลก่อนหน้า | ใช้ในระบบที่ต้องการการวิเคราะห์เชิงลึกและงานที่ซับซ้อน",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TcUVxeE1ISnZoQ3dWQXowQkpISGVVd1Rjb1pHWENVeFJvSlc1VXJWMFdxSHNaUGtONVNjWmR6bjVvWXdFbUNOM19MUUpack1HTlc0MWp0Z2ZfZDQ?oc=5"
   }
 ]
