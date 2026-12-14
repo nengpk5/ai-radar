@@ -1,5 +1,45 @@
 [
   {
+    "id": "bsky_bafyreiap26ztsxqpyyg7y23mk4ggoq2fd5vii53uh3744hfzrsjwyyoa6i",
+    "timestamp": "2026-12-14T00:00:05.810515+00:00",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "Alibaba เปิดตัว HappyWan โมเดลสร้างวิดีโอ 45 วินาทีรวดเดียวจบ ตัวละครนิ่งสม่ำเสมอ",
+    "summary_th": "โมเดล AI ผลิตวิดีโอความยาวสูงสุด 45 วินาทีแบบ multi-shot ในการรันครั้งเดียว พร้อมรักษาความต่อเนื่องของตัวละครได้ดีเยี่ยม | เหนือกว่าโมเดลอื่นที่มักวิดีโอสั้นและตัวละครเปลี่ยนหน้า | นำไปใช้สร้างสื่อโฆษณา ภาพยนตร์สั้น หรือคอนเทนต์วิดีโออัตโนมัติ",
+    "url": "https://bsky.app/profile/altryne.bsky.social/post/3n4lmwqlnbh25",
+    "deep_dive_th": {
+      "highlights": "HappyWan สร้างวิดีโอต่อเนื่องยาวสูงสุด 45 วินาทีในรันเดียว รองรับการสร้างหลายฉาก (multi-shot) พร้อมรักษาความสม่ำเสมอของตัวละครและหน้าตาได้ดีเยี่ยม แตกต่างจากโมเดลรุ่นก่อนที่มักจำกัดความยาวคลิปและเกิดอาการตัวละครเปลี่ยนหน้าระหว่างฉาก",
+      "pros_cons": "ข้อดีหลักคือความยาววิดีโอที่มากและคอนซิสเทนซีของตัวละครที่เหมาะกับงานสร้างเรื่อง ข้อจำกัดคือในฐานะโมเดลโอเพンソースใหม่ ยังต้องทดสอบ latency, การใช้ VRAM และคุณภาพเฟรมก่อนนำขึ้น production จริง",
+      "actionable": "นักพัฒนาสามารถนำเวทไปทดสอบ infer แล้วปรับแต่งหรือ fine-tune สำหรับโฆษณา วิดีโอสั้น หรือคอนเทนต์วิดีโออัตโนมัติ แนะนำเริ่มจากทดสอบช็อตสั้น ๆ แล้วค่อยสร้าง pipeline แบบ multi-shot ควบคู่กับระบบรักษาคอนซิสเทนซีของตัวละคร"
+    }
+  },
+  {
+    "id": "bsky_bafyreibpq7qxjodpun4wif7ouzwigwwykv4k57k6uuu774hsotbvd2tsuu",
+    "timestamp": "2026-12-14T00:51:05.495Z",
+    "score": 7,
+    "vendor": "Tooling",
+    "category": "Dev Tool",
+    "title_th": "Simon Willison เปิดตัว 'shot-scraper video' CLI Tool สำหรับ Agent สร้าง Video Demo เว็บแอป",
+    "summary_th": "เครื่องมือ CLI สำหรับทำวิดีโอสาธิตเว็บแอปพลิเคชันจากไฟล์ storyboard.yml ที่ออกแบบมาให้ AI Agents เขียนสั่งได้ง่าย | ช่วยทุ่นแรงในการทำเดโมซอฟต์แวร์โดยไม่ต้องอัดหน้าจอเอง | นำไปประยุกต์ใช้ใน CI/CD Pipeline เพื่อสร้างวิดีโอรีวิวฟีเจอร์ใหม่จาก Agent โดยอัตโนมัติ",
+    "url": "https://bsky.app/profile/simonwillison.net/post/3n4lprwibis2c"
+  },
+  {
+    "id": "gn_15ce7f088862030a",
+    "timestamp": "2026-12-14T03:00:14.000Z",
+    "score": 9,
+    "vendor": "OpenAI",
+    "category": "Model Release",
+    "title_th": "OpenAI เปิดตัว GPT-6.3 Astra เพิ่มโควตาการใช้งาน 3 เท่า พร้อมอัปเกรดความคุ้มค่าแพ็กเกจ Pro",
+    "summary_th": "โมเดลรุ่นใหม่ล่าสุดจาก OpenAI ที่เพิ่มขีดความสามารถการใช้งานขึ้น 3 เท่าเมื่อเทียบกับรุ่นก่อนหน้า พร้อมมูลค่าการใช้งานคุ้มราคาต่อเดือนที่สูงขึ้นมาก | ให้ประสิทธิภาพสูงขึ้นในต้นทุนการเรียกใช้งานที่คุ้มค่ากว่าเดิมสำหรับนักพัฒนา | นำไปใช้สร้างแอปพลิเคชัน Agent ที่ซับซ้อนและต้องการ Context ยาวๆ",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XNko1TWFGWWN6MmdBT204Tk5lSXdkWXFrSUVCcXlOcTRJVlQzemdBSmZwRXZ2eEZ0SDRTWkhyTHBOaldfZ294MGlBMWZfQ2JOdDhCazZwZnd1bExkcmRiZ19DN3Q?oc=5",
+    "deep_dive_th": {
+      "highlights": "GPT-6.3 Astra มาพร้อมสถาปัตยกรรมที่ปรับปรุงใหม่ รองรับโควตาการใช้งานเพิ่มขึ้น 3 เท่าจากรุ่นก่อนหน้า ช่วยให้เรียกใช้ API ได้ถี่ขึ้นโดยไม่ติดเพดานเร็ว พร้อมอัปเกรดแพ็กเกจ Pro ให้คุ้มค่าสำหรับการผลิตระยะยาว",
+      "pros_cons": "ข้อดีหลักคือเพดานการใช้งานที่สูงขึ้นและต้นทุนต่อการเรียกใช้ที่คุ้มค่ากว่าเดิม เหมาะกับงานที่ต้องเรียกโมเดลบ่อยครั้ง สิ่งที่ควรระวังคือ latency สำหรับแอปเรียลไทม์ และต้องทดสอบความเสถียรและนโยบายข้อมูลก่อน deploy จริงบน Production",
+      "actionable": "แนะนำให้นักพัฒนาทดลองสร้าง Agent ซับซ้อนที่ต้องการบริบทยาว เช่น ผู้ช่วยวิเคราะห์เอกสารขนาดใหญ่หรือระบบเขียนโค้ดอัตโนมัติ ควรเริ่มจากสภาพแวดล้อมทดลองก่อน และต่อยอดกับ vector database หรือ RAG เพื่อเพิ่มความแม่นยำในงานจริง"
+    }
+  },
+  {
     "id": "bsky_bafyreic2zrtpp4jnftt4dzuoviyzhqpueimwzuywid6on6wlogjk2jffhi",
     "timestamp": "2026-12-13T19:00:06.381459+00:00",
     "score": 8,
@@ -2307,35 +2347,5 @@
     "category": "Model Release",
     "title_th": "OpenAI ประกาศยกเลิก Voice รุ่นเก่าใน ChatGPT ย้ายสู่ GPT-Live เต็มรูปแบบ",
     "summary_th": "การประกาศปิดบริการ Advanced และ Standard voice เดิมเพื่อย้ายไปใช้โมเดลรุ่นใหม่อย่าง GPT-Live ทั้งหมด | รวมความสามารถระดับ frontier intelligence เข้ากับเสียงสนทนาธรรมชาติ ทำให้ความหน่วงต่ำลงและการโต้ตอบสมจริงยิ่งขึ้น | นักพัฒนาสาย Voice Agent ต้องเตรียมปรับปรุง pipeline และสถาปัตยกรรมการเชื่อมต่อให้พร้อมรับกับระบบใหม่"
-  },
-  {
-    "id": "gn_c83f95290bd599b7",
-    "timestamp": "2026-11-10T22:31:45.000Z",
-    "score": 7,
-    "vendor": "Google",
-    "category": "Benchmark",
-    "title_th": "เบนช์มาร์ก Gemini 4 Carbon สายแก้บั๊กโค้ดจริง: ประสิทธิภาพสูสีตัวท็อปแต่ราคาถูกกว่า 4 เท่า",
-    "summary_th": "ผลการทดสอบแก้บั๊กจริง 105 รายการบน 2 repositories เปรียบเทียบระหว่างโมเดลชั้นนำ | ทำคะแนนได้ 57.3 ใกล้เคียง Fable 5.2 (58) แต่ใช้ต้นทุนเพียง $31.32 เทียบกับคู่แข่งที่สูงถึง $139 - $154 | AI Engineer สามารถเลือกนำไปใช้เป็น LLM หลักสำหรับ Coding Agent เพื่อลดค่า API ได้อย่างมหาศาล",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LWkZwREdGYjFiYTltTVpXY01NM29PbkIzd19kMjN6eHI1TkdUUFNwQUZRYzZwMnhTSnpQUVloWjFYa19INFcxMHhlWlZIS0tkNjdGZk9vZml1enozZ2NTYw?oc=5"
-  },
-  {
-    "id": "hn_50447074",
-    "timestamp": "2026-11-10T22:17:56.000Z",
-    "score": 6,
-    "vendor": "Anthropic",
-    "category": "Research",
-    "title_th": "Anthropic เผยรายงานการติดตามช่องโหว่ความปลอดภัยระดับซอฟต์แวร์ที่ AI ค้นพบ",
-    "summary_th": "รายงานสรุปการตรวจจับช่องโหว่ความปลอดภัยในระบบซอฟต์แวร์ผ่านโครงการวิจัยของ Anthropic (Project Glasswing) | แสดงให้เห็นความสามารถของ LLM ในการวิเคราะห์โค้ดเชิงลึกที่เหนือกว่า Static Analysis ทั่วไป | สามารถนำแนวทางการวิเคราะห์นี้ไปประยุกต์ใช้สร้าง Automated Security Audit และ Vulnerability Triage ภายในองค์กรได้",
-    "url": "https://www.vulncheck.com/blog/anthropic-glasswing-november-update"
-  },
-  {
-    "id": "or_baidu_ernie-5_5-flash-preview",
-    "timestamp": "2026-11-10T17:58:53.000Z",
-    "score": 8,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "Baidu เปิดตัว ERNIE-5.5-Flash-Preview โมเดลพื้นฐานขนาด 280B",
-    "summary_th": "โมเดลภาษาขนาดใหญ่รุ่นล่าสุดจาก Baidu ที่ถูกพัฒนาความสามารถด้านการเขียนโค้ด งานเอเจนต์ และการวิจัยเชิงลึกให้ดีขึ้นอย่างมาก | มีประสิทธิภาพสูงและตอบสนองได้รวดเร็วกว่ารุ่นก่อนหน้า รองรับงานซับซ้อนได้ดีขึ้น | นำไปใช้พัฒนา AI Agent หรือระบบช่วยเขียนโค้ดและค้นคว้าข้อมูลอัตโนมัติ",
-    "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview"
   }
 ]
