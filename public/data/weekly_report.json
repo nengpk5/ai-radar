@@ -1,83 +1,82 @@
 {
-  "generated_at": "2026-12-06T19:22:02.843Z",
-  "period_th": "1 ธ.ค. – 7 ธ.ค. พ.ศ. 2569",
-  "items_analyzed": 37,
-  "executive_summary_th": "สัปดาห์ที่ผ่านมามีคลื่นโมเดลใหม่แบบต่อเนื่อง โดย Google เปิดตัว Gemini 4 Neon และ Gemini 4 Live/Translate ขณะที่โอเพนซอร์สเร่ง Qwen4, MiniMax M4 และ GLM-5.4 สำหรับงาน Agent, coding และมัลติโมดัล. โฟกัสการใช้งานจริงจึงเลื่อนไปที่โครงสร้างพื้นฐาน MCP/A2A การลดต้นทุน และความปลอดภัยมากขึ้น",
+  "generated_at": "2026-12-14T02:32:31.425Z",
+  "period_th": "8 ธ.ค. – 14 ธ.ค. พ.ศ. 2569",
+  "items_analyzed": 27,
+  "executive_summary_th": "สัปดาห์นี้วงการ AI ถูกขับเคลื่อนด้วยการเปิดตัวโมเดลเรือธงรุ่นใหม่ โดยเฉพาะ GPT-6.3 Astra ของ OpenAI ที่เน้นมัลติมีเดียและ Agentic Coding รวมถึง Gemini 4 ของ Google ที่ลงสู่ Notebooklm ในทางกลับกันฝั่ง Open Source ก็ขยับตัวอย่างต่อเนื่องทั้ง Speech-to-Text โมเดลขนาดเล็กสำหรับ Edge AI และเครื่องมือฝึกจาก Weight Space Labs ที่เปิดมุมมองใหม่ในการสร้างโมเดล นอกจากนี้เครื่องมือระดับองค์กรอย่าง Claude Managed Agents และ Artex ยังชี้ให้เห็นว่าเทรนด์สำคัญคือ Agent ที่ทำงานอัตโนมัติได้จริงพร้อมระบบรักษาความปลอดภัยที่แข็งแกร่งขึ้น",
   "top_models": [
     {
-      "name": "Gemini 4 Neon",
+      "name": "GPT-6.3 Astra",
+      "vendor": "OpenAI",
+      "takeaway_th": "โมเดลเรือธงรุ่นล่าสุดจาก OpenAI ที่รองรับเสียง วิดีโอ และภาพแบบ Native พร้อมประสิทธิภาพด้าน Agentic Coding ที่เหนือกว่าคู่แข่งด้วยต้นทุนที่ถูกกว่าถึง 3 เท่า เหมาะสำหรับพัฒนา AI Agent ขั้นสูงและงานเขียนโค้ดที่ซับซ้อน",
+      "url": "https://openrouter.ai/openai/gpt-6.3-astra"
+    },
+    {
+      "name": "Gemini 4",
       "vendor": "Google",
-      "takeaway_th": "โมเดลสำหรับ AI Mode ที่ตอบงานหลายขั้นตอนได้เร็วและแม่นยำขึ้น เหมาะกับผู้ช่วยองค์กรและระบบค้นหาอัจฉริยะ",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2OS1WLXVmWktyNmp2c2tFWkJtczZaYW9RX2Jxb2RTR1NfalJXZmN0cWRwQk1nbHNCSHJISDIxb1daSmFOSWtMUGNZWjBFSmNFYkE5SFRzTjZqWFU?oc=5"
+      "takeaway_th": "โมเดล Gemini 4 รุ่นใหม่ที่ถูกผสานเข้ากับ NotebookLM เพื่อประมวลผลเอกสารขนาดใหญ่ได้เร็วและแม่นยำขึ้น มีระบบอ้างอิงที่ดีขึ้นพร้อมความสามารถด้านคณิตศาสตร์และโค้ด เหมาะสำหรับสรุปและวิเคราะห์ข้อมูลเชิงลึกในเอกสารชุดใหญ่",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YdGF5QUpNdHJIcm1GTkVLODdELWx3em9Za1VmWFh0MzRmM2NJQng3SmFZMTRuQUF3NXNyQmxIS1R2cE1nM0FlOU9UVC1tWi1sWWRoZlNsSnQ4YXJkZy1PaG45WHZkNkk?oc=5"
     },
     {
-      "name": "Gemini 4 Live / Gemini 4 Live Translate",
-      "vendor": "Google",
-      "takeaway_th": "รองรับเสียงสนทนาจริงและการแปลข้ามภาษากว่า 70 ภาษาพร้อมโหมด Thinking เหมาะกับ voice assistant, call center และงานประโยคข้ามภาษา",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
-    },
-    {
-      "name": "Qwen4-35B-A3B-FP8",
+      "name": "Qwen 3.5 4B / Qwen 4 35B-A3B",
       "vendor": "OpenSource",
-      "takeaway_th": "รูปแบบ FP8 ที่ลดแรมและเพิ่มความเร็วสำหรับงาน image-text-to-text เหมาะรันบน local server เพื่อสร้าง VLM/agent ต้นทุนต่ำ",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8"
+      "takeaway_th": "โมเดล Open Weights ขนาดเล็กถึงกลางจากตระกูล Qwen ที่รองรับการรันบนเครื่องตัวเองเพื่อทำงานร่วมกับ Datasette Agent มีความสามารถด้าน SQL และการสร้าง Custom HTML+JS dashboard ได้ดีขึ้นในขนาดที่เล็กลง เหมาะสำหรับพัฒนา AI Agent ทำงานกับฐานข้อมูลแบบ Local โดยไม่ต้องพึ่ง Cloud API",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n4bolfv4jk24"
     },
     {
-      "name": "MiniMax M4",
-      "vendor": "OpenSource",
-      "takeaway_th": "โอเพนเวท MoE ระดับเรือธง 66B active รองรับ multi-turn และ tool use ยาว เหมาะเป็นสมองของ agent ที่ต้องการการวางแผนซับซ้อน",
-      "url": "https://openrouter.ai/minimax/minimax-m4"
+      "name": "Claude Duet",
+      "vendor": "Anthropic",
+      "takeaway_th": "AI Agent เชิงรุกจาก Anthropic ที่เชื่อมต่อกับอีเมลและปฏิทินเพื่อจัดการงานให้เองโดยไม่ต้องรอสั่ง ทำงานล่วงหน้าและติดตามงานได้อย่างชาญฉลาดกว่าบอทแบบเดิม เหมาะสำหรับใช้เป็นผู้ช่วยส่วนตัวในการจัดการเวิร์กโฟลว์และงานเอกสารประจำวัน",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aWnNJN1NzOU5ROW95UjJyMTFOS09jZEUtVGdZYXFLY1prdy1GQ1hxOFhKNU9FNDBtWE90STMyWHBKVVQzUTBBNlR2SFA4WUFBVDlxdjNBNzZGMlF4aXc?oc=5"
     },
     {
-      "name": "GLM-5.4",
+      "name": "Nanbeige4.3-3B",
       "vendor": "OpenSource",
-      "takeaway_th": "โมเดลเรือธงจาก Z.ai ที่มี native vision และ Loop Transformer ช่วยเสริมการใช้เหตุผลและงานเขียนโค้ดที่ต้องอ่านทั้งภาพและข้อความ",
-      "url": "https://openrouter.ai/z-ai/glm-5.4"
+      "takeaway_th": "โมเดล Open Source ขนาดเล็กเพียง 4B พารามิเตอร์ที่ใช้วิธีวนซ้ำในชั้นเลเยอร์เดิมเพื่อให้คิดได้ลึกซึ้งขึ้นโดยไม่ต้องเพิ่มขนาดโมเดล ได้ความลึกในการคิดเทียบเท่าโมเดลใหญ่และรันบนอุปกรณ์พกพาอย่าง Raspberry Pi ได้ เหมาะสำหรับงาน Edge AI หรือระบบ Agent ที่ต้องการโมเดลขนาดเล็กประหยัดต้นทุนสูง",
+      "url": "https://bsky.app/profile/altryne.bsky.social/post/3n4j4hvtmol2f"
     }
   ],
   "top_tools": [
     {
-      "name": "A2a-gateway",
-      "takeaway_th": "เกตเวย์ Rust สำหรับ A2A v1.0/MCP 2.0 ที่ให้ความเร็วสูงและแรมต่ำ เหมาะเป็นอินฟราสำหรับระบบ AI Agent microservices ที่ต้องการเสถียรภาพ",
-      "url": "https://github.com/csa7mdm/a2a-gateway"
+      "name": "Artex",
+      "takeaway_th": "ระบบทดสอบเจาะระบบอัตโนมัติด้วย AI สำหรับค้นหาช่องโหว่ความปลอดภัย ช่วยจำลองการโจมตีและตรวจสอบระบบได้รวดเร็วกว่าการทำมือแบบเดิม นำไปใช้ทำ Automated Security Auditing และทดสอบความปลอดภัยแอปพลิเคชันก่อน deployment",
+      "url": "https://github.com/BaaRai/ARTEX"
     },
     {
-      "name": "OpenAI mcpfs",
-      "takeaway_th": "ไลบรารีจัดการ MCP เป็นระบบไฟล์ ช่วยให้ Agent อ่าน/เขียน/จัดการไฟล์ผ่าน context protocol ได้เป็นระเบียบและปลอดภัยขึ้น",
-      "url": "https://github.com/openai/mcpfs"
+      "name": "Datasette 1.0 alpha",
+      "takeaway_th": "เครื่องมือช่วยจัดการและเผยแพร่ฐานข้อมูลรูปแบบ JSON ผ่าน API ได้อย่างรวดเร็ว เพิ่มความปลอดภัยด้วยการจำกัดสิทธิ์ API Token สำหรับการเพิ่มและแก้ไขข้อมูลเฉพาะส่วน นำไปสร้างระบบจัดการข้อมูลขนาดเล็กหรือทำ Data Pipeline เชื่อมต่อกับ LLM ได้อย่างสะดวก",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n47c4wzel22z"
     },
     {
-      "name": "Claude Code CLAUDE.md Update",
-      "takeaway_th": "อัปเดต Claude Code ให้ร่าง CLAUDE.md และจัดการ settings ได้ในแอป ช่วยเร่งการ setup context ของโค้ดเบสและให้บริบทโปรเจกต์แม่นขึ้น",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NZDAzem1ROG5TVEdsSHRBdzZCaVNlX1R6UFFVUG8yTFRwUE9ZWEpZb1hTTGFIYVpwTXBNMzFzUU5pU19LTVR0aU1ybnRGemFDeVhuLVp3SU9zLTZlV3ZSaA?oc=5"
-    },
-    {
-      "name": "Mistral Vibe",
-      "takeaway_th": "Coding Agent จาก Mistral สำหรับโค้ดเบสขนาดใหญ่ เหมาะใช้เป็นผู้ช่วยรีวิว รีแฟกเตอร์ หรือพัฒนาซอฟต์แวร์องค์กร",
-      "url": "https://mistral.ai/products/vibe/"
+      "name": "Claude Managed Agents (WAG)",
+      "takeaway_th": "มาตรฐานเปิดใหม่ที่ Anthropic ร่วมผลักดัน ช่วยให้ AI Agent สามารถเข้าถึงระบบภายนอกด้วยตัวตนของตัวเองได้อย่างปลอดภัย ปลอดภัยและยืดหยุ่นกว่าการแชร์ Token แบบเดิมในการเชื่อมต่อระบบ นำไปใช้สร้างสถาปัตยกรรม Agent ที่ต้องการความปลอดภัยสูงและการตรวจสอบสิทธิ์ระดับองค์กร",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ITVJTVnFDUnZJWS1WT3phVWNRMU9GYXlRSWdvNnpoeFdsQ0NEckJFVVNFcDQ3dkt4dTBlRzZtMlkyQUwxUVFHT1Jac2xaM3lCNERrLTBjaHVza0tSRWJuaA?oc=5"
     }
   ],
   "vendor_highlights": [
     {
-      "vendor": "Google",
-      "summary_th": "Google เปิด Gemini 4 Neon สำหรับ AI Mode และเปิด Gemini 4 Live/Live Translate รองรับเสียงเรียลไทม์หลายภาษา พร้อมโมเดลการแพทย์ MedGemma-2-26B"
+      "vendor": "OpenAI",
+      "summary_th": "สัปดาห์นี้ OpenAI เปิดตัว GPT-6.3 Astra หลายเวอร์ชันที่เน้นทั้งมัลติมีเดีย native และ Agentic Coding ร่วมกับงานวิจัยคณิตศาสตร์ระดับ Millennium Prize และฟีเจอร์ dotmail ที่ให้ Agent ส่งอีเมลได้เอง"
     },
     {
       "vendor": "Anthropic",
-      "summary_th": "Anthropic ขยายทั้งการพัฒนาและความปลอดภัย ด้วยการอัปเดต Claude Code, Terraform Provider, Trusted Issuer และ Projects Parallel Threads รวมถึงผลงานวิจัยด้านคริปโตและการควบคุมโดรน"
+      "summary_th": "Anthropic ขยายระบบนิเวศ Claude ด้วย Claude Duet Agent เชิงรุก ฟีเจอร์ Explore Artifacts สำหรับแชร์เครื่องมือ บทความวิเคราะห์ Anti-patterns ของ Agent Harness และ Claude Managed Agents ที่รองรับ WAG ในสถานะ Beta"
     },
     {
-      "vendor": "OpenAI",
-      "summary_th": "OpenAI เปิดตัว mcpfs สำหรับจัดการ Model Context Protocol ในรูปแบบไฟล์ และมีงานวิจัยคณิตศาสตร์ระดับสูงที่สะท้อนศักยภาพ reasoning ของโมเดล"
+      "vendor": "Google",
+      "summary_th": "Google ออก Gemini 4 ลงบน Notebooklm พร้อมเปิดตัว Gemini Transcribe 1 และ Nano Banana 3 สำหรับสร้างแก้ไขภาพ รวมถึงอัปเดตระบบแคชให้ hit rate สูงขึ้น ลดค่าใช้จ่าย API"
+    },
+    {
+      "vendor": "DeepSeek",
+      "summary_th": "DeepSeek ปล่อย DeepSeek v4.1 Flash ที่ปรับแต่งโดย Maxwell ให้ทำ inference เร็วกว่าบน B200 เมื่อเทียบกับ GB300 ช่วยเร่งการ deploy โมเดลบนฮาร์ดแวร์เดิมได้ทันที"
     },
     {
       "vendor": "OpenSource",
-      "summary_th": "โมเดลโอเพนซอร์สสัปดาห์นี้เด่นด้วยตระกูล Qwen4 35B A3B ทั้ง FP8/Open-weight, MiniMax M4, GLM-5.4, Step-5, Amazon Ergo และ SubQSavant เน้นงาน Agent, coding, long-context และต้นทุนต่ำ"
+      "summary_th": "ฝั่ง Open Source มีทั้ง Cohere Transcribe 2 Speech-to-Text ภายใต้ Apache 2.0 Nanbeige4.3-3B โมเดล 4B สำหรับ Edge AI Qwen-SVG สร้างกราฟิกเวกเตอร์ และ Qwen 3.5/4 ที่รันแบบ Local ได้"
     },
     {
       "vendor": "Tooling",
-      "summary_th": "เครื่องมือและแนวทางปฏิบัติหันไปทาง production ของ Agent ด้วย A2A/MCP gateway, eBPF สำหรับความปลอดภัย, การลดต้นทุน LLM search, prompt caching และการออกแบบระบบด้วย Agent Harnesses"
+      "summary_th": "เครื่องมือเด่นอย่าง Artex ระบบ Pentest อัตโนมัติด้วย AI และ Datasette 1.0 alpha ที่สร้าง API Token จำกัดสิทธิ์ รวมถึงบทความ Search Smuggling ที่ชี้ให้เห็นช่องโหด้าน AI Alignment และ Bias ในระบบ RAG"
     }
   ],
-  "model_used": "baidu/ernie-5.5-flash-preview:free"
+  "model_used": "nvidia/nemotron-3.5-super-vl:free"
 }
