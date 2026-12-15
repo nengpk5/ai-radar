@@ -1,5 +1,80 @@
 [
   {
+    "id": "hn_50889013",
+    "timestamp": "2026-12-14T12:40:17.000Z",
+    "score": 9,
+    "vendor": "DeepSeek",
+    "category": "Model Release",
+    "title_th": "DeepSeek เปิดตัว DeepSeek-V4.1-Flash เน้น Coding Agent และ Computer Use",
+    "summary_th": "โมเดลเวอร์ชันใหม่จาก DeepSeek ที่รองรับการรัน Parallel tool calls ได้ดีเยี่ยม เหมาะสำหรับงานเขียนโค้ดและระบบอัตโนมัติ | ประมวลผลภาระงานอิสระพร้อมกันหลายตัวได้เร็วยิ่งขึ้นและแม่นยำกว่าเดิม | นำไปประยุกต์ใช้สร้าง Autonomous Coding Agent หรือระบบเชื่อมต่อ Workflow ที่ซับซ้อน",
+    "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+    "deep_dive_th": {
+      "highlights": "DeepSeek-V4.1-Flash ออกแบบมาเพื่อ Coding Agent และ Computer Use โดยตรง รองรับ Parallel Tool Call ได้ดีเยี่ยม ทำให้เรียกเครื่องมือหลายตัวพร้อมกันได้เร็วและแม่นยำกว่ารุ่นก่อน สถาปัตยกรรมเน้น latency ต่ำสำหรับงานอัตโนมัติเรียลไทม์",
+      "pros_cons": "ข้อดีหลักคือประสิทธิภาพการเขียนโค้ดและเรียก Tool แบบขนานที่สูง เหมาะสำหรับสร้าง Autonomous Coding Agent ได้จริง แต่ควรระวังเรื่องความเสถียรบน Production โดยเฉพาะ Tool Call ที่ซับซ้อนหรือการจัดการข้อมูลละเอียดอ่อน แนะนำทดสอบอย่างเข้มข้นก่อนเปิดใช้จริง",
+      "actionable": "นักพัฒนาสามารถเริ่มทดลองสร้าง Agent ที่เขียน รัน และ Debug โค้ดอัตโนมัติ หรือต่อยอดเป็น Workflow เชื่อมต่อหลายเครื่องมือ เริ่มจากงานอิสระที่เรียก Tool แบบขนานก่อน แล้วค่อยขยายสู่ระบบซับซ้อนเมื่อผลทดสอบเสถียรแล้ว"
+    }
+  },
+  {
+    "id": "hn_50899404",
+    "timestamp": "2026-12-15T00:41:50.000Z",
+    "score": 8,
+    "vendor": "OpenAI",
+    "category": "Model Release",
+    "title_th": "GPT-6.3 Astra ยกระดับความสามารถด้านการสร้างวิดีโอและโมเดล 3 มิติ",
+    "summary_th": "โมเดลรุ่นใหม่ล่าสุดจาก OpenAI ที่ถูกพูดถึงอย่างมากในด้านประสิทธิภาพการประมวลผลมัลติมีเดียขั้นสูง | สร้างและจัดการโมเดล 3 มิติรวมถึงวิดีโอที่มีความซับซ้อนได้สมจริงและรวดเร็วกว่ารุ่นก่อนหน้า | นำไปต่อยอดในงานพัฒนาแอปพลิเคชันฝั่งสื่อดิจิทัล, การจำลองสภาพแวดล้อม 3 มิติ และ Generative Media",
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "deep_dive_th": {
+      "highlights": "GPT-6.3 Astra ปรับสถาปัตยกรรมให้รองรับการสร้างวิดีโอและโมเดล 3 มิติแบบ end-to-end โดยเพิ่มประสิทธิภาพการประมวลผลมัลติมีเดียให้เร็วกว่ารุ่นก่อนหน้าอย่างมีนัยสำคัญ โมเดลสร้างคอนเทนต์ที่สมจริงและซับซ้อนได้ในเวลาอันสั้น ตอบโจทย์งาน Generative Media รุ่นถัดไปได้โดยตรง",
+      "pros_cons": "ข้อดีคือความสามารถด้านสร้างสรรค์สื่อที่โดดเด่น ช่วยลดเวลาผลิตวิดีโอและโมเดล 3 มิติลงได้มาก ข้อจำกัดที่ควรระวังคือต้นทุนการใช้งานที่สูง การควบคุมคอนเทนต์ที่อาจไม่เหมาะสม และความเสถียรบน Production ที่ยังต้องทดสอบอย่างเข้มข้นก่อนเปิดใช้จริง",
+      "actionable": "นักพัฒนาสามารถเริ่มทดลองใช้ผ่าน API เพื่อสร้างตัวอย่างวิดีโอหรือโมเดล 3 มิติในแอปด้านสื่อดิจิทัลและการจำลองสภาพแวดล้อม แนะนำให้สร้าง Pipeline ตรวจสอบคุณภาพคอนเทนต์ก่อนเผยแพร่ และต่อยอดเป็นเครื่องมือช่วยออกแบบสื่อแบบเรียลไทม์"
+    }
+  },
+  {
+    "id": "hn_50893169",
+    "timestamp": "2026-12-14T17:12:31.000Z",
+    "score": 8,
+    "vendor": "Google",
+    "category": "Model Release",
+    "title_th": "Google เปิดตัว Gemini Agent ระบบเอเจนต์อัจฉริยะสำหรับงานอัตโนมัติ",
+    "summary_th": "แพลตฟอร์มและโมเดลเอเจนต์ระดับองค์กรจาก Google ที่ออกแบบมาเพื่อรันงานเฉพาะทางแบบอัตโนมัติ | ทำงานร่วมกับระบบนิเวศของ Google และ API ภายนอกได้ลื่นไหล มีความเสถียรสูงขึ้น | นำไปสร้าง Workflow อัตโนมัติสำหรับองค์กรและการบูรณาการ AI เข้ากับบริการคลาวด์",
+    "url": "https://gemini.google/overview/agent/",
+    "deep_dive_th": {
+      "highlights": "สถาปัตยกรรมเอเจนต์ระดับองค์กรที่ออกแบบมาเพื่อรันงานเฉพาะทางแบบอัตโนมัติ สามารถเชื่อมต่อกับระบบนิเวศของ Google และ API ภายนอกได้อย่างลื่นไหล พร้อมความเสถียรที่สูงขึ้นเมื่อเทียบกับรุ่นก่อนหน้า เหมาะสำหรับการสร้าง Workflow อัตโนมัติและบูรณาการ AI กับบริการคลาวด์",
+      "pros_cons": "ข้อดีหลักคือการเชื่อมต่อกับบริการ Google Cloud และ API ภายนอกได้อย่างไร้รอยต่อ พร้อมความเสถียรสูงสำหรับงานระดับองค์กร แต่ข้อจำกัดคือความเสี่ยงเรื่อง Vendor Lock-in ภายในระบบนิเวศของ Google รวมถึงความซับซ้อนในการดีบักและกำกับดูแลพฤติกรรมของเอเจนต์อัตโนมัติก่อนนำไปใช้จริงบน Production",
+      "actionable": "เริ่มทดลองด้วย Gemini API หรือ Vertex AI Agent Builder เพื่อสร้าง Workflow อัตโนมัติเบื้องต้น เช่น ระบบตอบคำถามลูกค้าหรือประมวลผลข้อมูล แล้วค่อยบูรณาการกับเครื่องมือภายในองค์กรผ่าน API นักพัฒนาสามารถต่อยอดเป็นเอเจนต์ช่วยเขียนโค้ดหรือระบบจัดการงานซ้ำซากบนคลาวด์ได้ทันที"
+    }
+  },
+  {
+    "id": "bsky_bafyreifx4qhkxue2dckesrkbiodsthteij54ckpcmr2hnlmzimigydlgle",
+    "timestamp": "2026-12-15T00:00:05.150381+00:00",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "Ideogram ปล่อย Ideogram 4.6 Dev ขนาด 9.3B แบบ Open Weights",
+    "summary_th": "โมเดลสร้างภาพและแก้ไขภาพแบบ Multi-turn ขนาด 9.3B ที่รันบน GPU 24GB ตัวเดียวได้ (ใช้ FP8) | รองรับการแก้ไขภาพต่อเนื่องหลายรอบได้ดีขึ้นและประหยัดทรัพยากรฮาร์ดแวร์ | นำไป Self-host เพื่อสร้างระบบ GenAI สำหรับงานกราฟิกและ Design Pipeline ภายในองค์กร",
+    "url": "https://bsky.app/profile/altryne.bsky.social/post/3n4o5fnftmd2n"
+  },
+  {
+    "id": "hn_50899739",
+    "timestamp": "2026-12-15T01:24:02.000Z",
+    "score": 7,
+    "vendor": "Tooling",
+    "category": "Dev Tool",
+    "title_th": "Nubank เปิดตัว MCP (Model Context Protocol) Server สำหรับ AI Agents",
+    "summary_th": "เซิร์ฟเวอร์มาตรฐาน Model Context Protocol จาก Nubank ที่เชื่อมต่อ AI เข้ากับระบบการเงินและข้อมูลธนาคาร | ช่วยให้ AI Agent เข้าถึงข้อมูลและบริการหลังบ้านได้อย่างปลอดภัยตามมาตรฐานสากล | นำไปใช้พัฒนา FinTech Agent ที่สามารถทำธุรกรรมและดึงข้อมูลบัญชีผ่านโปรโตคอลกลางได้ทันที",
+    "url": "https://nu-mcp.nubank.com.br/?lang=en"
+  },
+  {
+    "id": "hn_50891904",
+    "timestamp": "2026-12-14T16:01:18.000Z",
+    "score": 6,
+    "vendor": "Tooling",
+    "category": "Dev Tool",
+    "title_th": "เครื่องมือคำนวณหน่วยความจำ LLM Memory Calculator โดย Sebastian Raschka",
+    "summary_th": "เครื่องมือช่วยคำนวณการใช้ VRAM และ Memory สำหรับการรันและเทรนโมเดล LLM ขนาดต่างๆ | ช่วยให้วางแผนทรัพยากรฮาร์ดแวร์และเลือก Quantization ได้แม่นยำขึ้นโดยไม่ต้องคาดเดา | นำไปใช้ประเมินสเปค Server หรือ GPU ที่ต้องใช้ก่อนdeploy โมเดลจริง",
+    "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/"
+  },
+  {
     "id": "bsky_bafyreiap26ztsxqpyyg7y23mk4ggoq2fd5vii53uh3744hfzrsjwyyoa6i",
     "timestamp": "2026-12-14T00:00:05.810515+00:00",
     "score": 8,
@@ -2288,64 +2363,5 @@
     "title_th": "Atuin Threads: ซิงค์เซสชัน AI Agent ข้ามทุกเครื่องมือ",
     "summary_th": "เครื่องมือช่วยซิงค์และจัดเก็บประวัติการทำงานของ AI Agent บนเครื่องคอมพิวเตอร์ทุกเครื่อง | ช่วยให้ย้ายสภาพแวดล้อมการพัฒนาได้ไร้รอยต่อโดยไม่สูญเสียบริบท | นำไปใช้ติดตามและบริหารจัดการเซสชันของ Agent หลายตัวพร้อมกันได้อย่างมีประสิทธิภาพ",
     "url": "https://blog.atuin.sh/threads-agent-sessions/"
-  },
-  {
-    "id": "hn_50455811",
-    "timestamp": "2026-11-11T17:11:56.000Z",
-    "score": 7,
-    "vendor": "Tooling",
-    "category": "Dev Tool",
-    "title_th": "Pomerado: แปลงเว็บไซต์ใดก็ได้ให้เป็น Model Context Protocol (MCP)",
-    "summary_th": "เครื่องมือแปลงเว็บไซต์ทั่วไปให้อยู่ในรูป MCP สำหรับเชื่อมต่อกับ AI Agent | ช่วยให้ Agent เข้าถึงและโต้ตอบกับเว็บไซต์เป้าหมายได้โดยตรงโดยไม่ต้องเขียนโค้ดเพิ่ม | นำไปพัฒนา AI Agent ให้ดึงข้อมูลหรือทำงานอัตโนมัติบนเว็บต่างๆ ได้ทันที",
-    "url": "https://pomerado.ai/"
-  },
-  {
-    "id": "gn_c46086751ec9e2cf",
-    "timestamp": "2026-11-11T16:08:25.000Z",
-    "score": 8,
-    "vendor": "Google",
-    "category": "Model Release",
-    "title_th": "Google เปิดตัว Gemini Robotics 2.5 โมเดล VLA สำหรับหุ่นยนต์",
-    "summary_th": "โมเดล Vision-Language-Action (VLA) ระดับทัพของ Google สำหรับหุ่นยนต์ | เพิ่มความสามารถในการเรียนรู้ทักษะใหม่ๆ และเร่งความเร็วในการประมวลผลให้สูงขึ้น | นำไปใช้พัฒนาหุ่นยนต์ให้เข้าใจภาพ เสียง และการกระทำเพื่อใช้งานจริงนอกห้องทดลอง",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zaVQxV1l6UTdqTlhYV1VzbEZWdFp3X3VOb3pqZUoxaUpZdldzbkRsUEQzQmxTUi1HS2F3ZGE3aFdWb0NlTW5JeC0yM2VGaVdLeml1QkdiVUV3Nnc?oc=5"
-  },
-  {
-    "id": "gn_aafb64714912b69d",
-    "timestamp": "2026-11-11T18:16:26.000Z",
-    "score": 9,
-    "vendor": "Google",
-    "category": "Model Release",
-    "title_th": "Google เปิดตัว Gemini Decision 1 และ Decisions API สำหรับคำถามแบบ Closed-set",
-    "summary_th": "โมเดลและ API ใหม่จาก Google ที่ออกแบบมาเพื่อการตัดสินใจและให้คำตอบแบบเลือกตอบ (closed-set) สูงสุด 1,000 ข้อ รองรับไฟล์หลายรูปแบบในราคาประหยัด | ทำงานเร็วกว่าการ generate ทีละ token และต้นทุนถูกมาก ($0.10 ต่อ 1M tokens) | นำไปใช้ทำระบบประเมินผล วิเคราะห์ข้อมูลมัลติมีเดียจำนวนมาก หรือระบบตัดสินใจอัตโนมัติ",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QUTFmUGVkYjJJQmtqLWw0eDhnV1Bpc0JocG12OE1LNFpFcnBVQlNOUTR3cXNUZ05zdWI0dXZ1WlJqS29lTk1MOVp1c1dMSDhZWDZneTQ2eHBjV1RCdUV2SXFZYzZlQQ?oc=5"
-  },
-  {
-    "id": "hn_50452455",
-    "timestamp": "2026-11-11T12:05:22.000Z",
-    "score": 6,
-    "vendor": "Google",
-    "category": "Research",
-    "title_th": "Google ใช้เอเจนต์ AI 48 ตัววิเคราะห์ LiDAR ค้นพบพีระมิดมายาใหม่",
-    "summary_th": "คือโครงการวิจัยที่ปล่อยเอเจนต์ AI จำนวน 48 ตัววิเคราะห์ข้อมูล LiDAR ของ NASA จนค้นพบพีระมิดมายาที่ยังไม่มีในแผนที่ภายใน 72 ชั่วโมง ดีกว่าการวิเคราะห์แบบเดิมตรงที่ระบบ multi-agent ทำงานพร้อมกันได้ครอบคลุมและเร็วกว่า วิศวกร AI สามารถนำรูปแบบการจัดการเอเจนต์นี้ไปประยุกต์ใช้กับงานสำรวจข้อมูลเชิงพื้นที่หรืองานวิจัยด้านโบราณคดีดิจิทัล",
-    "url": "https://pietromiotti.com/latest/maya-site/?maya"
-  },
-  {
-    "id": "gn_bf3d069ce8c6b7a2",
-    "timestamp": "2026-11-10T17:26:06.000Z",
-    "score": 8,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "Claude เปิดตัว Interactive Connectors เชื่อมต่อเครื่องมือภายในแชท",
-    "summary_th": "คือฟีเจอร์ใหม่ของ Claude ที่เปิดให้ใช้งานเวอร์ชันเต็มของเครื่องมืออย่าง Adobe, Atlassian และ Box ได้ภายในหน้าสนทนา ดีกว่าเดิมตรงที่ผู้ใช้สามารถแก้ไขงานเอง หรือขอให้ Claude ช่วยทำร่วมกันได้แบบเรียลไทม์ รองรับทั้งเว็บและเดสก์ท็อป วิศวกร AI สามารถนำไปสร้างเวิร์กโฟลว์ผู้ช่วยอัจฉริยะที่เชื่อมต่อกับเครื่องมือทำงานจริงได้โดยตรง",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NWWlZSzVhWTRPbUxWLVVfVGRvT0xWLVJQa2VyNGdfdzlPQlRMMjBBdE9zSGQ2Q1pVbzQ4eUhoV2lZbS1qR3B4bFhyaF9PdHBTeDVuYm1SSzBJZzUzb0E?oc=5"
-  },
-  {
-    "id": "gn_323da34d38bb6979",
-    "timestamp": "2026-11-10T22:07:42.000Z",
-    "score": 8,
-    "vendor": "OpenAI",
-    "category": "Model Release",
-    "title_th": "OpenAI ประกาศยกเลิก Voice รุ่นเก่าใน ChatGPT ย้ายสู่ GPT-Live เต็มรูปแบบ",
-    "summary_th": "การประกาศปิดบริการ Advanced และ Standard voice เดิมเพื่อย้ายไปใช้โมเดลรุ่นใหม่อย่าง GPT-Live ทั้งหมด | รวมความสามารถระดับ frontier intelligence เข้ากับเสียงสนทนาธรรมชาติ ทำให้ความหน่วงต่ำลงและการโต้ตอบสมจริงยิ่งขึ้น | นักพัฒนาสาย Voice Agent ต้องเตรียมปรับปรุง pipeline และสถาปัตยกรรมการเชื่อมต่อให้พร้อมรับกับระบบใหม่"
   }
 ]
