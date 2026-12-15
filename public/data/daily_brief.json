@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-14T14:34:37.856Z",
-  "date_th": "14 ธ.ค. 2569",
-  "headline_th": "อัปเดต AI วันนี้: วิดีโอและ 3D จาก OpenAI พร้อมโมเดลวิดีโอและ STT โอเพนซอร์สตัวใหม่",
-  "trend_th": "เทรนด์วันนี้คือโมเดลมัลติมีเดียครบวงจรทั้งวิดีโอ เสียง และ 3 มิติก้าวกระโดด วิศวกรสามารถรันโมเดลโอเพนซอร์สในเครื่องได้ ลดการพึ่งพาคลาวด์และเร่งการสร้าง Agent ด้านสร้างสรรค์",
+  "generated_at": "2026-12-15T19:41:20.400Z",
+  "date_th": "16 ธ.ค. 2569",
+  "headline_th": "AI Agents และโมเดลมัลติมีเดียเร่งตัว ก่อนเปลี่ยนโฉมงานพัฒนาและอัตโนมัติวันนี้",
+  "trend_th": "เทรนด์หลักคือการผสานเอเจนต์อัตโนมัติเข้ากับความสามารถด้านโค้ดดิ้งและมัลติมีเดีย ทำให้วิศวกร AI ต้องออกแบบระบบที่รันเครื่องมือแบบขนานและเชื่อมต่อกับสื่อดิจิทัลได้อย่างไร้รอยต่อ",
   "top_stories": [
     {
-      "title_th": "OpenAI เปิดตัว GPT-6.3 Astra เสริมวิดีโอและโมเดล 3D สมจริง",
-      "why_it_matters": "วิศวกรนำไปสร้างคอนเทนต์อัตโนมัติและ Agent ด้านกราฟิกได้สมจริงยิ่งขึ้น จากความสามารถมัลติโมดัลที่พัฒนาขึ้นรองรับงานสร้างสรรค์ระดับโปรดักชัน",
+      "title_th": "DeepSeek เปิดตัว V4.1-Flash เสริม Coding Agent และ Computer Use",
+      "why_it_matters": "เหมาะสำหรับสร้าง Autonomous Coding Agent ที่รัน Tool Call แบบขนานได้เร็วและแม่นยำ วิศวกรนำไปต่อยอดเป็น Workflow อัตโนมัติหรือระบบควบคุมคอมพิวเตอร์ได้ทันที",
+      "vendor": "DeepSeek",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+    },
+    {
+      "title_th": "OpenAI เผย GPT-6.3 Astra สร้างวิดีโอและโมเดล 3 มิติขั้นสูง",
+      "why_it_matters": "ยกระดับ Generative Media ด้านวิดีโอและ 3D ให้เร็วและสมจริงมากขึ้น วิศวกรนำไปพัฒนาแอปด้านสื่อดิจิทัลและจำลองสภาพแวดล้อมเสมือนได้",
       "vendor": "OpenAI",
-      "url": "https://bsky.app/profile/simonwillison.net/post/3n4lhao6ikk2z"
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
     },
     {
-      "title_th": "Alibaba เปิดตัว HappyWan สร้างวิดีโอ 45 วินาทีตัวละครต่อเนื่อง",
-      "why_it_matters": "เหมาะสำหรับทำโฆษณา ภาพยนตร์สั้น หรือคอนเทนต์อัตโนมัติโดยไม่ต้องกังวลเรื่องหน้าตัวละครเปลี่ยน ช่วยให้ทีมผลิตสื่อทำงานได้เร็วขึ้น",
-      "vendor": "OpenSource",
-      "url": "https://bsky.app/profile/altryne.bsky.social/post/3n4lmwqlnbh25"
-    },
-    {
-      "title_th": "Cohere ปล่อย Transcribe 2 โมเดลแปลงเสียงเป็นข้อความโอเพนซอร์ส",
-      "why_it_matters": "ทำงานได้ในเครื่องภายใต้ Apache 2.0 เหมาะสำหรับสร้าง Voice Assistant หรือระบบถอดเสียงที่เน้นความเป็นส่วนตัวโดยไม่ต้องส่งข้อมูลขึ้นคลาวด์",
-      "vendor": "OpenSource",
-      "url": "https://bsky.app/profile/altryne.bsky.social/post/3n4l46cysrw2f"
+      "title_th": "Google เปิดตัว Gemini Agent ระบบเอเจนต์อัตโนมัติระดับองค์กร",
+      "why_it_matters": "ช่วยสร้าง Workflow อัตโนมัติที่เชื่อมต่อกับระบบนิเวศ Google และ API ภายนอกได้อย่างเสถียร วิศวกรนำไปบูรณาการ AI เข้ากับบริการคลาวด์และระบบองค์กรได้ทันที",
+      "vendor": "Google",
+      "url": "https://gemini.google/overview/agent/"
     }
   ],
   "model_used": "nvidia/nemotron-3.5-super-vl:free"
