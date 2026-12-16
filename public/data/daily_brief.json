@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-15T19:41:20.400Z",
+  "generated_at": "2026-12-16T11:50:02.560Z",
   "date_th": "16 ธ.ค. 2569",
-  "headline_th": "AI Agents และโมเดลมัลติมีเดียเร่งตัว ก่อนเปลี่ยนโฉมงานพัฒนาและอัตโนมัติวันนี้",
-  "trend_th": "เทรนด์หลักคือการผสานเอเจนต์อัตโนมัติเข้ากับความสามารถด้านโค้ดดิ้งและมัลติมีเดีย ทำให้วิศวกร AI ต้องออกแบบระบบที่รันเครื่องมือแบบขนานและเชื่อมต่อกับสื่อดิจิทัลได้อย่างไร้รอยต่อ",
+  "headline_th": "OpenAI เปิดตัว GPT-6.3 Astra ลุยวิดีโอและโมเดล 3 มิติ พร้อมเครื่องมือ Web Agent และ Open Weights รุ่นใหม่ที่วิศวกร AI ต้องจับตา",
+  "trend_th": "เทรนด์วันนี้คือการขยายขอบเขตโมเดลไปสู่มีเดียมัลติมีเดียและโลกกายภาพ พร้อมทั้งระบบนิเวศเครื่องมือสำหรับสร้าง AI Agent ที่ทำงานบนเบราว์เซอร์และรันโค้ดอย่างปลอดภัยมากขึ้น",
   "top_stories": [
     {
-      "title_th": "DeepSeek เปิดตัว V4.1-Flash เสริม Coding Agent และ Computer Use",
-      "why_it_matters": "เหมาะสำหรับสร้าง Autonomous Coding Agent ที่รัน Tool Call แบบขนานได้เร็วและแม่นยำ วิศวกรนำไปต่อยอดเป็น Workflow อัตโนมัติหรือระบบควบคุมคอมพิวเตอร์ได้ทันที",
-      "vendor": "DeepSeek",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/"
-    },
-    {
-      "title_th": "OpenAI เผย GPT-6.3 Astra สร้างวิดีโอและโมเดล 3 มิติขั้นสูง",
-      "why_it_matters": "ยกระดับ Generative Media ด้านวิดีโอและ 3D ให้เร็วและสมจริงมากขึ้น วิศวกรนำไปพัฒนาแอปด้านสื่อดิจิทัลและจำลองสภาพแวดล้อมเสมือนได้",
+      "title_th": "GPT-6.3 Astra ยกระดับวิดีโอและโมเดล 3 มิติ",
+      "why_it_matters": "โมเดลมัลติมีเดียรุ่นใหม่จาก OpenAI ช่วยให้วิศวกรสร้างวิดีโอและโมเดล 3 มิติได้สมจริงและเร็วขึ้น เหมาะสำหรับต่อยอดงาน Generative Media และจำลองสภาพแวดล้อมเสมือนจริง",
       "vendor": "OpenAI",
       "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
     },
     {
-      "title_th": "Google เปิดตัว Gemini Agent ระบบเอเจนต์อัตโนมัติระดับองค์กร",
-      "why_it_matters": "ช่วยสร้าง Workflow อัตโนมัติที่เชื่อมต่อกับระบบนิเวศ Google และ API ภายนอกได้อย่างเสถียร วิศวกรนำไปบูรณาการ AI เข้ากับบริการคลาวด์และระบบองค์กรได้ทันที",
-      "vendor": "Google",
-      "url": "https://gemini.google/overview/agent/"
+      "title_th": "Perplexity เปิด Browser in the Agent API สร้าง Web Agent ได้เสถียรขึ้น",
+      "why_it_matters": "API จำลองเบราว์เซอร์ช่วยให้เอเจนต์โต้ตอบหน้าเว็บและทำเว็บออโตเมชันได้มีเสถียรภาพ วิศวกรนำไปสร้าง Web-scraping Agent หรือ AI Assistant ที่ทำงานแทนผู้ใช้ได้ทันที",
+      "vendor": "Tooling",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api"
+    },
+    {
+      "title_th": "Ideogram 4.6 Dev เผยแพร่ Open Weights ขนาด 9.3B ลง GPU 24GB ตัวเดียวได้",
+      "why_it_matters": "โมเดลสร้างและแก้ไขภาพแบบ Multi-turn ที่รันบนการ์ดจอตัวเดียวได้ ช่วยให้องค์กร Self-host ระบบ GenAI สำหรับงานกราฟิกและ Design Pipeline โดยประหยัดทรัพยากร",
+      "vendor": "OpenSource",
+      "url": "https://bsky.app/profile/altryne.bsky.social/post/3n4o5fnftmd2n"
     }
   ],
   "model_used": "nvidia/nemotron-3.5-super-vl:free"
