@@ -1,5 +1,60 @@
 [
   {
+    "id": "gn_7ed0af223b06e6f4",
+    "timestamp": "2026-12-15T21:48:31.000Z",
+    "score": 9,
+    "vendor": "Google",
+    "category": "Model Release",
+    "title_th": "เปิดตัว Gemini Decision 2 โมเดลตัดสินใจระดับ SOTA",
+    "summary_th": "โมเดลใหม่ที่รองรับข้อมูลหลายรูปแบบ (Multimodal) ทั้งภาพ เสียง วิดีโอ และเอกสาร | โดดเด่นด้วยความเร็วสูง (Latency 120-170ms) และราคาที่ถูกมาก | เหมาะสำหรับงานระบบอัตโนมัติที่ต้องการการตัดสินใจแบบ Real-time",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6Vm4zOE1nLWNtb0ZTZFNqSnZHa2c0TVp1Ny12OC1HV25tZWgyVnAyVHpVRjJjUnFtVHhwSXI5aEVVZ2dFRDFOT25qX3M1RkNwZ2kxbUhScXByUUlBbzQtUm9QRE0zQQ?oc=5",
+    "deep_dive_th": {
+      "highlights": "Gemini Decision 2 รองรับการรับข้อมูลหลายรูปแบบพร้อมกัน (ภาพ เสียง วิดีโอ เอกสาร) ในอินเฟอเรนซ์ครั้งเดียว ออกแบบสถาปัตยกรรมใหม่เพื่อลด latency เหลือเพียง 120-170ms และลดต้นทุนต่อโทเค็นลงอย่างมากเมื่อเทียบกับรุ่นก่อนหน้า",
+      "pros_cons": "ข้อดีหลักคือความเร็วสูง ราคาถูก และเหมาะกับระบบอัตโนมัติเรียลไทม์ แต่ควรระวังเรื่องความแม่นยำในงานตัดสินใจซับซ้อน ต้องทดสอบ edge case และวัดคุณภาพผลลัพธ์ก่อน deploy ลง production จริง",
+      "actionable": "ทดลองเรียกใช้ผ่าน Google API ใน use case เช่น ผู้ช่วยอัตโนมัติที่วิเคราะห์ภาพและเสียงพร้อมกัน หรือระบบจัดเรียงเอกสารอัจฉริยะ เปรียบเทียบ latency ต้นทุน และคุณภาพกับโมเดลเดิม แล้วต่อยอดสร้าง agent multimodal สำหรับ workflow ทางธุรกิจ"
+    }
+  },
+  {
+    "id": "gn_4904eecb3ea41539",
+    "timestamp": "2026-12-16T01:15:37.000Z",
+    "score": 8,
+    "vendor": "DeepSeek",
+    "category": "Model Release",
+    "title_th": "DeepSeek V4.1 Flash 1214 อัปเกรดประสิทธิภาพงาน Coding",
+    "summary_th": "โมเดล Open Weights รุ่นอัปเดตที่ทำคะแนน Coding Agent Index ได้สูงขึ้นถึง 12 จุด | ประสิทธิภาพเทียบเท่าโมเดลระดับท็อปในตลาด | ใช้เป็นตัวเลือกหลักสำหรับงานเขียนโค้ดและ Agent ที่ต้องการความคุ้มค่า",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UekhiQ3kzNEVjLTdRaFZTTkNZTE04MXVacS1NaldSSS1mZ2NfWnhaWmFzZlpxT1E2UDYxQmwtejJtbzFZeGxsTmpfZnhvTmotT2NxSmJ0eFZhSElySkkzUk5mRGYwVkk?oc=5",
+    "deep_dive_th": {
+      "highlights": "DeepSeek V4.1 Flash 1214 ปรับปรุงคะแนน Coding Agent Index เพิ่มขึ้นถึง 12 คะแนนจากรุ่นก่อนหน้า สถาปัตยกรรมแบบ Open Weights ถูกปรับให้มีประสิทธิภาพเทียบเท่าโมเดลระดับท็อปในตลาด โดยเฉพาะด้านการเขียนโค้ดและการทำงานร่วมกับ Agent",
+      "pros_cons": "ข้อดีคือเป็น Open Weights ที่ให้ความยืดหยุ่นสูง ต้นทุนคุ้มค่า และเหมาะเป็นโมเดลหลักสำหรับงาน coding agent อย่างไรก็ตาม ในฐานะโมเดล open weights อาจมีข้อจำกัดด้านการรับประกันระดับองค์กร การซัพพอร์ต และความปลอดภัยที่ต้องประเมินก่อน deploy จริง ควรทดสอบความเสถียรและการควบคุมคุณภาพเอาต์พุตในสภาพแวดล้อม Production อย่างเข้มข้น",
+      "actionable": "นักพัฒนาสามารถทดลองนำโมเดลไปสร้าง AI Agent ช่วยเขียนโค้ด หรือระบบ Pair Programming อัตโนมัติในสภาพแวดล้อม sandbox ก่อน แนะนำให้สร้าง benchmark เปรียบเทียบกับโมเดลปัจจุบันของทีม โดยเฉพาะงาน refactoring และการแก้บัค แล้วค่อยขยายไปใช้เป็นเครื่องมือช่วยพัฒนาซอฟต์แวร์ภายในองค์กร"
+    }
+  },
+  {
+    "id": "gn_8721162dd26bc329",
+    "timestamp": "2026-12-15T22:18:08.000Z",
+    "score": 8,
+    "vendor": "OpenAI",
+    "category": "Research",
+    "title_th": "GPT-6 Cyber กับเทคนิคการเจาะระบบแบบ Dynamic",
+    "summary_th": "งานวิจัยการใช้ AI เจาะระบบ NGINX ด้วยเทคนิคใหม่ที่ปรับตัวได้ขณะทำงานจริง | แสดงให้เห็นถึงความสามารถในการปรับเปลี่ยนกลยุทธ์การโจมตีแบบเรียลไทม์ | ใช้ศึกษาเพื่อป้องกันช่องโหว่ความปลอดภัยของระบบในอนาคต",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pMFo2ajVDMFVnOFlDMVQ4SDB2RHlwS3hRa3VvejQ5Mi1zTF9CTGpQbDgyS1R2Vlo4YVRQSDJtV2tua00weldoc25veXBsUGpjQ1hQclpfVGswdjA?oc=5",
+    "deep_dive_th": {
+      "highlights": "GPT-6 Cyber ใช้สถาปัตยกรรมที่ปรับกลยุทธ์การเจาะระบบ NGINX ได้แบบเรียลไทม์ โดยไม่พึ่งพา exploit แบบคงที่ ต่างจากรุ่นก่อนที่อาศัย pattern เดิม ๆ ระบบนี้สามารถวิเคราะห์การตอบสนองของเซิร์ฟเวอร์และปรับเทคนิคโจมตีได้อย่างไดนามิกขณะทำงานจริง",
+      "pros_cons": "ข้อดีคือช่วยให้นักวิจัยความปลอดภัยค้นพบช่องโหว่ใหม่ ๆ และจำลองภัยคุกคามขั้นสูงได้แม่นยำขึ้น แต่ข้อจำกัดคือหากนำไปใช้บน Production ต้องมีกรอบจริยธรรมและการควบคุมอย่างเข้มงวด เพื่อป้องกันการถูกนำไปโจมตีระบบจริงโดยไม่ได้รับอนุญาต",
+      "actionable": "นักพัฒนาสามารถทดลองสร้าง sandbox environment เพื่อทดสอบการตอบสนองของ NGINX ต่อโจมตีแบบไดนามิก หรือนำเทคนิคนี้ไปพัฒนาโมดูลตรวจจับความผิดปกติแบบเรียลไทม์ รวมถึงใช้เป็นข้อมูลฝึกสอนโมเดลป้องกันระบบอัตโนมัติในอนาคต"
+    }
+  },
+  {
+    "id": "or_meta_muse-ember-1_1",
+    "timestamp": "2026-12-08T14:53:55.000Z",
+    "score": 7,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "Meta ปล่อย Muse Ember 1.1 สำหรับงาน Coding",
+    "summary_th": "โมเดลขนาดเล็ก (Lightweight) ที่ออกแบบมาเพื่อรันงาน Coding และ Agent โดยเฉพาะ | ทำงานได้รวดเร็วและประหยัดทรัพยากรมากกว่ารุ่นก่อน | เหมาะสำหรับงานย่อยหรืองานเอกสารที่ต้องการความเร็วสูง",
+    "url": "https://openrouter.ai/meta/muse-ember-1.1"
+  },
+  {
     "id": "or_google_lyria-4",
     "timestamp": "2026-12-15T23:07:58.000Z",
     "score": 7,
@@ -2338,45 +2393,5 @@
     "title_th": "OpenAI เปิดตัว ChatGPT Wallet ระบบชำระเงินปลอดภัยสำหรับ AI Agents",
     "summary_th": "ระบบกระเป๋าเงินดิจิทัลที่ช่วยให้ AI Agents สามารถทำธุรกรรมชำระเงินแทนผู้ใช้ได้ โดยไม่ต้องเข้าถึงข้อมูลบัตรเครดิตจริงและต้องยืนยันตัวตนทุกครั้ง ดีกว่าเดิมตรงที่เพิ่มความปลอดภัยขั้นสูงในการทำธุรกรรมอัตโนมัติ นำไปพัฒนาต่อยอดสร้าง Autonomous Agents ที่ซื้อสินค้าหรือบริการแทนมนุษย์ได้อย่างปลอดภัย",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNelhjRXp0TWpQVFlIbG9vTGlXR2k2OEd3MXNRWnQxUG5fRndRbE1KeVZzYUw0eDhVN2VnUUJKeGdvTm5KNG8zNHlmT3pWemxlOWE4dmVGSkJIMTlPRlZMbFNScw?oc=5"
-  },
-  {
-    "id": "gn_029368fdb1e1d96a",
-    "timestamp": "2026-11-12T18:04:43.000Z",
-    "score": 8,
-    "vendor": "Google",
-    "category": "Model Release",
-    "title_th": "Google DeepMind เปิดตัว Gemini 4 Hydrogen ชูจุดเด่นเร็วสุดใน Top 10 บน Agent Arena",
-    "summary_th": "โมเดลตระกูล Gemini รุ่นย่อย Hydrogen จาก Google DeepMind ออกแบบมาเพื่อเน้นประสิทธิภาพและความคุ้มค่าในงานระดับ Agentic โดยเฉพาะ\nทำคะแนนติดอันดับ 5 บน Agent Arena พร้อมประสิทธิภาพสุทธิเพิ่มขึ้น 14.8% และทำงานเร็วที่สุดในกลุ่มท็อป 10 โดยเฉลี่ยเพียง 5.3 นาทีต่อทาสก์ (เร็วกว่าเดิมราว 3 เท่า)\nเหมาะสำหรับนักพัฒนาที่สร้างระบบ Autonomous Agents หรืองาน Automation อัตโนมัติที่ต้องการลดทั้ง Latency และค่าใช้จ่าย Token",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGU1pxREVubGxhQ1NoUTROelZWa2FMUzhlS3R1aTI1UVBKdi1zVE1ELUVqVjc4cXQ2dUFfbFFfREVfcFRvbFhxeVJ0U0d3RXhzWFBXd2JmS2t3UQ?oc=5"
-  },
-  {
-    "id": "hn_50475713",
-    "timestamp": "2026-11-12T23:06:17.000Z",
-    "score": 6,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "Edge0-145B: โมเดล AI ขนาดใหญ่ที่รันบนคอมพิวเตอร์ส่วนบุคคล",
-    "summary_th": "คือโมเดล AI ขนาด 145B ที่เปิดให้รันบนเครื่องคอมพิวเตอร์ส่วนตัวได้ | ดีกว่าเดิมยังไง ช่วยให้เข้าถึงความสามารถระดับ Frontier AI โดยไม่ต้องพึ่งพาคลาวด์ภายนอก | เอาไปใช้อัตโนมัติและพัฒนาแอปพลิเคชันที่ต้องการความเป็นส่วนตัวของข้อมูลสูง",
-    "url": "https://edge0.ai/blog/introducing-edge0-145b-frontier-ai-capabilities-on-your-own-computer"
-  },
-  {
-    "id": "gn_7e64eba070a45f5f",
-    "timestamp": "2026-11-12T17:57:14.000Z",
-    "score": 8,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "Claude Managed Agents เปิดให้ใช้งานแบบ Self-hosted ใน Private Beta",
-    "summary_th": "คือบริการโฮสต์ Agent harness, sandbox และ session history ของ Claude บนระบบคลาวด์หรือ On-premise ของตนเอง | ดีกว่าเดิมยังไง ควบคุมความปลอดภัยของข้อมูลและเลือกเส้นทางส่งคำขอไปยัง Claude ได้เอง | เอาไปใช้สร้างและจัดการ AI Agents ในองค์กรที่มีข้อจำกัดด้านความปลอดภัยเข้มงวด",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82aGwxUzFJLURIXzc0TmdqaEotZG5WRWVMR3l1bW9lTWozNzlNS1dqYnBLcG50QW80WDJscmo5ZlV6S2ZwR1lNNmZ2UW5kSEpvUnJXdDVoaTV3eDhaa095ZA?oc=5"
-  },
-  {
-    "id": "gn_616ef5637b38ed39",
-    "timestamp": "2026-11-12T18:03:58.000Z",
-    "score": 8,
-    "vendor": "Google",
-    "category": "Model Release",
-    "title_th": "Google เปิดตัว Gemini 4 Hydrogen เน้นความเร็วและประสิทธิภาพสูง",
-    "summary_th": "คือโมเดลใหม่ในตระกูล Gemini 4 ที่ออกแบบมาสำหรับงานเขียนโค้ดและงาน Agentic ทั่วไป | ดีกว่าเดิมยังไง มอบความเร็วและประสิทธิภาพที่คุ้มค่า เข้าถึงความฉลาดระดับสูงได้ง่ายขึ้น | เอาไปใช้พัฒนาเครื่องมือช่วยเหลือการเขียนโค้ดและงานอัตโนมัติประจำวัน",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41RmVjUWJiTnYybXlsSElaYmYxVGJpakExOFZuLU5hQXVsTzFjMWtnaXB4X2paTTMxNDUzNDVDU2R1NnBRel80RXN4SmdlTGNjZV9kWXZXbmJOQXlKbUE?oc=5"
   }
 ]
