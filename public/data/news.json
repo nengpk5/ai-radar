@@ -1,5 +1,70 @@
 [
   {
+    "id": "or_google_lyria-4",
+    "timestamp": "2026-12-15T23:07:58.000Z",
+    "score": 7,
+    "vendor": "Google",
+    "category": "Model Release",
+    "title_th": "Google เปิดตัว Lyria 4 โมเดลสร้างเพลงยาวผ่าน Gemini API",
+    "summary_th": "โมเดลสร้างเพลงความยาว 45 วินาทีถึง 5 นาทีจาก Google ผ่าน Gemini API | รองรับการผลิตเพลงเต็มรูปแบบด้วยต้นทุนที่ถูกลง | นำไปประยุกต์สร้างเสียงประกอบสื่อ, เกม หรือคอนเทนต์อัตโนมัติ",
+    "url": "https://openrouter.ai/google/lyria-4"
+  },
+  {
+    "id": "or_qwen_qwen3_8-flash-next",
+    "timestamp": "2026-12-15T20:32:31.000Z",
+    "score": 7,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "Qwen3.8 Flash Next โมเดลโอเพนซอร์ส Multimodal Reasoning จากทีม Alibaba",
+    "summary_th": "โมเดลโอเพนซอร์สวิเคราะห์ข้อความ รูปภาพ และวิดีโอ พร้อมระบบประมวลผลเชิงเหตุผลในตัว | ทำงานได้รวดเร็วและรองรับบริบทกว้างขึ้น | เหมาะสำหรับนำมา Deploy บนเซิร์ฟเวอร์ตัวเองเพื่อทำ Multimodal Agent",
+    "url": "https://openrouter.ai/qwen/qwen3.8-flash-next"
+  },
+  {
+    "id": "hn_50905922",
+    "timestamp": "2026-12-15T15:13:59.000Z",
+    "score": 8,
+    "vendor": "Tooling",
+    "category": "Dev Tool",
+    "title_th": "Perplexity เปิดตัว Browser in the Agent API สำหรับให้นักพัฒนาสร้างเว็บเอเจนต์",
+    "summary_th": "API ที่จำลองสภาพแวดล้อมเบราว์เซอร์สำหรับ AI Agent โดยเฉพาะ | ช่วยให้เอเจนต์โต้ตอบกับหน้าเว็บและทำเว็บออโตเมชันได้เสถียรขึ้น | นำไปสร้าง Web-scraping Agent หรือ AI Assistant ที่ทำงานแทนผู้ใช้บนเบราว์เซอร์",
+    "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+    "deep_dive_th": {
+      "highlights": "Perplexity Browser in the Agent API เป็นสภาพแวดล้อมเบราว์เซอร์จำลองที่ออกแบบมาเพื่อ AI Agent โดยเฉพาะ ช่วยให้เอเจนต์ควบคุมหน้าเว็บ เลื่อน คลิก และกรอกฟอร์มได้เสถียรกว่าการใช้เบราว์เซอร์ทั่วไปผ่าน API สถาปัตยกรรมเน้นการรักษาสถานะ session และจัดการ JavaScript-heavy sites ได้ดีขึ้นจากรุ่นก่อนหน้าที่พึ่งพา HTTP scraping หรือ headless browser ทั่วไป",
+      "pros_cons": "ข้อดีคือลดงานเขียน selector และจัดการ CAPTCHA / การโหลดหน้าเว็บแบบไดนามิกได้ง่ายขึ้น ทำให้เว็บออโตเมชันน่าเชื่อถือมากขึ้นสำหรับ Production ข้อจำกัดคือต้นทุนต่อ request สูงกว่า API ดึงข้อมูลทั่วไป อาจมี latency จากการเรนเดอร์เบราว์เซอร์จริง และต้องเฝ้าระวังเรื่องข้อกำหนดการใช้งานเว็บเป้าหมาย (ToS) รวมถึงความปลอดภัยเมื่อเอเจนต์มีสิทธิ์โต้ตอบแทนผู้ใช้",
+      "actionable": "นักพัฒนาสามารถเริ่มทดลองสร้าง Web-scraping Agent ที่ดึงข้อมูลจากเว็บที่มี JavaScript ซับซ้อน หรือสร้าง AI Assistant จองตั๋ว กรอกแบบฟอร์มแทนผู้ใช้ได้ทันที ไอเดียต่อยอดคือเชื่อมต่อกับ workflow automation เช่น ถ้าเจอราคาสินค้าต่ำกว่าเป้าให้เอเจนต์สั่งซื้ออัตโนมัติ ควรทดสอบใน sandbox ก่อน déploy จริง และกำหนดขอบเขตสิทธิ์ของเอเจนต์อย่างชัดเจน"
+    }
+  },
+  {
+    "id": "bsky_bafyreibhe6k5jpujspm6sl6fij3j7onfi74vcuwivn3fm2kkcfnfl6sxvi",
+    "timestamp": "2026-12-15T16:30:07.047773+00:00",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Research",
+    "title_th": "Black Forest Labs เข้าซื้อกิจการ Mimic Robotics และเปิดตัวโมเดล FLUX-mimic",
+    "summary_th": "การผสานเทคโนโลยีวิดีโอโมเดลเข้ากับหุ่นยนต์ เกิดเป็น Robot Action Model ตัวใหม่ | ต่อยอดความเข้าใจด้านภาพและวิดีโอสู่โลกกายภาพได้แม่นยำขึ้น | นำไปใช้พัฒนาควบคุมหุ่นยนต์อัจฉริยะและการวิเคราะห์ภาพเคลื่อนไหวเชิงกายภาพ",
+    "url": "https://bsky.app/profile/altryne.bsky.social/post/3n4pupxkbyz2u",
+    "deep_dive_th": {
+      "highlights": "FLUX-mimic ผสานสถาปัตยกรรมวิดีโอโมเดลของ FLUX เข้ากับระบบควบคุมหุ่นยนต์ ทำให้สามารถแปลงความเข้าใจเชิงภาพและวิดีโอเป็นแอ็กชันทางกายภาพได้แม่นยำยิ่งขึ้น การเข้าซื้อ Mimic Robotics เสริมศักยภาพด้านการรับรู้เชิงพื้นที่และควบคุมหุ่นยนต์แบบเรียลไทม์",
+      "pros_cons": "ข้อดีคือโมเดลเดียวเชื่อมช่องว่างระหว่างความเข้าใจภาพ-วิดีโอและการควบคุมหุ่นยนต์ในโลกกายภาพ ลดความซับซ้อนของระบบมองเห็นและควบคุมแยกกัน ข้อจำกัดคือยังอยู่ในขั้นวิจัยเบื้องต้น อาจมีช่องว่างระหว่าง Simulation กับหุ่นยนต์จริง และต้องประเมินความปลอดภัยก่อนนำไปใช้บน Production",
+      "actionable": "นักพัฒนาสามารถเริ่มทดลองนำ FLUX-mimic มาปรับแต่งกับข้อมูล telemetry ของหุ่นยนต์ในงานจับวัตถุหรือนำทางอัตโนมัติ เหมาะสำหรับสร้างระบบวิเคราะห์ภาพเคลื่อนไหวเชิงกายภาพและต่อยอดเป็น Digital Twin ก่อน Deploy จริง ควรเริ่มต้นในสภาพแวดล้อมจำลองและค่อย ๆ ขยายสู่หุ่นยนต์จริงภายใต้มาตรการความปลอดภัยที่เหมาะสม"
+    }
+  },
+  {
+    "id": "bsky_bafyreid4pfkrx33j7vkmwjakjrphnfif3jsz25l4rlrsrzevtu5tclx4ey",
+    "timestamp": "2026-12-16T02:28:45.850Z",
+    "score": 8,
+    "vendor": "Tooling",
+    "category": "Dev Tool",
+    "title_th": "Fly.io ปล่อยแพลตฟอร์ม Sprites 2.0 สำหรับรันโค้ดแบบ Sandbox ปลอดภัยสูง",
+    "summary_th": "แพลตฟอร์มแซนด์บ็อกซ์รุ่นใหม่จาก Fly.io สำหรับรันโค้ดที่สร้างโดย AI ได้อย่างปลอดภัย | แยกสภาพแวดล้อมเด็ดขาดและจัดการทรัพยากรได้ดีกว่าเดิม | นำไปใช้พัฒนา Code Interpreter หรือ Agent ที่ต้องรันโค้ดอันตรายอัตโนมัติ",
+    "url": "https://bsky.app/profile/simonwillison.net/post/3n4qw6gbmgk2j",
+    "deep_dive_th": {
+      "highlights": "Sprites 2.0 ใช้ sandbox แบบแยกสภาพแวดล้อมเด็ดขาดผ่าน micro-VM isolation ช่วยให้รันโค้ดที่สร้างโดย AI ได้อย่างปลอดภัยกว่ารุ่นก่อนหน้า รองรับการจำกัดทรัพยากรทั้ง CPU, Memory และ I/O แบบละเอียด พร้อมเวลาบูตที่รวดเร็วเหมาะกับ workload อัตโนมัติสั้นๆ",
+      "pros_cons": "ข้อดีหลักคือความปลอดภัยระดับสูง เหมาะสำหรับรันโค้ดอันตรายจาก AI Agent โดยไม่กระทบระบบหลัก และมีการควบคุมทรัพยากรที่แม่นยำ ข้อจำกัดคืออาจมี latency จากการ provision sandbox ใหม่ ต้องประเมินค่าใช้จ่ายและ dependency ที่รองรับภายใน sandbox ก่อนใช้งานจริงบน Production",
+      "actionable": "นักพัฒนาสามารถนำไปสร้าง Code Interpreter สำหรับ AI Agent ที่ต้องรันโค้ดผู้ใช้แบบอัตโนมัติ หรือสร้างสภาพแวดล้อมทดสอบโค้ดที่ไม่เชื่อถือได้อย่างรวดเร็ว แนะนำให้เริ่มทดสอบด้วย sandbox เล็กๆ บน Fly.io ต่อเข้ากับ API ของ Agent ผ่าน HTTP หรือ gRPC เพื่อวัดความหน่วงและข้อจำกัดก่อนขยายสู่ Production"
+    }
+  },
+  {
     "id": "hn_50889013",
     "timestamp": "2026-12-14T12:40:17.000Z",
     "score": 9,
@@ -2313,55 +2378,5 @@
     "title_th": "Google เปิดตัว Gemini 4 Hydrogen เน้นความเร็วและประสิทธิภาพสูง",
     "summary_th": "คือโมเดลใหม่ในตระกูล Gemini 4 ที่ออกแบบมาสำหรับงานเขียนโค้ดและงาน Agentic ทั่วไป | ดีกว่าเดิมยังไง มอบความเร็วและประสิทธิภาพที่คุ้มค่า เข้าถึงความฉลาดระดับสูงได้ง่ายขึ้น | เอาไปใช้พัฒนาเครื่องมือช่วยเหลือการเขียนโค้ดและงานอัตโนมัติประจำวัน",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41RmVjUWJiTnYybXlsSElaYmYxVGJpakExOFZuLU5hQXVsTzFjMWtnaXB4X2paTTMxNDUzNDVDU2R1NnBRel80RXN4SmdlTGNjZV9kWXZXbmJOQXlKbUE?oc=5"
-  },
-  {
-    "id": "or_google_gemini-4-hydrogen",
-    "timestamp": "2026-11-12T18:01:00.000Z",
-    "score": 9,
-    "vendor": "Google",
-    "category": "Model Release",
-    "title_th": "Google เปิดตัว Gemini 4 Hydrogen โมเดลความเร็วสูงสำหรับ Agentic Workflow",
-    "summary_th": "คือโมเดลตระกูล Gemini 4 รุ่นเน้นประสิทธิภาพและความเร็วสูง | ทำงานได้เร็วกว่ารุ่นเดิม 2.5 เท่า มีระบบ 4 thinking levels และทำคะแนนบน CursorBench สูงขึ้น รองรับการเรียกใช้เครื่องมือที่ดีกว่าเดิม | นำไปใช้พัฒนา AI Agents งานเขียนโค้ด และระบบ Multimodel routing ที่ต้องการความเร็วและต้นทุนต่ำ",
-    "url": "https://openrouter.ai/google/gemini-4-hydrogen"
-  },
-  {
-    "id": "hf_Comfy-Org_MiniMax-H3-Image",
-    "timestamp": "2026-11-08T20:37:23.000Z",
-    "score": 6,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "โมเดลวาดรูป MiniMax-H3-Image บน HuggingFace",
-    "summary_th": "คือโมเดล Text-to-Image ตัวใหม่ที่กำลังมาแรงบน HuggingFace | โดดเด่นตรงที่ใช้งานผ่าน ComfyUI ได้สะดวกและให้คุณภาพภาพดี | นำไปสร้างภาพประกอบ คอนเซปต์อาร์ต หรือทดลอง workflow generative AI ได้ทันที",
-    "url": "https://huggingface.co/Comfy-Org/MiniMax-H3-Image"
-  },
-  {
-    "id": "gn_a08fe6cdc4da40a5",
-    "timestamp": "2026-11-11T17:23:38.000Z",
-    "score": 9,
-    "vendor": "Anthropic",
-    "category": "Model Release",
-    "title_th": "Claude Fable 5.2 (Max) จาก Anthropic ครองแชมป์ Agent Arena",
-    "summary_th": "โมเดลภาษาขนาดใหญ่รุ่นล่าสุดจาก Anthropic ที่ขึ้นอันดับ 1 ในเวที Agent Arena\nทำคะแนนนำหน้ารุ่นรองถึง +30.4% และแรงกว่าประมาณ 1.6 เท่าในภารกิจเอเจนต์จริงกว่า 4,700 เซสชัน พร้อมครองอันดับ 1 ด้านการเขียนโค้ด\nวิศวกร AI สามารถนำไปใช้เป็นโมเดลหลักสำหรับสร้างระบบ Agent และเครื่องมือช่วยเขียนโค้ดอัตโนมัติได้",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43TkZOcmdTYlZPNW9UUWRxdjFPQTc1WkItMGI2UjVEZ2hhcURTMG1TNHhyOTZVX3lTQl80MTktMDRzbHlHUnVsSzhOaU5McEFQMDNvdkhEdTZUdw?oc=5"
-  },
-  {
-    "id": "gn_85342fdeb0075142",
-    "timestamp": "2026-11-11T18:26:30.000Z",
-    "score": 9,
-    "vendor": "Google",
-    "category": "Model Release",
-    "title_th": "Google เปิดตัว Gemini Decisions API และโมเดล Gemini Decision 1",
-    "summary_th": "API ใหม่ที่ขับเคลื่อนด้วยโมเดล Gemini Decision 1 ออกแบบมาเพื่อวิเคราะห์และตัดสินใจจากข้อมูล Multimodal (ข้อความ, ภาพ, เสียง, วิดีโอ, PDF) ได้สูงสุด 1,000 คำถามพร้อมกันโดยไม่ต้องเจนข้อความทีละโทเค็น | เร็วกว่าและเหมาะกับการทำ Decision-making เชิงธุรกิจ | นำไปสร้างระบบวิเคราะห์ ตรวจสอบเอกสาร หรือระบบคัดกรองข้อมูลขนาดใหญ่ได้อย่างรวดเร็ว",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DOTRNQk5rYThCTl8xeUNIOHAtdld1ODhEYkx5eUxLTV9wdXR0eGZJYUl5UVFkWUpZZW1lNkllLW9za3g2ZG90R1lxNGR1M3k5Qk1SckFteU9BOUE?oc=5"
-  },
-  {
-    "id": "hn_50453637",
-    "timestamp": "2026-11-11T14:10:46.000Z",
-    "score": 6,
-    "vendor": "Tooling",
-    "category": "Dev Tool",
-    "title_th": "Atuin Threads: ซิงค์เซสชัน AI Agent ข้ามทุกเครื่องมือ",
-    "summary_th": "เครื่องมือช่วยซิงค์และจัดเก็บประวัติการทำงานของ AI Agent บนเครื่องคอมพิวเตอร์ทุกเครื่อง | ช่วยให้ย้ายสภาพแวดล้อมการพัฒนาได้ไร้รอยต่อโดยไม่สูญเสียบริบท | นำไปใช้ติดตามและบริหารจัดการเซสชันของ Agent หลายตัวพร้อมกันได้อย่างมีประสิทธิภาพ",
-    "url": "https://blog.atuin.sh/threads-agent-sessions/"
   }
 ]
