@@ -1,5 +1,60 @@
 [
   {
+    "id": "or_mistralai_mistral-5-flash",
+    "timestamp": "2026-12-17T15:51:29.000Z",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "Mistral 5 Flash (NemoChonk) โมเดล Multimodal รองรับ Context 1 ล้าน Token",
+    "summary_th": "โมเดล Multimodal ตระกูลใหม่จาก Mistral AI รองรับอินพุตทั้งข้อความและรูปภาพ พร้อม Context Window ขนาดใหญ่ 1 ล้าน Token\nเพิ่มประสิทธิภาพด้านการใช้เหตุผล การเขียนโค้ด และงานเอเจนต์ได้ดีขึ้นในความเร็วสูง\nนำไปประยุกต์ใช้สร้าง AI Agent ที่ซับซ้อนและต้องการประมวลผลเอกสารขนาดยักษ์ได้",
+    "url": "https://openrouter.ai/mistralai/mistral-5-flash",
+    "deep_dive_th": {
+      "highlights": "โมเดลมัลติโมดัลรองรับทั้งข้อความและรูปภาพ พร้อมหน้าต่างบริบทขนาดใหญ่ถึง 1 ล้านโทเค็น ทำให้ประมวลผลเอกสารขนาดยักษ์ได้ในครั้งเดียว ปรับปรุงประสิทธิภาพการใช้เหตุผล การเขียนโค้ด และงานเอเจนต์ด้วยความเร็วสูงกว่ารุ่นก่อนหน้า",
+      "pros_cons": "ข้อดีคือรองรับบริบทยาวมากและเป็นโอเพนซอร์ส เหมาะกับงานสกัดข้อมูลจากเอกสารขนาดใหญ่ ข้อจำกัดคืออาจมีต้นทุนการอนุมานสูงเมื่อใช้บริบทเต็ม และควรทดสอบความแม่นยำในงานสำคัญก่อนนำไปใช้จริง",
+      "actionable": "เริ่มทดลองสร้าง AI Agent ที่อ่านและสรุปเอกสารยาว เช่น สัญญาหรือคู่มือเทคนิค โดยส่งรูปภาพและข้อความพร้อมกัน แนะนำใช้กับงาน RAG ที่ต้องดึงบริบทจำนวนมาก หรือสร้างเครื่องมือช่วยเขียนโค้ดที่อ่านโค้ดทั้งโปรเจกต์ได้"
+    }
+  },
+  {
+    "id": "gn_744660c889e8cdfd",
+    "timestamp": "2026-12-17T17:21:04.000Z",
+    "score": 8,
+    "vendor": "Anthropic",
+    "category": "Research",
+    "title_th": "Anthropic เปิดตัว 'Claude Conjectures' การค้นพบทางชีวโมเลกุลด้วย AI พร้อมทุนวิจัย 100 ล้านดอลลาร์",
+    "summary_th": "ชุดข้อมูลข้อสันนิษฐานและการค้นพบใหม่ๆ ด้านชีวโมเลกุลที่สร้างขึ้นโดย Claude พร้อมเงินสนับสนุนการทดลองจริง\nช่วยให้นักวิทยาศาสตร์สามารถตรวจสอบสมมติฐานทางชีววิทยาที่สร้างจาก AI ได้อย่างเป็นระบบ\nนำไปใช้เป็นฐานข้อมูลอ้างอิงในการทำวิจัยเชิงลึกด้านชีววิทยาและผสานความรู้ Bio กับ LLM",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qOWNDNHpLbzdfN1RlbmtISDdkSkFXWXZROHFrME1LQTc0VWVJUk5qY0YxMXdxVUEtMFhEdkVwWmZXYjROcm8wX3ljNzNXWll5aEdtMVhSYXl6Q3JtdW1LSlBn?oc=5",
+    "deep_dive_th": {
+      "highlights": "Claude Conjectures เป็นระบบที่ใช้ Claude สร้างข้อสันนิษฐานทางชีวโมเลกุลในรูปแบบข้อมูลโครงสร้าง พร้อมเฟรมเวิร์กตรวจสอบสมมติฐานอย่างเป็นระบบ ความโดดเด่นคือการผสานความรู้ด้านชีววิทยากับ LLM เพื่อสร้างฐานข้อมูลอ้างอิงสำหรับงานวิจัยเชิงลึก และมีทุนสนับสนุนทดลองจริง 100 ล้านดอลลาร์เพื่อตรวจสอบผลในห้องปฏิบัติการ",
+      "pros_cons": "ข้อดีคือช่วยเร่งการค้นพบสมมติฐานชีวภาพ ลดเวลาการค้นหาเป้าหมายวิจัย และให้กรอบการทดสอบที่เป็นระบบ อย่างไรก็ตาม ข้อจำกัดคือข้อสันนิษฐานจาก AI อาจมีความคลาดเคลื่อนหรือผลลวง จำเป็นต้องยืนยันด้วยทดลองเปียกจริงซึ่งมีต้นทุนสูงและใช้เวลา และนักพัฒนาควรระวังเรื่องคุณภาพข้อมูลอ้างอิงก่อนนำไปใช้ในงาน production ที่ต้องการความแม่นยำสูง",
+      "actionable": "นักพัฒนาสามารถเริ่มต้นโดยใช้ Claude API สร้างไปป์ไลน์สร้างและจัดอันดับสมมติฐานชีวโมเลกุล แล้วต่อเชื่อมกับเครื่องมือ bioinformatics หรือระบบหุ่นยนต์ทดลองอัตโนมัติ แนวทางต่อยอดอื่นๆ ได้แก่ การนำข้อมูลชุดนี้ไปปรับแต่งโมเดลเฉพาะทางด้านชีววิทยา หรือสร้างแดชบอร์ดติดตามอัตราความสำเร็จของสมมติฐานที่ AI เสนอเพื่อประเมินประสิทธิภาพก่อนนำไปใช้ในงานวิจัยจริง"
+    }
+  },
+  {
+    "id": "gn_64a1a68d39c09c9b",
+    "timestamp": "2026-12-17T18:03:54.000Z",
+    "score": 7,
+    "vendor": "Anthropic",
+    "category": "Dev Tool",
+    "title_th": "ฟีเจอร์ Quick Write ใหม่ใน Claude Desktop App ให้คุณพูดแทนการพิมพ์ในทุกแอปพลิเคชัน",
+    "summary_th": "ความสามารถใหม่ใน Claude Desktop ที่ให้ผู้ใช้กดปุ่มลัดแล้วพูดเพื่อแปลงเสียงเป็นข้อความหรือให้ Claude ร่างข้อความตอบกลับ\nใช้งานสะดวกขึ้นและรองรับการพิมพ์ด้วยเสียงแบบเรียลไทม์ในเกือบทุกแอปบนคอมพิวเตอร์\nนำไปใช้เร่งความเร็วในการเขียนโค้ด อีเมล หรือเอกสารต่างๆ โดยไม่ต้องพิมพ์เอง",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jOVh5SHY0eHRCMThNUm9fRDRQaVBlaGNqZV9vVDVZSExETUh1aVRfUV9WLXBNUWppWm1qX2g4SDVncHVLaGpOTFJ5Z1JuS3dldWhFeUVERzNadTcyUVE?oc=5"
+  },
+  {
+    "id": "gn_80e47a605bebd291",
+    "timestamp": "2026-12-17T17:56:03.000Z",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Benchmark",
+    "title_th": "Perplexity CLI ขึ้นแท่นผู้นำ Coding Agent Index ด้วยสถาปัตยกรรม Dual-Model",
+    "summary_th": "ระบบ Coding Agent ของ Perplexity CLI ที่ใช้ Gemini 4 Carbon เป็นตัวสร้างโค้ดและประกบคู่กับ Claude Opus 5.5 เป็นตัวตรวจสอบ (Critic)\nทำคะแนนนำบน Artificial Analysis Coding Agent Index ได้สำเร็จจากการผสานจุดเด่นของสองโมเดล\nนำไปศึกษาเพื่อเป็นแนวทางออกแบบสถาปัตยกรรม Multi-agent สำหรับช่วยเขียนและรีวิวโค้ดในโปรเจกต์จริง",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SQm5sUnNkMF9qTFJCemg4WGRnY2VpckRPMVJzZTFIdDliRTBKNm9wclliMjI4cmxpQ1piNGp5RTBaRGNlNGpXSUxPOEFPaVQ0bFFnSTFMNmVtUHhCRGZENkEyY3oxejQ?oc=5",
+    "deep_dive_th": {
+      "highlights": "Perplexity CLI ใช้สถาปัตยกรรม Dual-Model ที่แยกบทบาทอย่างชัดเจน: Gemini 4 Carbon ทำหน้าที่สร้างโค้ด (Generator) ส่วน Claude Opus 5.5 ทำหน้าที่ตรวจสอบและวิจารณ์โค้ด (Critic) การผสานจุดเด่นของโมเดลทั้งสองช่วยยกระดับคุณภาพโค้ดจนนำไปสู่คะแนนอันดับหนึ่งบน Artificial Analysis Coding Agent Index",
+      "pros_cons": "ข้อดีคือได้ประโยชน์จากความแข็งแกร่งของโมเดลทั้งสองด้าน ทำให้โค้ดที่สร้างมีความถูกต้องและครบถ้วนมากขึ้นกว่าใช้โมเดลเดียว ข้อจำกัดคือต้นทุนและความหน่วง (latency) ที่เพิ่มขึ้นจากการเรียกโมเดลสองตัวต่อหนึ่งรอบ รวมถึงต้องเฝ้าระวังกรณีที่ตัว Critic ปฏิเสธโค้ดที่ถูกต้องหรือเห็นต่างกับ Generator จนอาจทำงานซ้ำซ้อน",
+      "actionable": "นักพัฒนาสามารถนำแนวทางนี้ไปทดลองสร้าง Multi-agent pipeline สำหรับรีวิวโค้ดในโปรเจกต์จริง โดยใช้โมเดลหนึ่งเขียนและอีกโมเดลหนึ่งวิจารณ์ก่อน merge ควรเริ่มจากงานเขียนยูนิตเทสหรือรีฟักทอร์เล็กน้อย แล้วขยายไปสู่การตรวจจับช่องโหว่ด้านความปลอดภัยและปรับปรุงประสิทธิภาพโค้ดโดยอัตโนมัติ"
+    }
+  },
+  {
     "id": "gn_a4ba1ca380209728",
     "timestamp": "2026-12-16T19:00:02.000Z",
     "score": 7,
@@ -2393,45 +2448,5 @@
     "title_th": "วิธีสลับบัญชีใช้งาน Claude Code หลายบัญชีบนเครื่องเดียวกัน",
     "summary_th": "เทคนิคการตั้งค่า Workaround สำหรับรัน Claude Code สลับหลายบัญชีบนเครื่องคอมพิวเตอร์เครื่องเดียว | แก้ข้อจำกัดที่ตัวโปรแกรมไม่มีปุ่มสลับบัญชีมาให้ในตัว | นำไปใช้จัดการ Environment และสลับใช้งานบัญชีพัฒนาหลายโปรเจกต์ได้อย่างสะดวก",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nOTJGLXZOcWFNbGZXVEI2eVBZZDB0bnIxMU1YTDdWR2h5YkVELVc1SW1fMVBPMWVHQndsT2JyYlhQMHVTU1Y2QVpaLXN3TVZ4S2tsUlVNaG9HV2M?oc=5"
-  },
-  {
-    "id": "hf_unsloth_Qwen3_8-27B-GGUF",
-    "timestamp": "2026-08-13T08:28:40.000Z",
-    "score": 8,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "โมเดล Unsloth Qwen3 ขนาด 27B ในรูปแบบ GGUF",
-    "summary_th": "โมเดลภาษาขนาดใหญ่ Qwen3 ความจุ 27B ที่ถูกปรับแต่งและแปลงเป็น GGUF โดย Unsloth | โดดเด่นเรื่องการรันบนฮาร์ดแวร์จำกัดด้วยความเร็วสูงและใช้หน่วยความจำน้อยลง | นำไปใช้รัน Local LLM, ทำ Fine-tune ต่อ หรือสร้าง Agent ส่วนตัวที่ทรงพลังบนเครื่องคอมพิวเตอร์ทั่วไป",
-    "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF"
-  },
-  {
-    "id": "hn_50506940",
-    "timestamp": "2026-11-15T13:50:51.000Z",
-    "score": 7,
-    "vendor": "Tooling",
-    "category": "Dev Tool",
-    "title_th": "db-branch: สร้าง Database Branch สำหรับ AI Agents และ CI ด้วย ZFS ในไม่กี่วินาที",
-    "summary_th": "เครื่องมือจัดการ Branch ของฐานข้อมูลผ่าน ZFS สำหรับให้นำไปใช้ทดสอบระบบ | ช่วยให้แยกสภาพแวดล้อมฐานข้อมูลได้อย่างรวดเร็ว ไม่กระทบข้อมูลหลัก และจัดการง่ายเหมือน Git branch | เหมาะสำหรับนำไปใช้ทำระบบทดสอบอัตโนมัติ (CI) หรือให้ AI Agent รันโค้ด/เขียนข้อมูลลง DB โดยไม่ทำข้อมูลพัง",
-    "url": "https://github.com/db-branch/db-branch"
-  },
-  {
-    "id": "gn_8238dbd8b7f38ad0",
-    "timestamp": "2026-11-15T02:15:14.000Z",
-    "score": 8,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "ฟีเจอร์ Code Mode ใหม่ใน Claude Code ช่วยรันคำสั่งเครื่องมือหลายตัวพร้อมกันผ่าน JavaScript",
-    "summary_th": "ฟีเจอร์ทดลองใน Claude Code 2.1.325 ที่ให้ Claude เขียนโค้ด JavaScript เพื่อรัน Tool calls หลายตัวรวดเดียวแทนการเรียกทีละตัว | ช่วยลด Latency และเพิ่มประสิทธิภาพในการทำงานที่มีความซับซ้อนสูง | นำไปประยุกต์ใช้สร้างระบบ Agent ที่ต้องเรียกใช้ API หรือ Tool จำนวนมากพร้อมกันได้อย่างรวดเร็ว",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBnTUI3RGctUzJ5Y3dDMG0zbGVmVERvYmNBOGpwOXZzckFTMWkyeWk3dUpsQ1k0bXNZX1hVTW9WeW1aS2Y3bDJadXdHRnRQZGZTSUpTMlNWSWNfM09tQVNBS0pB?oc=5"
-  },
-  {
-    "id": "gn_605968ef9ede628f",
-    "timestamp": "2026-11-14T10:59:55.000Z",
-    "score": 8,
-    "vendor": "Google",
-    "category": "Model Release",
-    "title_th": "แนวทางการใช้งานตระกูลโมเดล Gemini 4 (Carbon, Argon, Hydrogen)",
-    "summary_th": "คำแนะนำการเลือกใช้โมเดล Gemini 4 โดย Carbon และ Argon เป็นระดับ Frontier เน้นความฉลาด ส่วน Hydrogen เน้นความเร็วและประหยัดสำหรับงานทั่วไป | ช่วยให้เลือกใช้โมเดลได้ตรงตามโจทย์ความคุ้มค่าและประสิทธิภาพ | นำไปปรับใช้สถาปัตยกรรมแบบ Multi-agent โดยใช้ Hydrogen เป็น Sub-agent เพื่อลดต้นทุนโทเค็น",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qb3RiTmhXTU5mTUFyTDNEOXJhMmdmcUo5eGt3cEVuU2RPX2hyVER6Y1c5OUJzUXp2SlNBb2h3WU5fMy15SmowV2NyZFVsMVdCM1NLYUZXdVZiRTJsTGxN?oc=5"
   }
 ]

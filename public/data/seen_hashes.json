@@ -1,4 +1,15 @@
 [
+  "or_mistralai_mistral-5-flash",
+  "or_mistralai_mistral-5-nano",
+  "hf_mistralai_NemoChonk-Nano-95B-A7B-Preview",
+  "hn_50938868",
+  "hn_50938539",
+  "hn_50935626",
+  "bsky_bafyreih6rtvfakmrjhcxkbhbmhp7cee7omyqfv3ep63cku6p7ajpevinam",
+  "gn_744660c889e8cdfd",
+  "gn_64a1a68d39c09c9b",
+  "gn_5398e73e261744ca",
+  "gn_80e47a605bebd291",
   "hn_50935789",
   "gn_a4ba1ca380209728",
   "gn_18a93bc24c0d1e34",
@@ -487,16 +498,5 @@
   "gn_721ff81b722d1f1c",
   "gn_66f7ed9f602fa7cb",
   "gn_6b43dfdfe258ecc3",
-  "hf_llamaindex_OCRia-nano-1",
-  "hn_50631791",
-  "gn_e849532fc8a59afb",
-  "gn_b076619196e0060e",
-  "gn_f6304c0fc618840e",
-  "gn_b2c9738fac110c78",
-  "gn_0b257e41dfe79e8d",
-  "hf_prism-ml_Ternary-Bonsai-2_5-27B-GGUF",
-  "hn_50638220",
-  "hn_50637871",
-  "hn_50638070",
-  "hn_50630809"
+  "hf_llamaindex_OCRia-nano-1"
 ]
