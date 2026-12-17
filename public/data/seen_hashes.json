@@ -1,4 +1,10 @@
 [
+  "hn_50942629",
+  "hn_50943885",
+  "hn_50943084",
+  "bsky_bafyreicgshthv5zf4ftgco7yxptrzkiahqcerala77jtkfmkffbvp5r54u",
+  "bsky_bafyreigqi7wllfwo7zbniotttkwdqko5rkebspf3yn452eamot5nmbumki",
+  "bsky_bafyreihrdaspo2f4bvq2ot2pruzwdgb5pf5jvh6fv2u4kp4gvihfkp7lgy",
   "or_mistralai_mistral-5-flash",
   "or_mistralai_mistral-5-nano",
   "hf_mistralai_NemoChonk-Nano-95B-A7B-Preview",
@@ -492,11 +498,5 @@
   "hn_50648050",
   "hn_50601280",
   "hn_50647673",
-  "hn_50648365",
-  "hn_50611593",
-  "bsky_bafyreicdhc2vr3nh2kjdmy7362p6lqfg4a4bzrjdcsw3szyil2aimlrt3m",
-  "gn_721ff81b722d1f1c",
-  "gn_66f7ed9f602fa7cb",
-  "gn_6b43dfdfe258ecc3",
-  "hf_llamaindex_OCRia-nano-1"
+  "hn_50648365"
 ]

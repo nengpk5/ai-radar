@@ -1,5 +1,15 @@
 [
   {
+    "id": "hn_50943885",
+    "timestamp": "2026-12-17T22:30:17.000Z",
+    "score": 6,
+    "vendor": "DeepSeek",
+    "category": "Dev Tool",
+    "title_th": "DeepSeek Harness Plugins ชุดเครื่องมือเสริมสำหรับจัดการเวิร์กโฟลว์ AI",
+    "summary_th": "คือชุดปลั๊กอินสำหรับจัดการระบบ DeepSeek Harness ทั้ง Kanban, Handoff, Sidecar และ YAML Workflows | ช่วยให้การจัดการงานและเชื่อมต่อระบบทำได้เป็นระบบและยืดหยุ่นขึ้น | นำไปประยุกต์ใช้สร้างและควบคุมระบบ Agentic Workflows ในโปรเจกต์จริงได้",
+    "url": "https://lukstei.com/dsh-plugins/"
+  },
+  {
     "id": "or_mistralai_mistral-5-flash",
     "timestamp": "2026-12-17T15:51:29.000Z",
     "score": 8,
@@ -2438,15 +2448,5 @@
     "title_th": "Nous กำลังร่วมมือกับ Google เพื่อรองรับ Gemini Subscription บน Hermes",
     "summary_th": "การเชื่อมต่อแพ็กเกจสมาชิก Gemini ที่มีอยู่เข้ากับ Hermes แทนการบังคับใช้เฉพาะ API Key | สะดวกและประหยัดค่าใช้จ่ายขึ้นสำหรับผู้ใช้งานแพ็กเกจรายเดือนอยู่แล้ว | นำไปใช้พัฒนา Workflow หรือ Agent ที่เชื่อมต่อผ่าน Hermes ได้อย่างไร้รอยต่อยิ่งขึ้น",
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwQlY2WDY2WFd1VnpJcGdtZjFpTjF5aXJjV19MZ3VLSjVQVnhLNEtsbDhscGxFOU9QMGd3YW14RzlWLUNLT21HMzE5eXlJSXpuT0JYOWJpaHVka3R4M253VEpsRWY?oc=5"
-  },
-  {
-    "id": "gn_28dd6ffdbb2be430",
-    "timestamp": "2026-11-15T12:19:34.000Z",
-    "score": 5,
-    "vendor": "Tooling",
-    "category": "Dev Tool",
-    "title_th": "วิธีสลับบัญชีใช้งาน Claude Code หลายบัญชีบนเครื่องเดียวกัน",
-    "summary_th": "เทคนิคการตั้งค่า Workaround สำหรับรัน Claude Code สลับหลายบัญชีบนเครื่องคอมพิวเตอร์เครื่องเดียว | แก้ข้อจำกัดที่ตัวโปรแกรมไม่มีปุ่มสลับบัญชีมาให้ในตัว | นำไปใช้จัดการ Environment และสลับใช้งานบัญชีพัฒนาหลายโปรเจกต์ได้อย่างสะดวก",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nOTJGLXZOcWFNbGZXVEI2eVBZZDB0bnIxMU1YTDdWR2h5YkVELVc1SW1fMVBPMWVHQndsT2JyYlhQMHVTU1Y2QVpaLXN3TVZ4S2tsUlVNaG9HV2M?oc=5"
   }
 ]
