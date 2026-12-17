@@ -1,5 +1,30 @@
 [
   {
+    "id": "gn_a4ba1ca380209728",
+    "timestamp": "2026-12-16T19:00:02.000Z",
+    "score": 7,
+    "vendor": "Anthropic",
+    "category": "Dev Tool",
+    "title_th": "Anthropic เปิดตัว Rust SDK อย่างเป็นทางการในสถานะ Public Beta",
+    "summary_th": "เป็นไลบรารีอย่างเป็นทางการสำหรับเรียกใช้ Messages API และ Claude Managed Agents ผ่านภาษา Rust | ช่วยให้การเชื่อมต่อปลอดภัยและมีประสิทธิภาพสูงขึ้นด้วย Type Safety ของ Rust | เหมาะสำหรับนำไปสร้างระบบ Backend หรือ Agent ที่ต้องการความเร็วและความเสถียรสูง",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DMDN4U0dyMmVLNEJFQXg0b0dENGRYSGJjMFJjdGNvUjJ4Mk9fLTlMWHE0Wk95cFJNb0JWMHpjbU5nVEZ3LTZBV3Q3MDBUUmxsR1RFOU5GcHMwank4bEZ2eQ?oc=5"
+  },
+  {
+    "id": "gn_18a93bc24c0d1e34",
+    "timestamp": "2026-12-16T16:01:31.000Z",
+    "score": 9,
+    "vendor": "Google",
+    "category": "Model Release",
+    "title_th": "เปิดตัว Gemini Titanium โมเดลระดับ Frontier สำหรับงาน Cybersecurity",
+    "summary_th": "โมเดล AI เฉพาะทางที่ออกแบบมาเพื่อตรวจจับและแก้ไขช่องโหว่ความปลอดภัยโดยเฉพาะ | มีประสิทธิภาพเหนือกว่าโมเดลทั่วไปในด้านการทำ Patching และ Penetration Testing | ใช้เป็นเครื่องมือหลักในการทำ Automated Security Auditing และป้องกันการโจมตีทางไซเบอร์แบบอัตโนมัติ",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DMTBfSTVSc3pFdzM2QXVRYXptcXRYdjlfaVllbGtQOVBEVkVqU0dmTHFDSWRzcGlLMXRvWHRpSkRIdXlQdi1PeWFJb1lFTDh5NE4xVVFkWjRYY0dCWE1mU09XV2Q1dw?oc=5",
+    "deep_dive_th": {
+      "highlights": "Gemini Titanium ออกแบบสถาปัตยกรรมเฉพาะสำหรับงานความปลอดภัยไซเบอร์ ทำให้มีประสิทธิภาพเหนือกว่าโมเดลทั่วไปในด้านการตรวจจับช่องโหว่ การเขียน patch อัตโนมัติ และการจำลอง penetration testing รองรับการทำ automated security auditing แบบ end-to-end ได้อย่างมีประสิทธิภาพ",
+      "pros_cons": "ข้อเด่นคือลดระยะเวลาในการแก้ไขช่องโหว่และเพิ่มความครอบคลุมของการทดสอบความปลอดภัย เหมาะเป็นเครื่องมือหลักสำหรับทีม security ที่ต้องการ automation ในระดับ production แต่ยังมีข้อจำกัดเรื่อง false positive ในระบบซับซ้อน ต้องมีมนุษย์ควบคุมก่อนdeploy และต้องพิจารณาด้าน data privacy เมื่อส่งข้อมูลระบบเข้าสู่โมเดล",
+      "actionable": "นักพัฒนาสามารถทดลองเชื่อมต่อ Gemini Titanium เข้ากับ CI/CD pipeline เพื่อทำ automated security scanning ก่อนปล่อย release หรือใช้เป็น copilot สำหรับทีม red team ในการจำลองการโจมตี แนะนำเริ่มต้นใน sandbox แยกต่างหาก ทดสอบความเสถียรแล้วค่อยขยายไปสู่ production monitoring แบบค่อยเป็นค่อยไป"
+    }
+  },
+  {
     "id": "gn_803c0cdcc6690a8b",
     "timestamp": "2026-12-16T16:01:17.000Z",
     "score": 9,
@@ -2408,25 +2433,5 @@
     "title_th": "แนวทางการใช้งานตระกูลโมเดล Gemini 4 (Carbon, Argon, Hydrogen)",
     "summary_th": "คำแนะนำการเลือกใช้โมเดล Gemini 4 โดย Carbon และ Argon เป็นระดับ Frontier เน้นความฉลาด ส่วน Hydrogen เน้นความเร็วและประหยัดสำหรับงานทั่วไป | ช่วยให้เลือกใช้โมเดลได้ตรงตามโจทย์ความคุ้มค่าและประสิทธิภาพ | นำไปปรับใช้สถาปัตยกรรมแบบ Multi-agent โดยใช้ Hydrogen เป็น Sub-agent เพื่อลดต้นทุนโทเค็น",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qb3RiTmhXTU5mTUFyTDNEOXJhMmdmcUo5eGt3cEVuU2RPX2hyVER6Y1c5OUJzUXp2SlNBb2h3WU5fMy15SmowV2NyZFVsMVdCM1NLYUZXdVZiRTJsTGxN?oc=5"
-  },
-  {
-    "id": "hn_50503930",
-    "timestamp": "2026-11-15T04:09:11.000Z",
-    "score": 8,
-    "vendor": "OpenSource",
-    "category": "Dev Tool",
-    "title_th": "เปิดตัว Turbo-Browser-MCP เครื่องมือจัดการ DOM และฟอร์มสำหรับ Model Context Protocol (MCP)",
-    "summary_th": "เครื่องมือช่วยจัดการ Browser automation ผ่าน MCP ที่รองรับการทำ Batch forms, ตรวจจับ DOM deltas และระบบป้องกันการ submit ซ้ำ | ทำงานได้เร็วยและมีประสิทธิภาพกว่าการสั่งงานผ่าน Browser ทั่วไป | นำไปประยุกต์สร้าง AI Agent ที่ต้องการโต้ตอบกับหน้าเว็บ ซับซ้อนได้อย่างแม่นยำยิ่งขึ้น",
-    "url": "https://github.com/Tthanh2k6/turbo-browser-mcp"
-  },
-  {
-    "id": "hn_50497589",
-    "timestamp": "2026-11-14T15:04:15.000Z",
-    "score": 6,
-    "vendor": "DeepSeek",
-    "category": "Research",
-    "title_th": "DeepSeek V3 เขียนด้วย Jax เพียวๆ ในโค้ดเพียง ~200 บรรทัด",
-    "summary_th": "โปรเจกต์โอเพนซอร์สจำลองสถาปัตยกรรม DeepSeek V3 ด้วย JAX ความยาวเพียง 200 บรรทัด | ช่วยให้เข้าใจกลไกภายในและการรันบนฮาร์ดแวร์ TPU ได้ง่ายขึ้นโดยไม่ต้องพึ่งพาโค้ดที่ซับซ้อน | นำไปศึกษาเพื่อต่อยอดการทำ Custom Training บน Google TPU หรือปรับแต่งโมเดลในระดับ Low-level ได้",
-    "url": "https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax"
   }
 ]
