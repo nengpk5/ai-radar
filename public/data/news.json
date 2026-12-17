@@ -1,5 +1,50 @@
 [
   {
+    "id": "gn_2e619346b62bbae9",
+    "timestamp": "2026-12-16T20:28:53.000Z",
+    "score": 8,
+    "vendor": "Google",
+    "category": "Model Release",
+    "title_th": "Google เปิดตัว Gemini Agent ตัวใหม่ให้ผู้ใช้ทั่วไปใช้งานฟรี",
+    "summary_th": "คืออะไร: ระบบ AI Agent จาก Google ที่รวมการจัดการงาน แชท และตารางเวลาไว้ในที่เดียว | ดีกว่าเดิมยังไง: ทำงานเชิงรุก คอยเตือนก่อนงานหลุด และรองรับการสั่งงานทั้งพิมพ์และเสียงอย่างลื่นไหล | เอาไปใช้อะไรต่อได้: นำมาประยุกต์เป็นผู้ช่วยส่วนตัวในการทำงานอัตโนมัติและจัดการเวิร์กโฟลว์ประจำวัน",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQSmFwRGxkWk9fU01RSzluQlBGV1p6TTlYeXlIWTBCT0tLb2V0Rjk3TldkbWhjemh3b3RFeUtUSHlFdmZvRXpUXzdBSDJ4d0xhUjUwNS0wQ0tYNVJ3cDRJ?oc=5",
+    "deep_dive_th": {
+      "highlights": "Gemini Agent รวมระบบจัดการงาน แชท และปฏิทินไว้ในสถาปัตยกรรมเดียว เปลี่ยนจากโมเดลตอบสนองทั่วไปเป็นเอเจนต์เชิงรุกที่วางแผนและเตือนล่วงหน้าได้ รองรับอินพุตทั้งพิมพ์และเสียงผ่านโมเดลมัลติโมดัลตัวล่าสุด",
+      "pros_cons": "ข้อดีคือช่วยลดงานบริหารตารางและติดตามงานด้วยมือผ่านการแจ้งเตือนเชิงรุก ข้อจำกัดคือยังขาดรายละเอียดเรื่อง SLA ความแม่นยำภาษาไทย และเครื่องมือควบคุมระดับองค์กร เช่น audit trail และ privacy guardrails ที่จำเป็นก่อนนำไปใช้จริงบน production",
+      "actionable": "นักพัฒนาสามารถทดลองเชื่อมต่อ Gemini Agent กับปฏิทินและอีเมลผ่าน API หรือ webhook เพื่อสร้าง workflow จัดการนัดหมายอัตโนมัติ เหมาะสำหรับต้นแบบผู้ช่วยส่วนตัวจัดลำดับงานประจำวันในสภาพแวดล้อมทดลองก่อนขยายไปสู่ระบบจริง"
+    }
+  },
+  {
+    "id": "gn_30708e5d3920531e",
+    "timestamp": "2026-12-16T17:09:09.000Z",
+    "score": 8,
+    "vendor": "Google",
+    "category": "Dev Tool",
+    "title_th": "Google เปิดตัวแอป Gemini บน Windows พร้อมคีย์ลัด Alt+G และเชื่อมต่อโฟลเดอร์เครื่อง",
+    "summary_th": "คืออะไร: แอปพลิเคชัน Gemini บน Windows ที่เรียกใช้งานง่ายผ่านปุ่ม Alt+G และเชื่อมต่อไฟล์ในเครื่องได้ | ดีกว่าเดิมยังไง: เรียก Mini Chat ทับแอปอื่นได้ทันที แชร์หน้าจอเพื่อขอความช่วยเหลือ และจัดการแก้ไขไฟล์ใน Local PC ได้สะดวกรวดเร็ว | เอาไปใช้อะไรต่อได้: ใช้เป็นเครื่องมือช่วยเขียนโค้ด จัดการไฟล์ หรือสืบค้นข้อมูลระหว่างพัฒนาโปรแกรมบน Windows",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PbVZMeGxybTE4MklJM05PUmlrZUE3UTVJWUpKMHBUZ1k1QThMNGFNcDNsaVdib3NEcHoza1BxWjNYVjZSTHBzVmthMUs1dVRwTWM4Y1RFeDVQblIwRmc0?oc=5",
+    "deep_dive_th": {
+      "highlights": "แอป Gemini บน Windows เข้าถึงได้ด่วนผ่านคีย์ลัด Alt+G พร้อม Mini Chat แบบ overlay ที่ทับแอปอื่นได้ทันทีโดยไม่ต้องสลับหน้าต่าง สถาปัตยกรรมใหม่รองรับการเชื่อมต่อโฟลเดอร์ในเครื่องและแชร์หน้าจอเพื่อเพิ่มบริบทแบบเรียลไทม์ แตกต่างจากเว็บแอปเดิมที่ต้องเปิดเบราว์เซอร์และอัปโหลดไฟล์ด้วยตนเอง",
+      "pros_cons": "ข้อดีคือลดบริบทสวิตช์ิงระหว่าง IDE กับแชทบอท เข้าถึงไฟล์โปรเจกต์ในเครื่องได้โดยตรง และเหมาะกับการดีบักหรือรีแฟกทอร์แบบเรียลไทม์ ข้อจำกัดคือรองรับเฉพาะ Windows เท่านั้น และการอนุญาตเข้าถึงโฟลเดอร์ในเครื่องรวมถึงแชร์หน้าจออาจมีความเสี่ยงด้านความปลอดภัยหากตั้งค่าสิทธิ์ไม่รัดกุม",
+      "actionable": "นักพัฒนาสามารถทดลองเชื่อมต่อโฟลเดอร์โปรเจกต์กับ Gemini เพื่อให้ช่วยอธิบายโค้ดหรือเขียนยูนิตเทสต์จากไฟล์จริงได้ทันที เหมาะกับใช้เป็นเครื่องมือช่วยรีวิว Pull Request หรือสืบค้นเอกสารเทคนิคในเครื่องขณะเขียนโปรแกรม ไอเดียต่อยอดคือสร้างสคริปต์อัตโนมัติร่วมกับ Gemini เพื่อจัดการไฟล์ Log หรือรีแฟกทอร์โค้ดเก่าบน Windows โดยตรง"
+    }
+  },
+  {
+    "id": "gn_59cc97a6bdd6f3e6",
+    "timestamp": "2026-12-16T16:01:46.000Z",
+    "score": 9,
+    "vendor": "Google",
+    "category": "Model Release",
+    "title_th": "Google เปิดตัว Gemini Titanium โมเดล AI ด้านความปลอดภัยไซเบอร์ระดับแนวหน้า",
+    "summary_th": "คืออะไร: โมเดล AI เฉพาะทางด้าน Cybersecurity ระดับพรีเมียมสำหรับพันธมิตรที่ได้รับการอนุมัติ | ดีกว่าเดิมยังไง: มีความสามารถสูงในการหาช่องโหว่ ทำ Patch วิเคราะห์มัลแวร์เชิงลึก (Reverse Engineering) และทำ Autonomous Security Operations | เอาไปใช้อะไรต่อได้: ใช้ยกระดับความปลอดภัยองค์กร ตรวจสอบช่องโหว่ของระบบ และทำ Red Teaming ให้กับระบบ AI อื่นๆ",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nRERQaUNkbXJNdzY5S3lSc1ZLbkE3c3JHTmJDSjFJTXJWaDQ1cG1ZZlJiM0ZmU2Q0cU5CVFo0MWZTQkFBREJTVENVc2FoWnlLTlpkOGRKTG56MDg?oc=5",
+    "deep_dive_th": {
+      "highlights": "โมเดลนี้ถูกออกแบบมาเฉพาะด้านความปลอดภัยไซเบอร์ รองรับการค้นหาช่องโหว่ การสร้างแพทช์ และวิศวกรรมย้อนมัลแวร์ (Reverse Engineering) ได้ในตัว โครงสร้างเน้นรองรับ Security Operations แบบอัตโนมัติ (Autonomous SecOps) แตกต่างจากโมเดลภาษาทั่วไปที่เน้นบทสนทนา",
+      "pros_cons": "ข้อดีคือมีความสามารถสูงด้าน Reverse Engineering และทำ Red Teaming กับระบบ AI อื่นได้อย่างลึกซึ้ง เหมาะสำหรับทีมรักษาความปลอดภัยองค์กรที่มีความเชี่ยวชาญ ข้อจำกัดคือเปิดให้เฉพาะพันธมิตรที่ได้รับอนุมัติเท่านั้น และควรมีมนุษย์ควบคุมก่อนนำผลลัพธ์ไปใช้จริงในสภาพแวดล้อม Production",
+      "actionable": "นักพัฒนาและ AI Engineer สามารถขอเข้าร่วมโปรแกรมพันธมิตรของ Google เพื่อทดลองใช้ผ่าน API แนะนำให้เริ่มต้นจากการใช้ตรวจจับช่องโหว่ในโค้ดโอเพนซอร์ส และทำ Red Teaming กับโมเดล AI ภายในองค์กร ต่อยอดสร้างระบบ Patch อัตโนมัติหรือแพลตฟอร์ม Autonomous SOC สำหรับทีมรักษาความปลอดภัยได้ในอนาคต"
+    }
+  },
+  {
     "id": "hn_50921547",
     "timestamp": "2026-12-16T16:03:28.000Z",
     "score": 9,
@@ -2378,35 +2423,5 @@
     "title_th": "Google ประกาศอัปเดตใหญ่ประจำสัปดาห์: เปิดตัว TPU รุ่นที่ 8, Gemini 4 Carbon และ Gemini Decisions API",
     "summary_th": "ชุดการเปิดตัวเทคโนโลยีใหม่จาก Google ทั้งฮาร์ดแวร์ TPU รุ่นใหม่, โมเดล Gemini 4 Carbon และ Decisions API ใน AI Studio | เพิ่มประสิทธิภาพการประมวลผลและการตัดสินใจของโมเดลให้แม่นยำและรวดเร็วยิ่งขึ้น | นำ API ใหม่ไปพัฒนา Agent ที่ซับซ้อนและใช้งานโมเดลรุ่นล่าสุดในการตัดสินใจอัตโนมัติ",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE11Z1Y3RFVvVDFkenZiaW1Gd0dnVFUwUjh5RlJLdmFJc19qWG93ZGZvNVdkRnlEQzVJWldyLUF6ajlBNDhKZFhkcHlYYUtYS2ZrM0xsanRHNE5Wa1JGY09IRmNVdw?oc=5"
-  },
-  {
-    "id": "hn_50492141",
-    "timestamp": "2026-11-14T00:28:11.000Z",
-    "score": 9,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "Anthropic อัปเดต Claude Code Projects ให้รันงานพร้อมกันแบบคู่ขนานได้",
-    "summary_th": "การอัปเดตฟีเจอร์ Projects ใน Claude Code ให้ AI ทำงานหลายเธรดพร้อมกันและมีระบบประสานงานที่รวดเร็วขึ้น | ช่วยให้จัดการงานพัฒนาซอฟต์แวร์ขนาดใหญ่ได้เร็วและมีประสิทธิภาพสูงกว่าเดิม | นำไปใช้ทำ Code Refactoring หรือพัฒนาฟีเจอร์หลายตัวพร้อมกันผ่าน CLI ได้ทันที",
-    "url": "https://claude.com/resources/articles/projects-redesigned"
-  },
-  {
-    "id": "hn_50492877",
-    "timestamp": "2026-11-14T02:05:37.000Z",
-    "score": 8,
-    "vendor": "OpenSource",
-    "category": "Dev Tool",
-    "title_th": "Llama.cpp ปล่อยเวอร์ชัน v1.0 พร้อมแอปพลิเคชันเนทีฟสำหรับ macOS",
-    "summary_th": "เฟรมเวิร์กยอดฮิตสำหรับการรันโมเดลภาษาขนาดใหญ่บนฮาร์ดแวร์ทั่วไปอัปเดตถึง v1.0 แล้ว | ใช้งานง่ายขึ้นด้วยแอป macOS แบบ Native โดยไม่ต้องตั้งค่าผ่าน Terminal ซับซ้อน | นำไปใช้รัน Local LLM บน Mac เพื่อพัฒนาแอป AI ส่วนตัวหรือทดสอบโมเดลแบบออฟไลน์",
-    "url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1"
-  },
-  {
-    "id": "or_inclusionai_ling-3_2-flash_free",
-    "timestamp": "2026-11-13T17:45:58.000Z",
-    "score": 7,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "โมเดลผสม Ling 3.2 Flash รองรับ Context 1M บน OpenRouter",
-    "summary_th": "คือโมเดล AI แบบ Hybrid reasoning จาก inclusionAI ที่รองรับทั้งข้อความและรูปภาพ พร้อม Context Window ขนาดใหญ่ถึง 1M และรับรูปภาพได้สูงสุด 200 รูปต่อ Request | ดีกว่าเดิมตรงที่ประมวลผลข้อมูลปริมาณมหาศาลได้ในครั้งเดียวและเปิดให้ใช้ฟรี | นำไปประยุกต์ใช้สร้างแอปพลิเคชันวิเคราะห์เอกสารยาวๆ หรือระบบ Multimodal RAG ได้",
-    "url": "https://openrouter.ai/inclusionai/ling-3.2-flash:free"
   }
 ]
