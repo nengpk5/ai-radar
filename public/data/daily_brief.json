@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-16T11:50:02.560Z",
-  "date_th": "16 ธ.ค. 2569",
-  "headline_th": "OpenAI เปิดตัว GPT-6.3 Astra ลุยวิดีโอและโมเดล 3 มิติ พร้อมเครื่องมือ Web Agent และ Open Weights รุ่นใหม่ที่วิศวกร AI ต้องจับตา",
-  "trend_th": "เทรนด์วันนี้คือการขยายขอบเขตโมเดลไปสู่มีเดียมัลติมีเดียและโลกกายภาพ พร้อมทั้งระบบนิเวศเครื่องมือสำหรับสร้าง AI Agent ที่ทำงานบนเบราว์เซอร์และรันโค้ดอย่างปลอดภัยมากขึ้น",
+  "generated_at": "2026-12-17T06:12:23.534Z",
+  "date_th": "17 ธ.ค. 2569",
+  "headline_th": "Google ปล่อย Gemini ตัวใหม่สองรุ่นเน้นตัดสินใจเรียลไทม์และมั่นคงปลอดภัย ในขณะ DeepSeek อัปเกรดโมเดลเขียนโค้ดระดับแนวหน้า",
+  "trend_th": "แนวโน้มวันนี้มุ่งสู่โมเดลเฉพาะทางที่มีหน่วงน้อยและตัดสินใจแบบเรียลไทม์ รวมถึงโมเดลโอเพนน้ำหนักที่มุ่งประสิทธิภาพด้านโค้ดและความปลอดภัยไซเบอร์ วิศวกรควรจับตาการนำโมเดลเหล่านี้ไปฝังในเอเจนต์อัตโนมัติและระบบรักษาความปลอดภัย",
   "top_stories": [
     {
-      "title_th": "GPT-6.3 Astra ยกระดับวิดีโอและโมเดล 3 มิติ",
-      "why_it_matters": "โมเดลมัลติมีเดียรุ่นใหม่จาก OpenAI ช่วยให้วิศวกรสร้างวิดีโอและโมเดล 3 มิติได้สมจริงและเร็วขึ้น เหมาะสำหรับต่อยอดงาน Generative Media และจำลองสภาพแวดล้อมเสมือนจริง",
-      "vendor": "OpenAI",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+      "title_th": "เปิดตัว Gemini Decision 2 โมเดลตัดสินใจระดับ SOTA",
+      "why_it_matters": "รองรับมัลติโมดัล หน่วงต่ำเพียง 120-170 มิลลิวินาที และต้นทุนต่ำ เหมาะสำหรับฝังเป็นสมองของเอเจนต์ที่ต้องตอบสนองแบบเรียลไทม์",
+      "vendor": "Google",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6Vm4zOE1nLWNtb0ZTZFNqSnZHa2c0TVp1Ny12OC1HV25tZWgyVnAyVHpVRjJjUnFtVHhwSXI5aEVVZ2dFRDFOT25qX3M1RkNwZ2kxbUhScXByUUlBbzQtUm9QRE0zQQ?oc=5"
     },
     {
-      "title_th": "Perplexity เปิด Browser in the Agent API สร้าง Web Agent ได้เสถียรขึ้น",
-      "why_it_matters": "API จำลองเบราว์เซอร์ช่วยให้เอเจนต์โต้ตอบหน้าเว็บและทำเว็บออโตเมชันได้มีเสถียรภาพ วิศวกรนำไปสร้าง Web-scraping Agent หรือ AI Assistant ที่ทำงานแทนผู้ใช้ได้ทันที",
-      "vendor": "Tooling",
-      "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api"
+      "title_th": "Google เปิดตัว Gemini Titanium โมเดล AI เฉพาะทางด้านไซเบอร์เซียวิตี้",
+      "why_it_matters": "มุ่งงานด้านความปลอดภัยไซเบอร์ หาช่องโหว่ วิเคราะห์มัลแวร์ และทำ Autonomous Security Operations ช่วยให้ทีมวิศวกรเสริมระบบป้องกันและ Red Teaming ระบบ AI ได้ดียิ่งขึ้น",
+      "vendor": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
     },
     {
-      "title_th": "Ideogram 4.6 Dev เผยแพร่ Open Weights ขนาด 9.3B ลง GPU 24GB ตัวเดียวได้",
-      "why_it_matters": "โมเดลสร้างและแก้ไขภาพแบบ Multi-turn ที่รันบนการ์ดจอตัวเดียวได้ ช่วยให้องค์กร Self-host ระบบ GenAI สำหรับงานกราฟิกและ Design Pipeline โดยประหยัดทรัพยากร",
-      "vendor": "OpenSource",
-      "url": "https://bsky.app/profile/altryne.bsky.social/post/3n4o5fnftmd2n"
+      "title_th": "DeepSeek V4.1 Flash 1214 อัปเกรดประสิทธิภาพงาน Coding",
+      "why_it_matters": "ทำคะแนน Coding Agent Index สูงขึ้น 12 จุด เทียบเท่าระดับท็อปแต่เป็น Open Weights ใช้เป็นโมเดลหลักสำหรับ Coding Assistant และ Agent ได้อย่างคุ้มค่า",
+      "vendor": "DeepSeek",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UekhiQ3kzNEVjLTdRaFZTTkNZTE04MXVacS1NaldSSS1mZ2NfWnhaWmFzZlpxT1E2UDYxQmwtejJtbzFZeGxsTmpfZnhvTmotT2NxSmJ0eFZhSElySkkzUk5mRGYwVkk?oc=5"
     }
   ],
   "model_used": "nvidia/nemotron-3.5-super-vl:free"
