@@ -1,5 +1,55 @@
 [
   {
+    "id": "or_deepseek_deepseek-v4_1-flash-1214_tee",
+    "timestamp": "2026-12-14T12:23:00.000Z",
+    "score": 8,
+    "vendor": "DeepSeek",
+    "category": "Model Release",
+    "title_th": "DeepSeek ปล่อยโมเดลใหม่ V4.1 Flash สำหรับ Coding Agents",
+    "summary_th": "โมเดลประมวลผลความเร็วสูงที่ออกแบบมาสำหรับ Coding agents และ Computer use โดยเฉพาะ | รองรับการรัน Parallel tool calls ช่วยให้เอเจนต์ทำงานแยกย่อยหลายงานพร้อมกันได้มีประสิทธิภาพมากขึ้น | นำไปพัฒนา AI Developer Tools, Coding Assistants หรือระบบสั่งการคอมพิวเตอร์อัตโนมัติ",
+    "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:tee",
+    "deep_dive_th": {
+      "highlights": "โมเดล V4.1 Flash ออกแบบมาเพื่อความเร็วสูงในการทำงานกับ Coding Agents และ Computer Use โดยตรง จุดเด่นสำคัญคือรองรับ Parallel tool calls ทำให้เอเจนต์เรียกใช้เครื่องมือหลายตัวพร้อมกัน ลดเวลารอระหว่างขั้นตอน และเพิ่มประสิทธิภาพการทำงานแบบ Multi-step เมื่อเทียบกับรุ่นก่อนที่ประมวลผลเครื่องมือแบบลำดับขั้น",
+      "pros_cons": "ข้อดีหลักคือการตอบสนองรวดเร็ว เหมาะกับงานตัวแทนที่ต้องเรียก API หรือคำสั่งระบบซ้ำๆ หลายรอบ และมีต้นทุนการใช้งานต่ำกว่ารุ่นเต็ม ข้อจำกัดคือความสามารถในการคิดวิเคราะห์ซับซ้อนอาจด้อยกว่ารุ่น flagship ควรทดสอบก่อนนำไปใช้จริงบน Production โดยเฉพาะงานเขียนโค้ดที่ต้องการความแม่นยำสูง",
+      "actionable": "นักพัฒนาสามารถเริ่มทดลองผ่าน OpenRouter โดยสร้าง Coding Assistant ที่เรียกเครื่องมือพัฒนาพร้อมกัน เช่น รันทดสอบ ลินต์ และแก้ไขโค้ดแบบขนาน หรือนำไปพัฒนาระบบ Computer use ควบคุมเบราว์เซอร์และเทอร์มินัลอัตโนมัติ แนะนำให้วัดผลกับ benchmark เช่น SWE-bench ก่อน Deploy สู่ระบบจริง"
+    }
+  },
+  {
+    "id": "gn_cfa7675a7c2be48d",
+    "timestamp": "2026-12-17T19:07:10.000Z",
+    "score": 8,
+    "vendor": "Anthropic",
+    "category": "Dev Tool",
+    "title_th": "Claude Platform เปิดฟีเจอร์ Zero Data Retention (ZDR) แบบ Public Beta",
+    "summary_th": "นโยบายความปลอดภัยและการไม่เก็บบันทึกข้อมูลลูกค้าบนแพลตฟอร์ม Claude สำหรับภาคธุรกิจ | ช่วยให้องค์กรปฏิบัติตามกฎระเบียบความเป็นส่วนตัวที่เข้มงวดได้ดีขึ้นด้วย Enterprise Frontier Safeguards | นำไปประยุกต์ใช้สร้างแอปพลิเคชันองค์กรที่ต้องจัดการกับข้อมูลอ่อนไหวและความลับทางธุรกิจ",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zYWh3SXRMekJSbHpzOTY1a1IxVk5wdXNGNU9WeFJtOEFyanFWTzRiN0g2dzM5T0x4SEEwSENfYXdFQzdQTzhJSFJiWXVZUU5paWloc1N4cmROckVRQ1E?oc=5",
+    "deep_dive_th": {
+      "highlights": "ระบบ Zero Data Retention (ZDR) แบบ Public Beta หยุดการเก็บบันทึกข้อมูลลูกค้าบนแพลตฟอร์ม Claude โดยสิ้นเชิง ต่างจากรุ่นก่อนที่อาจมีการเก็บ log ไว้สำหรับปรับปรุงโมเดลหรือตรวจสอบการใช้งาน รองรับ Enterprise Frontier Safeguards สำหรับองค์กรที่ต้องการควบคุมข้อมูลอ่อนไหวอย่างเข้มงวด",
+      "pros_cons": "ข้อดีคือช่วยให้องค์กรปฏิบัติตามกฎหมายคุ้มครองข้อมูลส่วนบุคคล เช่น PDPA หรือ GDPR ได้ง่ายขึ้น และเหมาะกับแอปที่จัดการความลับทางธุรกิจ ข้อจำกัดคือยังอยู่ในช่วง Public Beta อาจมีการเปลี่ยนแปลงสเปก และการไม่เก็บ log อาจทำให้การสอบสวนเหตุการณ์หรือ Debugging บน Production ทำได้ยากขึ้น",
+      "actionable": "นักพัฒนาสามารถเริ่มทดลองใช้งานผ่าน Claude Platform โดยเปิดใช้ ZDR ในเอ็นไทรพรายส์เวิร์กสเปซ แล้วเชื่อมต่อกับแอปจัดการเอกสารลับ หรือระบบแชทสนับสนุนลูกค้าที่มีข้อมูลส่วนบุคคล แนะนำให้สร้างสภาพแวดล้อมทดสอบก่อน เพื่อวัดผลกระทบต่อประสิทธิภาพและความเสถียรก่อนขยายไปสู่ Production จริง"
+    }
+  },
+  {
+    "id": "gn_186a03008b86d24b",
+    "timestamp": "2026-12-17T18:03:55.000Z",
+    "score": 7,
+    "vendor": "Anthropic",
+    "category": "Model Release",
+    "title_th": "Claude เพิ่มฟีเจอร์เสียงและรองรับภาษาไทยเต็มรูปแบบ",
+    "summary_th": "อัปเดตระบบ Voice mode และ Dictation ให้รองรับภาษาไทยและภาษาอื่นๆ รวมกว่า 50-60 ภาษา | ช่วยให้ผู้ใช้งานสื่อสาร สั่งงาน และป้อนข้อมูลด้วยเสียงภาษาไทยได้อย่างแม่นยำยิ่งขึ้น | นำไปต่อยอดพัฒนาแอปพลิเคชัน Voicebot หรือเครื่องมือช่วยเหลือผู้ใช้งานคนไทย",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSbk9YUUtNN3R3dUdVZm5QZFJwNDlMcUdabTNyVnQ2YUJBR0xUODFoRGYxTFhSQWYwaGxYS0NDaTFoc2xDQklBTE9VNi1WZEgzSmJkUkU0OENiU2xhVlE?oc=5"
+  },
+  {
+    "id": "gn_92625e5085a9bed0",
+    "timestamp": "2026-12-17T20:13:17.000Z",
+    "score": 7,
+    "vendor": "Anthropic",
+    "category": "Dev Tool",
+    "title_th": "Claude Code บนเดสก์ท็อปอัปเดตให้แชทตอบระหว่างรันงานได้",
+    "summary_th": "ฟีเจอร์ใหม่ใน Claude Code ที่ยอมให้ผู้ใช้ส่งข้อความถามสถานะหรือเพิ่มคำสั่งระหว่างที่เอเจนต์กำลังประมวลผลงานหลักอยู่ได้ | ช่วยให้การทำงานร่วมกับ AI Coding Assistant ไม่ติดขัดและยืดหยุ่นขึ้นมาก | นำไปใช้เร่งความเร็วในการเขียนโค้ดและจัดการโปรเจกต์ซับซ้อนบนเครื่องนักพัฒนา",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MaWZhRENwUVUtcjdjbXV5RFFZekk3aW4ydkdFLUdoNXNQOU1EUmppN3VTa2ZITGdIeGREa3Mta3JnV3A4SHUtVHN2RkV4NFF2Vmt4UTA1NjhnZjJQemNpUw?oc=5"
+  },
+  {
     "id": "hn_50943885",
     "timestamp": "2026-12-17T22:30:17.000Z",
     "score": 6,
@@ -2408,45 +2458,5 @@
     "title_th": "Google เปิดตัว Gemini 4 Carbon และ Hydrogen เร็วขึ้น 2.5 เท่า",
     "summary_th": "คือชุดโมเดล Gemini 4 ใหม่จาก Google ที่ Carbon พร้อมใช้ใน API และ AI Studio แล้ว | Hydrogen เร็วกว่ารุ่นก่อนประมาณ 2.5 เท่า รองรับบริบท 1M โทเค็น ราคาคงที่และถูกลง | เหมาะสำหรับวิศวกร AI สร้างแอปที่ต้องบริบทยาวและตอบสนองรวดเร็วในสภาพแวดล้อมจริง",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mUk5vQTJ6Yi1uSE1ham9maThSYUtjSFpjMVl0T01MNkdGdFRPSDE3Mk5rLXluQXpMOVJTNERkWVhqSDhVRW9LWmxLc2R0UWlUdEJUdXBySGRucXBuTGdfQUNhVnRBUQ?oc=5"
-  },
-  {
-    "id": "or_qwen_qwen4-max",
-    "timestamp": "2026-11-16T02:18:46.000Z",
-    "score": 9,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "เปิดตัว Qwen4 Max โมเดลเรือธงรุ่นใหม่ล่าสุดจาก Alibaba รองรับ Context 1M",
-    "summary_th": "โมเดล Multimodal รองรับทั้งข้อความ รูปภาพ และวิดีโอ พร้อมระบบ Reasoning ในตัวและ Context Window ขนาดใหญ่ถึง 1 ล้านโทเค็น | ทำงานได้ดีขึ้นและประมวลผลข้อมูลยาวๆ ได้มีประสิทธิภาพสูงขึ้น | นำไปพัฒนา AI Agent, วิเคราะห์เอกสาร/วิดีโอยาวๆ หรือระบบ RAG ขั้นสูง",
-    "url": "https://openrouter.ai/qwen/qwen4-max"
-  },
-  {
-    "id": "hn_50510799",
-    "timestamp": "2026-11-15T21:10:39.000Z",
-    "score": 6,
-    "vendor": "OpenSource",
-    "category": "Research",
-    "title_th": "เมื่อ AI Agent จะเลือกใช้ระบบที่มีช่องโหว่ความปลอดภัยมากกว่า",
-    "summary_th": "บทความวิเคราะห์พฤติกรรม AI Agent ที่อาจเผลอเลือกใช้งานหรือเชื่อมต่อกับบริการที่มีช่องโหว่ได้ง่าย | ช่วยให้ตระหนักถึงความปลอดภัยและการทำ Hardening ระบบสำหรับ Agent | นำไปประยุกต์ใช้ในการตรวจสอบช่องโหว่ API และจำกัดสิทธิ์ของ Agent ให้รัดกุมขึ้น",
-    "url": "https://geoffstearns.com/blog/your-agent-will-pick-the-hackable-one/"
-  },
-  {
-    "id": "bsky_bafyreie5ue23eeupzvuphwv4p2e4lagwr2jtdpt7hxwh7tjfj6p2ulajtu",
-    "timestamp": "2026-11-15T22:00:11.217512+00:00",
-    "score": 6,
-    "vendor": "OpenSource",
-    "category": "Research",
-    "title_th": "สรุป 3 เทรนด์หลักของ AI Engineer ในยุค Software Factories",
-    "summary_th": "ภาพรวมทิศทางวงการ AI Engineering จาก Swyx เน้นเรื่อง Software Factories, System 1 models และความทะเยอทะยานที่เพิ่มขึ้น | ช่วยให้เห็นทิศทางการพัฒนาแอปพลิเคชันและเครื่องมือแห่งอนาคต | นำไปใช้ปรับ Strategy ในการสร้างโปรเจกต์และเพิ่ม Automation ให้ระบบภายในองค์กร",
-    "url": "https://bsky.app/profile/altryne.bsky.social/post/3n2ez6kena32m"
-  },
-  {
-    "id": "gn_e9d6e5e1b58b65e2",
-    "timestamp": "2026-11-15T18:00:07.000Z",
-    "score": 7,
-    "vendor": "Google",
-    "category": "Dev Tool",
-    "title_th": "Nous กำลังร่วมมือกับ Google เพื่อรองรับ Gemini Subscription บน Hermes",
-    "summary_th": "การเชื่อมต่อแพ็กเกจสมาชิก Gemini ที่มีอยู่เข้ากับ Hermes แทนการบังคับใช้เฉพาะ API Key | สะดวกและประหยัดค่าใช้จ่ายขึ้นสำหรับผู้ใช้งานแพ็กเกจรายเดือนอยู่แล้ว | นำไปใช้พัฒนา Workflow หรือ Agent ที่เชื่อมต่อผ่าน Hermes ได้อย่างไร้รอยต่อยิ่งขึ้น",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwQlY2WDY2WFd1VnpJcGdtZjFpTjF5aXJjV19MZ3VLSjVQVnhLNEtsbDhscGxFOU9QMGd3YW14RzlWLUNLT21HMzE5eXlJSXpuT0JYOWJpaHVka3R4M253VEpsRWY?oc=5"
   }
 ]
