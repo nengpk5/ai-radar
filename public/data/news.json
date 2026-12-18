@@ -1,5 +1,20 @@
 [
   {
+    "id": "gn_6ec2ce3564ef8431",
+    "timestamp": "2026-12-18T16:35:04.000Z",
+    "score": 8,
+    "vendor": "Google",
+    "category": "Model Release",
+    "title_th": "Google เปิดตัว Gemini Helium โมเดลใหม่เน้นงานทั่วไป ประสิทธิภาพสูง",
+    "summary_th": "โมเดล AI ขนาดเล็กตระกูลใหม่จาก Google ที่ออกแบบมาสำหรับงานประจำวัน | ฉลาดขึ้นและคุ้มค่ากว่าเดิมด้วยต้นทุนเท่าเดิม มอบความสามารถด้านการเขียนโค้ดและการใช้เหตุผลที่ดีเยี่ยม | นำไปใช้เรียกผ่าน API หรือ AI Studio เพื่อลดต้นทุนและเพิ่มความเร็วในการประมวลผลแอปพลิเคชัน",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5nS2hBMUZDQjJacm4xZkRTZzUxdGhoX0hpQkhhVlpzMFBBWlc2YktJMV9HbVROQV9BV295ZjAxSVRSRDdQZTREWUNrVHJkemVoYlVTc0dvbURfWFFMRHpINVlGZFlIQQ?oc=5",
+    "deep_dive_th": {
+      "highlights": "Gemini Helium เป็นโมเดลขนาดเล็กตระกูลใหม่จาก Google ที่ออกแบบมาเพื่อประสิทธิภาพด้านการเขียนโค้ดและการใช้เหตุผล โดยรักษาต้นทุนการใช้งานเท่าเดิมแต่ให้ความฉลาดที่สูงขึ้น ผ่านการให้บริการทั้ง API และ AI Studio เพื่อเร่งความเร็วในการประมวลผลแอปพลิเคชัน",
+      "pros_cons": "ข้อดีคือต้นทุนคุ้มค่า ความสามารถด้านโค้ดและเหตุผลที่ดีเยี่ยม รวมถึงหน่วงเวลาต่ำเหมาะกับงานเรียลไทม์ แต่ข้อจำกัดคือเป็นโมเดลขนาดเล็กอาจไม่เหมาะกับงานซับซ้อนขั้นสูง ต้องทดสอบความเสถียรและ edge cases ก่อนนำไปใช้บน Production จริง",
+      "actionable": "นักพัฒนาสามารถเริ่มต้นทดลองผ่าน Google AI Studio หรือเรียกใช้ผ่าน API เพื่อสร้างตัวช่วยเขียนโค้ดหรือระบบเหตุผลอัตโนมัติ เหมาะสำหรับนำไปต่อยอดเป็นเครื่องมือเพิ่มประสิทธิภาพทีมวิศวกรหรือแชตบอทเชิงเหตุผล ควรเริ่มจากใช้งานเบื้องต้นแล้ววัด latency กับต้นทุนก่อนขยายการใช้งาน"
+    }
+  },
+  {
     "id": "or_google_gemini-helium",
     "timestamp": "2026-12-18T16:45:38.000Z",
     "score": 9,
@@ -2458,15 +2473,5 @@
     "title_th": "Anthropic เผยแนวคิด Verification Loop ยกระดับคุณภาพโค้ดของ Claude",
     "summary_th": "แนวคิดการออกแบบกระบวนการเขียนโค้ดของ Claude Code โดยผสานการตรวจสอบผลลัพธ์ผ่าน Test, Benchmark และ E2E Runs อัตโนมัติ | ช่วยลดปัญหาโค้ดผิดพลาด (Hallucination) และยกระดับความถูกต้องของโค้ดด้วยต้นทุนการรันที่ต่ำลง | นำไปประยุกต์ใช้สร้าง Coding Agentic Loop ภายในระบบ CI/CD หรือพัฒนา Agent พัฒนาซอฟต์แวร์อัตโนมัติ",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yMnZhOGtkSWI3aUZMalctUEZkNE5tTGtpcVpuaWpfblN3cHh6c0VtaGc1dlBNbUFVTnk1UF9hY3ZXVmxSVExhcGNxUUZXdlZ5MGlRdENIX0JFSlJycFpRXw?oc=5"
-  },
-  {
-    "id": "hn_50526584",
-    "timestamp": "2026-11-17T02:19:50.000Z",
-    "score": 6,
-    "vendor": "Tooling",
-    "category": "Dev Tool",
-    "title_th": "Tokendoctor เครื่องมือตรวจสอบและวิเคราะห์การใช้ Token ส่วนเกินบน Claude Code",
-    "summary_th": "ยูทิลิตี้โอเพนซอร์สสำหรับตรวจสอบปริมาณ Context และวิเคราะห์ค่าใช้จ่าย Token ที่ถูกใช้งานเกินจำเป็นใน Claude Code | ช่วยชี้เป้าไฟล์และคำค้นที่ทำให้สูญเสีย Token โดยไม่จำเป็น ทำให้คุมงบประมาณ API ได้แม่นยำขึ้น | นำไปใช้ปรับแต่งไฟล์ Ignore List และกำหนด Context Budget ในการเขียนโค้ดเพื่อลดต้นทุนรายวัน",
-    "url": "https://github.com/localixai/tokendoctor"
   }
 ]
