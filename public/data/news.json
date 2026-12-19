@@ -1,5 +1,25 @@
 [
   {
+    "id": "hn_50960304",
+    "timestamp": "2026-12-19T01:45:19.000Z",
+    "score": 6,
+    "vendor": "Anthropic",
+    "category": "Research",
+    "title_th": "Anthropic ประกาศขยายมาตรการป้องกันความปลอดภัยในการวิจัย AI",
+    "summary_th": "มาตรการและแนวทางใหม่จาก Anthropic เพื่อยกระดับความปลอดภัยในการทดลองและวิจัยโมเดลปัญญาประดิษฐ์ | ช่วยลดความเสี่ยงด้านความปลอดภัยและป้องกันการรั่วไหลของข้อมูลเชิงลึก | นำไปใช้เป็นกรอบอ้างอิงในการพัฒนา AI ให้สอดคล้องกับมาตรฐานความปลอดภัยระดับองค์กร",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+  },
+  {
+    "id": "gn_37afad40625e28f4",
+    "timestamp": "2026-12-18T16:22:00.000Z",
+    "score": 7,
+    "vendor": "OpenAI",
+    "category": "Model Release",
+    "title_th": "OpenAI ปล่อยอัปเดต GPT-Live-1.2 เพิ่มความสามารถด้านเสียงและการทำความเข้าใจ",
+    "summary_th": "โมเดลเวอร์ชันอัปเดตสำหรับฟังก์ชันสนทนาด้วยเสียงแบบเรียลไทม์ พร้อมเสียงใหม่ 15 แบบ | รองรับการฟังคำสั่งและให้เหตุผลได้ดีขึ้น ควบคุมระดับรายละเอียดและจังหวะการตอบได้เป็นธรรมชาติกว่าเดิม | นำไปประยุกต์ใช้สร้างแอปพลิเคชันผู้ช่วยเสียงอัจฉริยะและระบบ Customer Service ที่เป็นธรรมชาติ",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41dmNLVG54b2N0M0p2bmVwNDVQbEYyMGZmNVJid3EwaVBTWEdwVVFMWVFXTERFd1d5bEhtWC1LX05HQ1Y4dGhaald6eDlUSk00WXNxN3QtOFFwWTg?oc=5"
+  },
+  {
     "id": "gn_6ec2ce3564ef8431",
     "timestamp": "2026-12-18T16:35:04.000Z",
     "score": 8,
@@ -2453,25 +2473,5 @@
     "title_th": "OpenAI อัปเกรด ChatGPT for Healthcare เพิ่ม Computer-Use Agent และปลั๊กอินการแพทย์",
     "summary_th": "ระบบ Agent ทางการแพทย์ที่รองรับความสามารถควบคุมหน้าจอ (Computer-Use) พร้อมปลั๊กอินเฉพาะทางกว่า 20 รายการ | เพิ่มความแม่นยำในการให้คำตอบทางคลินิกและสามารถโต้ตอบกับซอฟต์แวร์เวชระเบียนได้โดยตรง | นำไปประยุกต์ใช้สร้าง Automated Clinical Workflow และเชื่อมต่อข้อมูลสุขภาพเข้ากับระบบโรงพยาบาล",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03QlZlM1lqRVhlQmRVZ1R6SWlIYTZZVkJhNHc0SmxmYjdDazhuTnpzTkJHa1o4SmNpQzNUWHFwaHpqdEFlYmJ6Q0o1RVFieE9jTl9TWG5pQ3RuN2M?oc=5"
-  },
-  {
-    "id": "gn_58ccfd1889d5eaf1",
-    "timestamp": "2026-11-16T22:00:08.000Z",
-    "score": 7,
-    "vendor": "Google",
-    "category": "Dev Tool",
-    "title_th": "Gemini Notebook เพิ่มฟีเจอร์เปลี่ยนแหล่งข้อมูลเป็นเว็บแอปโต้ตอบได้ทันที",
-    "summary_th": "ฟีเจอร์สร้างหน้าเว็บอินเทอร์แอคทีฟ เช่น Dashboard หรือ Visual Explainer ผ่านการพิมพ์สั่ง 'make me a site' ใน Gemini Notebook | ช่วยสร้าง UI สรุปข้อมูลและแชร์ให้ผู้อื่นใช้งานได้ทันทีโดยไม่ต้องเขียนโค้ด Frontend แยกเอง | นำไปใช้ทำต้นแบบ Data Visualization และสร้างแดชบอร์ดรายงานผลจากชุดเอกสารทางเทคนิคได้อย่างรวดเร็ว",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KQjNQWUhwZWltdEpRS3A4T09kVkd1REp0UTFWNnVfVjh4MGRlYVdadldZVWl0c0J2ZXBlWVV1RXZVWWF5alBlSW95Mm9TdGxITnI4aHNUWVNUbjA?oc=5"
-  },
-  {
-    "id": "gn_e919cb132ff8ba1a",
-    "timestamp": "2026-11-16T22:31:41.000Z",
-    "score": 7,
-    "vendor": "Anthropic",
-    "category": "Research",
-    "title_th": "Anthropic เผยแนวคิด Verification Loop ยกระดับคุณภาพโค้ดของ Claude",
-    "summary_th": "แนวคิดการออกแบบกระบวนการเขียนโค้ดของ Claude Code โดยผสานการตรวจสอบผลลัพธ์ผ่าน Test, Benchmark และ E2E Runs อัตโนมัติ | ช่วยลดปัญหาโค้ดผิดพลาด (Hallucination) และยกระดับความถูกต้องของโค้ดด้วยต้นทุนการรันที่ต่ำลง | นำไปประยุกต์ใช้สร้าง Coding Agentic Loop ภายในระบบ CI/CD หรือพัฒนา Agent พัฒนาซอฟต์แวร์อัตโนมัติ",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yMnZhOGtkSWI3aUZMalctUEZkNE5tTGtpcVpuaWpfblN3cHh6c0VtaGc1dlBNbUFVTnk1UF9hY3ZXVmxSVExhcGNxUUZXdlZ5MGlRdENIX0JFSlJycFpRXw?oc=5"
   }
 ]
