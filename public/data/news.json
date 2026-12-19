@@ -1,5 +1,50 @@
 [
   {
+    "id": "or_prime-intellect_intellect-4",
+    "timestamp": "2026-12-19T02:07:52.000Z",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "Prime Intellect เปิดตัว INTELLECT-4 โมเดล MoE 284B สำหรับงาน Agent ระยะยาว",
+    "summary_th": "คือโมเดล Mixture-of-Experts ขนาด 284B (active 13B) ที่ถูกเทรนต่อจาก DeepSeek-V4 เพื่อรองรับงาน Agent ที่ซับซ้อนและรันต่อเนื่องได้ดีขึ้น | ทำงานในรูปแบบ Recursive Language Model เขียนโค้ดหรือแก้ปัญหาเป็นขั้นตอนได้ดีกว่าเดิม | นำไปใช้พัฒนา AI Agent ที่ต้องทำงานซับซ้อนหลายขั้นตอนได้มีประสิทธิภาพสูง",
+    "url": "https://openrouter.ai/prime-intellect/intellect-4",
+    "deep_dive_th": {
+      "highlights": "INTELLECT-4 ใช้สถาปัตยกรรม Mixture-of-Experts ขนาด 284B พารามิเตอร์ แต่แอคทีฟเพียง 13B ต่อท็อป ทำให้เพิ่มความจุแบบกว้างโดยต้นทุนการอนุมานยังคงควบคุมได้ ถูกพัฒนาต่อจาก DeepSeek-V4 และเสริม Recursive Language Model เพื่อให้โมเดลเขียนโค้ดและแก้ปัญหาเป็นขั้นตอนซ้ำซ้อนได้ดียิ่งขึ้น เหมาะสำหรับงาน Agent ที่ต้องรันต่อเนื่องและซับซ้อนหลายขั้นตอน",
+      "pros_cons": "ข้อดีคือความจุขนาดใหญ่ร่วมกับแอคทีฟพารามิเตอร์ต่ำ ช่วยให้รันโมเดลขนาดใหญ่บนฮาร์ดแวร์จำกัดได้สะดวกขึ้น และมีความสามารถด้านเอเจนต์ระยะยาวที่แข็งแกร่ง ข้อจำกัดคือยังเป็นโมเดลโอเพนซอร์สใหม่ที่อาจขาดระบบนิเวศและการทดสอบ production ที่ครบถ้วน รวมถึงการจัดการ routing ของ MoE และหน่วยความจำแบบเรียคursive ต้องทดสอบ latency และความเสถียรอย่างละเอียดก่อนใช้งานจริง",
+      "actionable": "นักพัฒนาควรเริ่มต้นทดสอบผ่าน OpenRouter หรือน้ำหนักโมเดลที่เปิดเผย โดยวัดประสิทธิภาพงาน agent แบบหลายขั้นตอน เช่น การวางแผนและรันคำสั่งซ้ำซ้อน สามารถต่อยอดสร้างระบบ agent ที่เขียน แก้ไข และทดสอบโค้ดโดยอัตโนมัติ หรือนำมาใช้เป็นเครื่องมือช่วยแก้ปัญหาซับซ้อนใน pipeline พัฒนาซอฟต์แวร์"
+    }
+  },
+  {
+    "id": "or_meta_muse-glimmer-1_5",
+    "timestamp": "2026-12-18T21:52:37.000Z",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "Meta เปิดตัว Muse Glimmer 1.5 โมเดล Multimodal 30B สำหรับรันบน Consumer GPU",
+    "summary_th": "คือโมเดลแบบ open-weight multimodal ขนาด 30B จาก Meta ที่ออกแบบมาสำหรับงานเขียนโค้ดและ Agent โดยเฉพาะ | สามารถรันบนการ์ดจอเดี่ยว (Consumer GPU) ได้อย่างมีประสิทธิภาพในขนาดที่เล็กกว่า | นำไปปรับใช้ทำ Local Coding Assistant หรือพัฒนา Agent ท้องถิ่นที่ไม่ต้องพึ่งพา API คลาวด์",
+    "url": "https://openrouter.ai/meta/muse-glimmer-1.5",
+    "deep_dive_th": {
+      "highlights": "Muse Glimmer 1.5 เป็นโมเดล multimodal open-weight ขนาด 30B พารามิเตอร์จาก Meta ออกแบบมาเพื่อเขียนโค้ดและทำงาน Agent โดยเฉพาะ สถาปัตยกรรมถูกปรับให้รันบนการ์ดจอ consumer เดียวได้อย่างมีประสิทธิภาพ แม้จะมีขนาดเล็กลงเมื่อเทียบกับโมเดลระดับเดียวก่อนหน้า",
+      "pros_cons": "ข้อดีคือน้ำหนักเปิด รันบน GPU คอนซูเมอร์ตัวเดียวได้ ลดต้นทุนและไม่ต้องพึ่ง API คลาวด์ เหมาะสำหรับระบบ Local Coding Assistant และ Agent แบบออฟไลน์ สิ่งที่ต้องระวังคือประสิทธิภาพอาจด้อยกว่าโมเดลขนาดใหญ่ในงานซับซ้อน และควรทดสอบความเสถียรของ output ก่อนนำไปใช้จริงใน production",
+      "actionable": "นักพัฒนาสามารถดาวน์โหลด weight มาทดลองสร้าง Local Coding Assistant บนเวิร์กสเตชันของตัวเองได้ทันที หรือนำไปพัฒนา Agent ท้องถิ่นที่ทำงานโดยไม่ต้องเชื่อมต่ออินเทอร์เน็ต แนะนำให้ทดสอบกับ benchmark เขียนโค้ดของโปรเจกต์จริง และวัด latency บน GPU ที่มีอยู่ก่อนตัดสินใจ deploy"
+    }
+  },
+  {
+    "id": "gn_6ff16d277fab0798",
+    "timestamp": "2026-12-19T00:42:02.000Z",
+    "score": 8,
+    "vendor": "Google",
+    "category": "Model Release",
+    "title_th": "Gemini Helium เปิดใช้งานบน Perplexity ทำคะแนนแซงหน้าคู่แข่งในราคาที่ถูกลง",
+    "summary_th": "คือโมเดลตระกูล Gemini ตัวใหม่ที่ให้บริการบน Perplexity ทำคะแนนบน Frontier Knowledge Work สูงกว่า Claude Opus 5.5 ถึง 43% | มีความสามารถด้านการใช้เหตุผลระดับสูง (Extra High reasoning) แต่มีต้นทุนถูกกว่า 32% | นำไปใช้เป็นทางเลือกสำหรับงานค้นหาข้อมูลเชิงลึกและระบบอัตโนมัติที่คุ้มค่าทุน",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wM25OdzlFU2NDRDh4YmMxSEdhS2hTRkJZVXNfajNncjVNMklNLUthLTBfc1hKXzRSaENpSXJyS2gzWVZndHdFT1VjN3RHbXNOSWhkU3NhZFlGV1EwMUk5TlR5dFI?oc=5",
+    "deep_dive_th": {
+      "highlights": "Gemini Helium เป็นโมเดลตระกูล Gemini รุ่นใหม่ที่ให้บริการบน Perplexity โดยเน้นสถาปัตยกรรมการให้เหตุผลระดับสูง (Extra High reasoning) ทำคะแนน Frontier Knowledge Work สูงกว่า Claude Opus 5.5 ถึง 43% จุดเด่นสำคัญคือต้นทุนที่ถูกลงกว่า 32% เมื่อเทียบกับรุ่นก่อนหน้า เหมาะสำหรับงานค้นหาข้อมูลเชิงลึกและระบบอัตโนมัติที่ต้องการความคุ้มค่า",
+      "pros_cons": "ข้อดีหลักคือประสิทธิภาพการใช้เหตุผลที่สูงมากแลกมาด้วยต้นทุนที่ถูกลงกว่า 32% เหมาะกับงานดึงข้อมูลและตอบคำถามเชิงลึก ข้อจำกัดคือเป็นโมเดลใหม่ที่ยังขาดข้อมูลประสิทธิภาพระยะยาวบน Production ควรทดสอบ latency, ความแม่นยำ และการจัดการข้อผิดพลาดก่อนนำไปใช้จริง",
+      "actionable": "นักพัฒนาสามารถทดลองเรียกใช้ Gemini Helium ผ่าน Perplexity API เพื่อสร้างระบบค้นหาข้อมูลองค์กรหรือตัวแทน AI อัตโนมัติ แนะนำเริ่มต้นจาก use case ด้านค้นคว้าข้อมูลเชิงลึกและสรุปเอกสารยาว ก่อนขยายไปสู่ระบบอัตโนมัติเต็มรูปแบบที่ต้องการความคุ้มทุนสูง"
+    }
+  },
+  {
     "id": "hn_50960304",
     "timestamp": "2026-12-19T01:45:19.000Z",
     "score": 6,
@@ -2443,35 +2488,5 @@
     "title_th": "เปิดตัว Facebook SAM 3 โมเดลแบ่งส่วนภาพรุ่นใหม่ล่าสุด",
     "summary_th": "โมเดล Segment Anything จาก Meta รุ่นล่าสุดที่ถูกปล่อยบน HuggingFace สำหรับงาน mask-generation และ computer vision | มีประสิทธิภาพและความแม่นยำสูงขึ้นในการแยกแยะวัตถุในภาพ | นำไปประยุกต์ใช้กับระบบตรวจจับวัตถุ, งานแต่งภาพอัตโนมัติ หรือไปป์ไลน์ประมวลผลวิดีโอได้",
     "url": "https://huggingface.co/facebook/sam3"
-  },
-  {
-    "id": "hn_50533270",
-    "timestamp": "2026-11-17T16:01:04.000Z",
-    "score": 6,
-    "vendor": "OpenSource",
-    "category": "Dev Tool",
-    "title_th": "TrnRT เอ็นจิ้นรันอินเฟอเรนซ์ LLM แบบ Open-source สำหรับ AWS Trainium",
-    "summary_th": "ไลบรารีรันอินเฟอเรนซ์สำหรับโมเดลภาษาขนาดใหญ่ที่ออกแบบมาเพื่อชิป AWS Trainium โดยเฉพาะ | ช่วยให้รันโมเดลบนโครงสร้างพื้นฐานของ AWS ได้ประหยัดและมีประสิทธิภาพมากขึ้น | นำไปใช้ลดต้นทุนการรันโมเดล AI ขนาดใหญ่บนคลาวด์ AWS ได้",
-    "url": "https://github.com/RunanywhereAI/trnrt"
-  },
-  {
-    "id": "hn_50529612",
-    "timestamp": "2026-11-17T10:20:40.000Z",
-    "score": 8,
-    "vendor": "Anthropic",
-    "category": "Research",
-    "title_th": "เบื้องหลังแนวคิดการตรวจสอบความถูกต้องโค้ดของทีม Claude Code",
-    "summary_th": "บทความเผยแพร่กระบวนการที่ทีมพัฒนา Claude Code ใช้ AI เขียนและรีวิวโค้ดกว่า 90% พร้อมวิธีสร้างระบบให้เอเจนต์ตรวจสอบผลงานตัวเอง | ช่วยให้เข้าใจแนวทางปฏิบัติจริงในการสร้างระบบ AI Coding Agent ที่มีความน่าเชื่อถือสูง | นำไปปรับใช้กับการออกแบบสถาปัตยกรรม AI Agent สำหรับการเขียนโปรแกรมในองค์กร",
-    "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-verification/"
-  },
-  {
-    "id": "gn_e97f9b451d5c7c15",
-    "timestamp": "2026-11-16T23:03:33.000Z",
-    "score": 8,
-    "vendor": "OpenAI",
-    "category": "Dev Tool",
-    "title_th": "OpenAI อัปเกรด ChatGPT for Healthcare เพิ่ม Computer-Use Agent และปลั๊กอินการแพทย์",
-    "summary_th": "ระบบ Agent ทางการแพทย์ที่รองรับความสามารถควบคุมหน้าจอ (Computer-Use) พร้อมปลั๊กอินเฉพาะทางกว่า 20 รายการ | เพิ่มความแม่นยำในการให้คำตอบทางคลินิกและสามารถโต้ตอบกับซอฟต์แวร์เวชระเบียนได้โดยตรง | นำไปประยุกต์ใช้สร้าง Automated Clinical Workflow และเชื่อมต่อข้อมูลสุขภาพเข้ากับระบบโรงพยาบาล",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03QlZlM1lqRVhlQmRVZ1R6SWlIYTZZVkJhNHc0SmxmYjdDazhuTnpzTkJHa1o4SmNpQzNUWHFwaHpqdEFlYmJ6Q0o1RVFieE9jTl9TWG5pQ3RuN2M?oc=5"
   }
 ]
