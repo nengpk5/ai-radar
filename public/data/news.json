@@ -1,5 +1,20 @@
 [
   {
+    "id": "gn_df8f25dc404539cb",
+    "timestamp": "2026-12-19T02:49:29.000Z",
+    "score": 8,
+    "vendor": "Anthropic",
+    "category": "Model Release",
+    "title_th": "Anthropic เตรียมบล็อกการวิจัย Pretraining บน Claude รุ่น Opus ถัดไป",
+    "summary_th": "มาตรการความปลอดภัยใหม่ของ Anthropic ที่จะบล็อกไม่ให้ใช้ Claude รุ่น Opus ถัดไปทำวิจัยเรื่อง LLM pretraining | ช่วยป้องกันการนำโมเดลไปพัฒนาต่อยอดสร้างโมเดลแข่งได้อย่างรัดกุมขึ้น | นักพัฒนาต้องปรับแผนการใช้ AI สำหรับงานวิจัยเชิงลึกและหันไปใช้รุ่นอื่นแทน",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HQjc1VzRvM0cwZHJfRW5WSjZZVllvNV9IT19fbjVjd0xlZEtvY1c1TmpHZUNxRlBRQzF1MDFXTVFzTWJIMndSdUFQTUpYRXI5NmhleFVFbFlRSjFsNEYzSjZ4VUdjUQ?oc=5",
+    "deep_dive_th": {
+      "highlights": "Anthropic จะบล็อกไม่ให้ใช้ Claude Opus รุ่นถัดไปในงานวิจัย Pretraining LLM เพื่อป้องกันการนำโมเดลไปฝึกสร้างคู่แข่งผ่านการ distillation ถือเป็นการเปลี่ยนแปลงนโยบายการเข้าถึงโมเดลระดับแนวหน้า ทีมวิจัยต้องปรับสถาปัตยกรรมและหาโมเดลทางเลือกสำหรับงาน Pretraining แทน",
+      "pros_cons": "ข้อดีคือช่วยปกป้องทรัพย์สินทางปัญญาและลดความเสี่ยงจากการนำ Opus มาฝึกสร้างโมเดลแข่งขันโดยตรง แต่ข้อจำกัดคือนักพัฒนาจะสูญเสียการเข้าถึงโมเดลระดับท็อปสำหรับทดลอง Pretraining จริง อาจจำกัดความก้าวหน้าของงานวิจัยเชิงลึกและบังคับให้พึ่งพาโมเดลจากผู้ให้บริการรายอื่นมากขึ้น",
+      "actionable": "แนะนำให้ทดลองใช้ Claude Sonnet หรือ Haiku ร่วมกับข้อมูลสังเคราะห์สำหรับงาน Fine-tuning แทน Pretraining โดยตรง หรือหันไปใช้ Open-weights model เช่น Llama หรือ Mistral สำหรับวิจัย Pretraining บน Production นักพัฒนาควรประเมินต้นทุนการฝึกและประสิทธิภาพของโมเดลทางเลือกก่อนย้ายเวิร์กโฟลว์ทั้งหมด"
+    }
+  },
+  {
     "id": "hn_50972876",
     "timestamp": "2026-12-20T02:44:21.000Z",
     "score": 8,
@@ -2488,15 +2503,5 @@
     "title_th": "OpenAI เปิดตัวโมเดลใหม่ GPT-6.2 Astra และ GPT-6.2 Sol",
     "summary_th": "โมเดลปัญญาประดิษฐ์รุ่นใหม่ล่าสุดจาก OpenAI ที่เน้นประสิทธิภาพสูงและการทำงานในโลกจริง | รองรับงานเขียนโค้ด การสร้างแอนิเมชัน 3 มิติ และเชื่อมต่อผ่าน API ได้ทันที | นำไปพัฒนา AI Agents และระบบอโตเมชันที่ซับซ้อนขึ้น",
     "url": "https://bsky.app/profile/simonwillison.net/post/3n2k4j57tg22m"
-  },
-  {
-    "id": "gn_cae44a162079cc71",
-    "timestamp": "2026-11-17T22:35:20.000Z",
-    "score": 8,
-    "vendor": "Google",
-    "category": "Model Release",
-    "title_th": "Google เปิดตัว Gemini 4 Hydrogen ขับเคลื่อน Google Search ทั่วโลก",
-    "summary_th": "อัปเดตโมเดลครั้งใหญ่ของ Google สำหรับระบบค้นหา ช่วยให้เข้าใจเจตนาผู้ใช้และตอบสนองได้แม่นยำขึ้น | ทำงานได้รวดเร็วและรองรับหลายภาษาได้ดีกว่าเดิม | นำไปศึกษาพฤติกรรมการค้นหาและปรับปรุง SEO หรือ RAG ของแอปพลิเคชัน",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XRXJfVThNMWZUTWphR2h6UjhxNXNnV0lxcWJReHZLeEp5dVpxc2RGRW9ET291NUs3eDBxYk40MlgzQnMwZlpwT1BJZ0RlaU92Vk9odW9qcjBvSUE?oc=5"
   }
 ]
