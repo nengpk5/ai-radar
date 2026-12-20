@@ -1,82 +1,76 @@
 {
-  "generated_at": "2026-12-14T02:32:31.425Z",
-  "period_th": "8 ธ.ค. – 14 ธ.ค. พ.ศ. 2569",
-  "items_analyzed": 27,
-  "executive_summary_th": "สัปดาห์นี้วงการ AI ถูกขับเคลื่อนด้วยการเปิดตัวโมเดลเรือธงรุ่นใหม่ โดยเฉพาะ GPT-6.3 Astra ของ OpenAI ที่เน้นมัลติมีเดียและ Agentic Coding รวมถึง Gemini 4 ของ Google ที่ลงสู่ Notebooklm ในทางกลับกันฝั่ง Open Source ก็ขยับตัวอย่างต่อเนื่องทั้ง Speech-to-Text โมเดลขนาดเล็กสำหรับ Edge AI และเครื่องมือฝึกจาก Weight Space Labs ที่เปิดมุมมองใหม่ในการสร้างโมเดล นอกจากนี้เครื่องมือระดับองค์กรอย่าง Claude Managed Agents และ Artex ยังชี้ให้เห็นว่าเทรนด์สำคัญคือ Agent ที่ทำงานอัตโนมัติได้จริงพร้อมระบบรักษาความปลอดภัยที่แข็งแกร่งขึ้น",
+  "generated_at": "2026-12-20T16:13:19.027Z",
+  "period_th": "14 ธ.ค. – 20 ธ.ค. พ.ศ. 2569",
+  "items_analyzed": 50,
+  "executive_summary_th": "สัปดาห์นี้วงการ AI ร้อนแรงด้วยการเปิดตัวโมเดลเรือธงและรุ่นความเร็วสูงจากค่ายหลักอย่าง Google, DeepSeek และ OpenAI รวมถึงการยกระดับเครื่องมือสำหรับ Developer ทั้ง MCP Servers, Sandbox และ Agent Infrastructure ที่ช่วยลดต้นทุนและเพิ่มประสิทธิภาพให้นักพัฒนา",
   "top_models": [
+    {
+      "name": "Gemini Titanium",
+      "vendor": "Google",
+      "takeaway_th": "โมเดลระดับ Frontier เฉพาะทางด้าน Cybersecurity และการเจาะระบบ ทำงานวิเคราะห์ช่องโหว่และ Patching ได้เหนือกว่ารุ่นทั่วไป",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash",
+      "vendor": "DeepSeek",
+      "takeaway_th": "โมเดลความเร็วสูง 812 โทเค็น/วินาที รองรับ Parallel tool calls เหมาะสำหรับงาน Coding Agent ในราคาประหยัด",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+    },
     {
       "name": "GPT-6.3 Astra",
       "vendor": "OpenAI",
-      "takeaway_th": "โมเดลเรือธงรุ่นล่าสุดจาก OpenAI ที่รองรับเสียง วิดีโอ และภาพแบบ Native พร้อมประสิทธิภาพด้าน Agentic Coding ที่เหนือกว่าคู่แข่งด้วยต้นทุนที่ถูกกว่าถึง 3 เท่า เหมาะสำหรับพัฒนา AI Agent ขั้นสูงและงานเขียนโค้ดที่ซับซ้อน",
-      "url": "https://openrouter.ai/openai/gpt-6.3-astra"
+      "takeaway_th": "ยกระดับความสามารถมัลติมีเดียขั้นสูง ทั้งการสร้างวิดีโอและโมเดล 3 มิติได้อย่างสมจริงและรวดเร็ว",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
     },
     {
-      "name": "Gemini 4",
+      "name": "Gemini Decision 2",
       "vendor": "Google",
-      "takeaway_th": "โมเดล Gemini 4 รุ่นใหม่ที่ถูกผสานเข้ากับ NotebookLM เพื่อประมวลผลเอกสารขนาดใหญ่ได้เร็วและแม่นยำขึ้น มีระบบอ้างอิงที่ดีขึ้นพร้อมความสามารถด้านคณิตศาสตร์และโค้ด เหมาะสำหรับสรุปและวิเคราะห์ข้อมูลเชิงลึกในเอกสารชุดใหญ่",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YdGF5QUpNdHJIcm1GTkVLODdELWx3em9Za1VmWFh0MzRmM2NJQng3SmFZMTRuQUF3NXNyQmxIS1R2cE1nM0FlOU9UVC1tWi1sWWRoZlNsSnQ4YXJkZy1PaG45WHZkNkk?oc=5"
-    },
-    {
-      "name": "Qwen 3.5 4B / Qwen 4 35B-A3B",
-      "vendor": "OpenSource",
-      "takeaway_th": "โมเดล Open Weights ขนาดเล็กถึงกลางจากตระกูล Qwen ที่รองรับการรันบนเครื่องตัวเองเพื่อทำงานร่วมกับ Datasette Agent มีความสามารถด้าน SQL และการสร้าง Custom HTML+JS dashboard ได้ดีขึ้นในขนาดที่เล็กลง เหมาะสำหรับพัฒนา AI Agent ทำงานกับฐานข้อมูลแบบ Local โดยไม่ต้องพึ่ง Cloud API",
-      "url": "https://bsky.app/profile/simonwillison.net/post/3n4bolfv4jk24"
-    },
-    {
-      "name": "Claude Duet",
-      "vendor": "Anthropic",
-      "takeaway_th": "AI Agent เชิงรุกจาก Anthropic ที่เชื่อมต่อกับอีเมลและปฏิทินเพื่อจัดการงานให้เองโดยไม่ต้องรอสั่ง ทำงานล่วงหน้าและติดตามงานได้อย่างชาญฉลาดกว่าบอทแบบเดิม เหมาะสำหรับใช้เป็นผู้ช่วยส่วนตัวในการจัดการเวิร์กโฟลว์และงานเอกสารประจำวัน",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aWnNJN1NzOU5ROW95UjJyMTFOS09jZEUtVGdZYXFLY1prdy1GQ1hxOFhKNU9FNDBtWE90STMyWHBKVVQzUTBBNlR2SFA4WUFBVDlxdjNBNzZGMlF4aXc?oc=5"
-    },
-    {
-      "name": "Nanbeige4.3-3B",
-      "vendor": "OpenSource",
-      "takeaway_th": "โมเดล Open Source ขนาดเล็กเพียง 4B พารามิเตอร์ที่ใช้วิธีวนซ้ำในชั้นเลเยอร์เดิมเพื่อให้คิดได้ลึกซึ้งขึ้นโดยไม่ต้องเพิ่มขนาดโมเดล ได้ความลึกในการคิดเทียบเท่าโมเดลใหญ่และรันบนอุปกรณ์พกพาอย่าง Raspberry Pi ได้ เหมาะสำหรับงาน Edge AI หรือระบบ Agent ที่ต้องการโมเดลขนาดเล็กประหยัดต้นทุนสูง",
-      "url": "https://bsky.app/profile/altryne.bsky.social/post/3n4j4hvtmol2f"
+      "takeaway_th": "โมเดล Multimodal รองรับภาพ เสียง วิดีโอ ด้วย Latency ต่ำเพียง 120-170ms สำหรับงานตัดสินใจ Real-time",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6Vm4zOE1nLWNtb0ZTZFNqSnZHa2c0TVp1Ny12OC1HV25tZWgyVnAyVHpVRjjjUnFtVHhwSXI5aEVVZ2dFRDFOT25qX3M1RkNwZ2kxbUhScXByUUlBbzQtUm9QRE0zQQ?oc=5"
     }
   ],
   "top_tools": [
     {
-      "name": "Artex",
-      "takeaway_th": "ระบบทดสอบเจาะระบบอัตโนมัติด้วย AI สำหรับค้นหาช่องโหว่ความปลอดภัย ช่วยจำลองการโจมตีและตรวจสอบระบบได้รวดเร็วกว่าการทำมือแบบเดิม นำไปใช้ทำ Automated Security Auditing และทดสอบความปลอดภัยแอปพลิเคชันก่อน deployment",
-      "url": "https://github.com/BaaRai/ARTEX"
+      "name": "Browser in the Agent API",
+      "takeaway_th": "API จำลองสภาพแวดล้อมเบราว์เซอร์จาก Perplexity ช่วยให้ AI Agent ทำเว็บออโตเมชันได้อย่างเสถียร",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api"
     },
     {
-      "name": "Datasette 1.0 alpha",
-      "takeaway_th": "เครื่องมือช่วยจัดการและเผยแพร่ฐานข้อมูลรูปแบบ JSON ผ่าน API ได้อย่างรวดเร็ว เพิ่มความปลอดภัยด้วยการจำกัดสิทธิ์ API Token สำหรับการเพิ่มและแก้ไขข้อมูลเฉพาะส่วน นำไปสร้างระบบจัดการข้อมูลขนาดเล็กหรือทำ Data Pipeline เชื่อมต่อกับ LLM ได้อย่างสะดวก",
-      "url": "https://bsky.app/profile/simonwillison.net/post/3n47c4wzel22z"
+      "name": "Sprites 2.0",
+      "takeaway_th": "แพลตฟอร์มแซนด์บ็อกซ์จาก Fly.io สำหรับรันโค้ดที่สร้างโดย AI อย่างปลอดภัยและจัดการทรัพยากรได้ดีเยี่ยม",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n4qw6gbmgk2j"
     },
     {
-      "name": "Claude Managed Agents (WAG)",
-      "takeaway_th": "มาตรฐานเปิดใหม่ที่ Anthropic ร่วมผลักดัน ช่วยให้ AI Agent สามารถเข้าถึงระบบภายนอกด้วยตัวตนของตัวเองได้อย่างปลอดภัย ปลอดภัยและยืดหยุ่นกว่าการแชร์ Token แบบเดิมในการเชื่อมต่อระบบ นำไปใช้สร้างสถาปัตยกรรม Agent ที่ต้องการความปลอดภัยสูงและการตรวจสอบสิทธิ์ระดับองค์กร",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ITVJTVnFDUnZJWS1WT3phVWNRMU9GYXlRSWdvNnpoeFdsQ0NEckJFVVNFcDQ3dkt4dTBlRzZtMlkyQUwxUVFHT1Jac2xaM3lCNERrLTBjaHVza0tSRWJuaA?oc=5"
+      "name": "Nubank MCP Server",
+      "takeaway_th": "มาตรฐาน Model Context Protocol ที่เชื่อมต่อ AI เข้ากับระบบการเงินและข้อมูลธนาคารสำหรับสร้าง FinTech Agent",
+      "url": "https://nu-mcp.nubank.com.br/?lang=en"
     }
   ],
   "vendor_highlights": [
     {
-      "vendor": "OpenAI",
-      "summary_th": "สัปดาห์นี้ OpenAI เปิดตัว GPT-6.3 Astra หลายเวอร์ชันที่เน้นทั้งมัลติมีเดีย native และ Agentic Coding ร่วมกับงานวิจัยคณิตศาสตร์ระดับ Millennium Prize และฟีเจอร์ dotmail ที่ให้ Agent ส่งอีเมลได้เอง"
-    },
-    {
-      "vendor": "Anthropic",
-      "summary_th": "Anthropic ขยายระบบนิเวศ Claude ด้วย Claude Duet Agent เชิงรุก ฟีเจอร์ Explore Artifacts สำหรับแชร์เครื่องมือ บทความวิเคราะห์ Anti-patterns ของ Agent Harness และ Claude Managed Agents ที่รองรับ WAG ในสถานะ Beta"
-    },
-    {
       "vendor": "Google",
-      "summary_th": "Google ออก Gemini 4 ลงบน Notebooklm พร้อมเปิดตัว Gemini Transcribe 1 และ Nano Banana 3 สำหรับสร้างแก้ไขภาพ รวมถึงอัปเดตระบบแคชให้ hit rate สูงขึ้น ลดค่าใช้จ่าย API"
+      "summary_th": "เปิดตัวโมเดลใหม่ทั้ง Gemini Titanium ด้านความปลอดภัยไซเบอร์ และ Gemini Decision 2 พร้อมเครื่องมือ Coding Agents ที่ช่วยประหยัด Token"
     },
     {
       "vendor": "DeepSeek",
-      "summary_th": "DeepSeek ปล่อย DeepSeek v4.1 Flash ที่ปรับแต่งโดย Maxwell ให้ทำ inference เร็วกว่าบน B200 เมื่อเทียบกับ GB300 ช่วยเร่งการ deploy โมเดลบนฮาร์ดแวร์เดิมได้ทันที"
+      "summary_th": "ปล่อย DeepSeek v4.1 Flash และอัปเดตเวอร์ชัน 1214 ที่เน้นความเร็วสูงและรองรับ Parallel tool calls สำหรับ Coding Agents"
+    },
+    {
+      "vendor": "OpenAI",
+      "summary_th": "เปิดตัว GPT-6.3 Astra และอัปเดต GPT-Live-1.2 เพิ่มความสามารถด้านเสียง วิดีโอ และการสร้างโมเดล 3 มิติ"
+    },
+    {
+      "vendor": "Anthropic",
+      "summary_th": "เพิ่มมาตรการความปลอดภัยและบล็อกการวิจัย Pretraining บนรุ่น Opus พร้อมปล่อย Rust SDK และฟีเจอร์ ZDR สำหรับภาคธุรกิจ"
     },
     {
       "vendor": "OpenSource",
-      "summary_th": "ฝั่ง Open Source มีทั้ง Cohere Transcribe 2 Speech-to-Text ภายใต้ Apache 2.0 Nanbeige4.3-3B โมเดล 4B สำหรับ Edge AI Qwen-SVG สร้างกราฟิกเวกเตอร์ และ Qwen 3.5/4 ที่รันแบบ Local ได้"
+      "summary_th": "มีความเคลื่อนไหวจากโมเดล Open Weights และ Multimodal ใหม่ๆ เช่น Ideogram 4.6 Dev, Mistral 5 Flash และ Qwen3.8 Flash Next"
     },
     {
       "vendor": "Tooling",
-      "summary_th": "เครื่องมือเด่นอย่าง Artex ระบบ Pentest อัตโนมัติด้วย AI และ Datasette 1.0 alpha ที่สร้าง API Token จำกัดสิทธิ์ รวมถึงบทความ Search Smuggling ที่ชี้ให้เห็นช่องโหด้าน AI Alignment และ Bias ในระบบ RAG"
+      "summary_th": "การเติบโตของ Developer Tools ทั้ง Browser API, Sandbox รันโค้ด และ Model Context Protocol (MCP) จากสถาบันการเงิน"
     }
   ],
-  "model_used": "nvidia/nemotron-3.5-super-vl:free"
+  "model_used": "gemini-3.5-flash-lite"
 }
