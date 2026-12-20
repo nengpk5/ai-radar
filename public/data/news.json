@@ -1,5 +1,15 @@
 [
   {
+    "id": "hn_50971112",
+    "timestamp": "2026-12-19T22:47:07.000Z",
+    "score": 6,
+    "vendor": "Tooling",
+    "category": "Dev Tool",
+    "title_th": "เทคนิคประหยัดค่าใช้จ่าย API ของ Claude",
+    "summary_th": "บทความแนะนำแนวทางการใช้งานและบริหารจัดการต้นทุน Claude API ให้มีประสิทธิภาพสูงสุด | ช่วยลดค่าใช้จ่ายในการเรียกใช้โมเดลลงได้อย่างมากโดยยังคงประสิทธิภาพที่ดี | นำไปประยุกต์ใช้กับการสร้างแอปพลิเคชันที่ต้องเรียก LLM บ่อยๆ เพื่อคุมงบประมาณ",
+    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+  },
+  {
     "id": "gn_9f53aaf85dbe989d",
     "timestamp": "2026-12-19T01:57:49.000Z",
     "score": 8,
@@ -2483,15 +2493,5 @@
     "title_th": "งานวิจัยฮาร์วาร์ดชี้ AI Coding Agents เปลี่ยนคอขวดไปอยู่ที่การรีวิวโค้ด",
     "summary_th": "ผลการศึกษาพบว่าเมื่อใช้ AI ช่วยเขียนโค้ด ปัญหาการผลิตโค้ดช้าจะหมดไป แต่ภาระกลับตกอยู่ที่กระบวนการตรวจทานโค้ด | ช่วยให้ทีมพัฒนาเห็นภาพรวมจุดอ่อนในการใช้ AI สร้างซอฟต์แวร์ | นำไปออกแบบกระบวนการ CI/CD และเครื่องมือ Automated Code Review ให้รัดกุมยิ่งขึ้น",
     "url": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/"
-  },
-  {
-    "id": "hn_50540178",
-    "timestamp": "2026-11-18T00:17:58.000Z",
-    "score": 6,
-    "vendor": "Google",
-    "category": "Research",
-    "title_th": "รายงานเผย AI Answers ของ Google ลดทราฟฟิกเว็บค้นหาลง 40%",
-    "summary_th": "บทวิเคราะห์ผลกระทบจากการที่ระบบ AI ตอบคำถามผู้ใช้โดยตรงบนหน้าจอค้นหา ทำให้ยอดคลิกเข้าเว็บลดลง | สะท้อนพฤติกรรมผู้บริโภคที่เปลี่ยนไปสู่ Zero-click searches | นำไปปรับกลยุทธ์ Content และการทำ AI Search Optimization (GEO) สำหรับธุรกิจ",
-    "url": "https://revscope.co/blog/search-seo-geo-2026/"
   }
 ]
