@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-19T05:30:25.032Z",
-  "date_th": "19 ธ.ค. 2569",
-  "headline_th": "สมรภูมิโมเดล AI เดือด: Google เปิด Gemini Helium ประหยัดโทเคน 40% ส่วน OpenAI เร่ง GPT-Live-1.2 โต้ตอบเสียง-วิดีโอเรียลไทม์",
-  "trend_th": "วันนี้วงการ AI มุ่งไปที่ 3 แกนหลัก คือ โมเดลที่คุ้มค่าประสิทธิภาพสูง (Gemini Helium ใช้โทเคนน้อยลง 40%), การโต้ตอบแบบเรียลไทม์หลายรูปแบบ (GPT-Live-1.2 เสียง+วิดีโอ) และสถาปัตยกรรม Multi-agent ที่ครอง Coding Agent Index (Perplexity CLI Dual-Model) วิศวกรควรจับตาการประเมินโมเดลจาก Use Case จริง และออกแบบระบบให้มีทั้งโมเดลสร้างและโมเดลตรวจสอบคู่กัน",
+  "generated_at": "2026-12-20T05:22:01.031Z",
+  "date_th": "20 ธ.ค. 2569",
+  "headline_th": "โมเดล AI ยุคใหม่เน้น Agent และต้นทุนต่ำ แซงหน้าคู่แข่งทั้ง reasoning และเขียนโค้ด",
+  "trend_th": "เทรนด์วันนี้มุ่งสู่โมเดลขนาดกลางที่รันบน consumer GPU และสถาปัตยกรรม MoE สำหรับ Agent ระยะยาว พร้อมเครื่องมือลดต้นทุน API และ token เพื่อให้ AI Engineering ยั่งยืนมากขึ้น",
   "top_stories": [
     {
-      "title_th": "Google เปิดตัว Gemini Helium โมเดลเรือธงใหม่ ทดแทน Gemini Hydrogen ใช้โทเคนน้อยลง 40%",
-      "why_it_matters": "โมเดลที่ฉลาดระดับท็อปแต่ประหยัดโทเคนลง 40% เหมาะกับงานประมวลผลหนัก งานเขียนโค้ด และงานที่ต้องการความเร็วสูงในราคาคุ้มกว่าเดิม เอาไปเทียบ Benchmark และเลือกใช้ผ่าน API หรือ OpenRouter เพื่อปรับ Cost-Performance ของแอปพลิเคชัน",
+      "title_th": "Gemini Helium บน Perplexity แซง Claude Opus 5.5 ในราคาที่ถูกกว่า",
+      "why_it_matters": "ทำคะแนน Frontier Knowledge Work สูงกว่า Claude Opus 5.5 ถึง 43% แถมต้นทุนถูกกว่า 32% วิศวกรนำไปใช้เป็นทางเลือกสำหรับงานค้นหาข้อมูลเชิงลึกและระบบอัตโนมัติที่คุ้มค่าทุนได้ทันที",
       "vendor": "Google",
-      "url": "https://openrouter.ai/google/gemini-helium"
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wM25OdzlFU2NDRDh4YmMxSEdhS2hTRkJZVXNfajNncjVNMklNLUthLTBfc1hKXzRSaENpSXJyS2gzWVZndHdFT1VjN3RHbXNOSWhkU3NhZFlGV1EwMUk5TlR5dFI?oc=5"
     },
     {
-      "title_th": "OpenAI อัปเกรด GPT-Live-1.2 รองรับวิดีโอสด แชร์หน้าจอ และเสียงเรียลไทม์ พร้อมเสียงใหม่ 15 แบบ",
-      "why_it_matters": "โมเดลเสียงที่ดูวิดีโอสดและแชร์หน้าจอได้ เปิดทางสร้าง Agent ที่โต้ตอบกับผู้ใช้ผ่านกล้องและเสียงได้สมจริงและฉลาดขึ้น นำไปต่อยอดแอป Voice Assistant และระบบ Customer Service แบบเรียลไทม์ที่เป็นธรรมชาติ",
-      "vendor": "OpenAI",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/"
-    },
-    {
-      "title_th": "Perplexity CLI ขึ้นแท่นผู้นำ Coding Agent Index ด้วยสถาปัตยกรรม Dual-Model จับคู่ Gemini 4 Carbon สร้างโค้ด + Claude Opus 5.5 ตรวจสอบ",
-      "why_it_matters": "การประกบคู่โมเดลสร้างและโมเดลตรวจสอบ (Critic) พิสูจน์ว่าการผสานจุดเด่นของสองโมเดลทำคะแนนนำบน Artificial Analysis Coding Agent Index ได้ ศึกษาเป็นแนวทางออกแบบสถาปัตยกรรม Multi-agent สำหรับช่วยเขียนและรีวิวโค้ดในโปรเจกต์จริง",
+      "title_th": "INTELLECT-4 โมเดล MoE 284B สำหรับ Agent ระยะยาว",
+      "why_it_matters": "โมเดล Mixture-of-Experts ขนาด 284B (active 13B) ออกแบบมาสำหรับงาน Agent ที่ซับซ้อนและรันต่อเนื่อง ช่วยให้วิศวกรสร้างระบบแก้ปัญหาหลายขั้นตอนได้มีประสิทธิภาพสูงขึ้น",
       "vendor": "OpenSource",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SQm5sUnNkMF9qTFJCemg4WGRnY2VpckRPMVJzZTFIdDliRTBKNm9wclliMjI4cmxpQ1piNGp5RTBaRGNlNGpXSUxPOEFPaVQ0bFFnSTFMNmVtUHhCRGZENkEyY3oxejQ?oc=5"
+      "url": "https://openrouter.ai/prime-intellect/intellect-4"
+    },
+    {
+      "title_th": "Meta เปิดตัว Muse Glimmer 1.5 Multimodal 30B รันบน Consumer GPU",
+      "why_it_matters": "โมเดล open-weight ขนาด 30B ออกแบบมาสำหรับเขียนโค้ดและ Agent โดยเฉพาะ รันบนการ์ดจอเดี่ยวได้ เหมาะสำหรับสร้าง Local Coding Assistant โดยไม่ต้องพึ่ง API คลาวด์",
+      "vendor": "OpenSource",
+      "url": "https://openrouter.ai/meta/muse-glimmer-1.5"
     }
   ],
-  "model_used": "prime-intellect/intellect-4:free"
+  "model_used": "nvidia/nemotron-3.5-super-vl:free"
 }
