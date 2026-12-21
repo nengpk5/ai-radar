@@ -1,5 +1,45 @@
 [
   {
+    "id": "or_anthropic_claude-opus-5_6",
+    "timestamp": "2026-12-21T18:22:39.000Z",
+    "score": 9,
+    "vendor": "Anthropic",
+    "category": "Model Release",
+    "title_th": "Anthropic เปิดตัว Claude Opus 5.6 และ Sonnet 5.6 ขยับขึ้นแท่นเบอร์ 1 ด้านการประมวลผล",
+    "summary_th": "โมเดลเรือธงรุ่นใหม่จาก Anthropic ที่มีความสามารถด้านการเขียนโค้ด การใช้เหตุผล และ Vision ดีขึ้นอย่างก้าวกระโดด | ฉลาดขึ้น ครองอันดับ 1 บน Intelligence Index แต่ยังคงราคาเดิมต่อ Token | นำไปใช้พัฒนา AI Agents ซับซ้อน งานวิเคราะห์โค้ดขนาดใหญ่ และระบบจำลองภาพเสมือนจริง",
+    "url": "https://openrouter.ai/anthropic/claude-opus-5.6",
+    "deep_dive_th": {
+      "highlights": "Claude Opus 5.6 และ Sonnet 5.6 ปรับปรุงประสิทธิภาพด้านการเขียนโค้ด การให้เหตุผล และ Vision แบบก้าวกระโดด จนครองอันดับ 1 บน Intelligence Index แม้จะยังคงราคาต่อ Token เท่าเดิมกับรุ่นก่อนหน้า",
+      "pros_cons": "ข้อดีคือความฉลาดที่สูงขึ้นในงานซับซ้อนโดยไม่ต้องเพิ่มต้นทุนต่อโทเค็น เหมาะสำหรับงานที่ต้องการความแม่นยำสูง ข้อจำกัดคือยังไม่มีข้อมูลเปิดเผยสเปกเชิงลึก เช่น ขนาดบริบทจริงหรือความหน่วง (latency) จึงควรทดสอบก่อนนำไปใช้บน Production จริง",
+      "actionable": "นักพัฒนาสามารถเริ่มทดลองสร้าง AI Agents ซับซ้อน หรือระบบวิเคราะห์โค้ดขนาดใหญ่ผ่าน API ได้ทันที เหมาะสำหรับงานจำลองภาพเสมือนจริงและผู้ช่วยเขียนโค้ดระดับมืออาชีพ ควรทดสอบประสิทธิภาพและต้นทุนจริงก่อนขยายการใช้งานในระบบผลิต"
+    }
+  },
+  {
+    "id": "or_openai_gpt-6_2-cyber",
+    "timestamp": "2026-12-21T21:25:42.000Z",
+    "score": 8,
+    "vendor": "OpenAI",
+    "category": "Model Release",
+    "title_th": "OpenAI เปิดตัว GPT-6.2 Cyber โมเดลเฉพาะทางด้านความปลอดภัยและการวิเคราะห์ช่องโหว่",
+    "summary_th": "โมเดล AI เชิงเหตุผลรุ่นใหม่จาก OpenAI ที่ออกแบบมาเพื่อการค้นหาช่องโหว่ เขียนแพตช์ และทำ Red Teaming โดยเฉพาะ | มีความแม่นยำสูงมากในการวิเคราะห์ Binary และทดสอบความปลอดภัยระบบ | นำไปใช้ช่วยทีม Security ตรวจสอบโค้ด อุดรอยรั่ว และทำ Code Review เชิงลึกได้อย่างรวดเร็ว",
+    "url": "https://openrouter.ai/openai/gpt-6.2-cyber",
+    "deep_dive_th": {
+      "highlights": "โมเดลเชิงเหตุผลรุ่นใหม่ที่ปรับสถาปัตยกรรมให้เหมาะกับงานด้านความปลอดภัยโดยเฉพาะ รองรับการวิเคราะห์ไบนารีและเขียนแพตช์ด้วยความแม่นยำสูง ออกแบบมาเพื่อสนับสนุน Red Teaming และการตรวจจับช่องโหว่ในระดับโค้ด",
+      "pros_cons": "ข้อดีคือความแม่นยำสูงในการวิเคราะห์ไบนารีและเร่งการทำ Code Review เชิงลึกได้ แต่ควรระวังเรื่องผลลัพธ์ที่คลาดเคลื่อนและจำเป็นต้องมีมนุษย์ควบคุมก่อนใช้งานจริง เนื่องจากเป็นโมเดลเฉพาะทางอาจมีข้อจำกัดด้านงานทั่วไปนอกเหนือจากความมั่นคงปลอดภัย",
+      "actionable": "นักพัฒนาสามารถทดลองเชื่อมต่อโมเดลเข้ากับไพป์ไลน์ CI/CD หรือระบบ Code Review อัตโนมัติเพื่อค้นหาช่องโหว่ก่อนปล่อยตัว เหมาะสำหรับใช้สร้างเครื่องมือ Red Teaming หรือผู้ช่วยเขียนแพตช์เบื้องต้น แนะนำเริ่มจากสภาพแวดล้อมทดสอบและกำหนดกติกาการกำกับดูแลอย่างชัดเจนก่อนนำไปใช้จริง"
+    }
+  },
+  {
+    "id": "gn_8c781834ead13293",
+    "timestamp": "2026-12-21T18:30:35.000Z",
+    "score": 6,
+    "vendor": "OpenAI",
+    "category": "Dev Tool",
+    "title_th": "OpenAI เพิ่มความเร็ว Fast mode ของ GPT-6.3 Astra บน API อีก 48%",
+    "summary_th": "การอัปเดตประสิทธิภาพโครงสร้างพื้นฐาน API ของ OpenAI ที่ทำให้ความเร็วในการประมวลผลพุ่งสูงขึ้น | ตอบสนองได้รวดเร็วขึ้นเกือบเท่าตัวโดยไม่ต้องเปลี่ยนโค้ดฝั่งผู้ใช้งาน | นำไปใช้ลด Latency สำหรับแอปพลิเคชัน Real-time แชทบอท หรือระบบ Agent ที่ต้องการความเร็วสูง",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMZzl6QlVJQTFjbmJUQ1pILV9BcjFneGxnakxCdUUxWUM3OC0yZVVqbl9MVXdFTTc0ZTRyc1c5bm9XN3BHWG4xeVQxUWlPUzJoa0pzam4zRW1YbWZuSlFmQQ?oc=5"
+  },
+  {
     "id": "hn_50990663",
     "timestamp": "2026-12-21T13:56:21.000Z",
     "score": 9,
@@ -2488,35 +2528,5 @@
     "title_th": "OpenAI เปิดตัว Performance Factory ระบบ Agent ช่วยตรวจจับและแก้ไขโค้ดที่ทำให้ระบบช้า",
     "summary_th": "ระบบประสานงาน AI Agent สำหรับตรวจสอบปัญหา Performance Regression และเสนอทางแก้ให้วิศวกรตรวจสอบ | ช่วยรักษาความเร็วและประสิทธิภาพของระบบอัตโนมัติ | นำไปประยุกต์ใช้ใน CI/CD Pipeline เพื่อทำ Code Optimization อัตโนมัติ",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXM0tReHdUblp5em1ja0FkWEVrcHBlLVVOanJ4LXFsYkdVdzVicEVNQkxES1BSU1hzdHFZb3cwbThiTk1ab2UyZ2dUS0pKSGctQkxnd1NHbWU4N21RX19IOQ?oc=5"
-  },
-  {
-    "id": "gn_6af135c5eb96b395",
-    "timestamp": "2026-11-19T23:04:52.000Z",
-    "score": 8,
-    "vendor": "Google",
-    "category": "Benchmark",
-    "title_th": "Gemini 4 Neon ทำคะแนนสูสี Opus 5.5 บน Benchmark ด้านโค้ด แต่ต้นทุนถูกกว่า 3 เท่า",
-    "summary_th": "ผลทดสอบโมเดล Gemini 4 Neon บน FrontierCode 2.0 ซึ่งวัดความพร้อมในการคอมมิตโค้ดและ PR | ทำคะแนนใกล้เคียงคู่แข่งระดับท็อปในต้นทุนที่ถูกกว่ามาก | ใช้เป็นเกณฑ์เลือกโมเดล AI สำหรับงาน Coding Agent และ Code Review ที่คุ้มค่า",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByeDZXZXhwenEtSTY4dTM3MEtkUmhQSEwycEtNUTBidzkwX2wzSVBObkFMUXZsNmpUdE1NdFo2WUpTRnNvOEh0dFUwZk5PRW15TlJwVWtmM3FRdjFrNk1J?oc=5"
-  },
-  {
-    "id": "hn_50563148",
-    "timestamp": "2026-11-19T17:30:44.000Z",
-    "score": 8,
-    "vendor": "Anthropic",
-    "category": "Research",
-    "title_th": "Claude แก้ไขโจทย์ปัญหาฟิสิกส์หลุมดำที่ยังไม่เคยมีใครแก้ได้สำเร็จ",
-    "summary_th": "ความสามารถระดับสูงของ Claude ในการช่วยแก้ปัญหาโจทย์ฟิสิกส์หลุมดำระดับยากที่ยังไม่มีคำตอบ | มีความแม่นยำและเข้าใจเชิงทฤษฎีลึกซึ้งขึ้นกว่ารุ่นก่อนหน้าอย่างก้าวกระโดด | นำไปประยุกต์ใช้ในการวิจัยเชิงวิทยาศาสตร์และการแก้โจทย์คำนวณซับซ้อนขั้นสูง",
-    "url": "https://www.anthropic.com/research/claude-black-hole-physics"
-  },
-  {
-    "id": "gn_48d6adc2ac9362dd",
-    "timestamp": "2026-11-19T09:43:07.000Z",
-    "score": 8,
-    "vendor": "Google",
-    "category": "Benchmark",
-    "title_th": "Gemini 4 Neon โมเดลแก้บั๊กอันดับหนึ่งใหม่",
-    "summary_th": "คือผลทดสอบ Gemini 4 Neon ของกูเกิลบนโค้ดจริง 2 คลังรวม 105 บั๊กที่ถูกปลูกไว้ | ทำคะแนน 63 แซง GPT-6.2 Astra และโมเดลคู่แข่งจนเป็นอันดับหนึ่ง | วิศวกร AI ใช้อ้างอิงเป็นเกณฑ์เลือกโมเดลสำหรับงานแก้ไขข้อบกพร่องและบำรุงรักษาระบบ",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lV2NGUGgtM21ZWlZjZ05pWDE1OTJTbXRZMEMyUHNvUVdzVDh0bU1GMDlLMWYyTURzYkJxVXhkMDh5MnhwWnhJOU9kUjVvVDJXRFkxa3U2MURpZEg1M2dVTQ?oc=5"
   }
 ]
