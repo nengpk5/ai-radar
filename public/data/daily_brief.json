@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-20T05:22:01.031Z",
-  "date_th": "20 ธ.ค. 2569",
-  "headline_th": "โมเดล AI ยุคใหม่เน้น Agent และต้นทุนต่ำ แซงหน้าคู่แข่งทั้ง reasoning และเขียนโค้ด",
-  "trend_th": "เทรนด์วันนี้มุ่งสู่โมเดลขนาดกลางที่รันบน consumer GPU และสถาปัตยกรรม MoE สำหรับ Agent ระยะยาว พร้อมเครื่องมือลดต้นทุน API และ token เพื่อให้ AI Engineering ยั่งยืนมากขึ้น",
+  "generated_at": "2026-12-21T05:56:58.380Z",
+  "date_th": "21 ธ.ค. 2569",
+  "headline_th": "AI วิศวกรต้องรับมือนโยบายโมเดลเข้มข้น พร้อมทางเลือกโมเดลเร็วและถูกจาก DeepSeek",
+  "trend_th": "เทรนด์วันนี้คือผู้ให้บริการควบคุมการใช้โมเดลเพื่อป้องกันการถอดแบบ (distillation) ควบคู่กับการแข่งขันด้านความเร็วและต้นทุนของโมเดลโอเพนซอร์ส ทำให้วิศวกรต้องบริหารทั้งความเสี่ยงเชิงนโยบายและค่าใช้จ่าย API อย่างเข้มข้นขึ้น",
   "top_stories": [
     {
-      "title_th": "Gemini Helium บน Perplexity แซง Claude Opus 5.5 ในราคาที่ถูกกว่า",
-      "why_it_matters": "ทำคะแนน Frontier Knowledge Work สูงกว่า Claude Opus 5.5 ถึง 43% แถมต้นทุนถูกกว่า 32% วิศวกรนำไปใช้เป็นทางเลือกสำหรับงานค้นหาข้อมูลเชิงลึกและระบบอัตโนมัติที่คุ้มค่าทุนได้ทันที",
-      "vendor": "Google",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wM25OdzlFU2NDRDh4YmMxSEdhS2hTRkJZVXNfajNncjVNMklNLUthLTBfc1hKXzRSaENpSXJyS2gzWVZndHdFT1VjN3RHbXNOSWhkU3NhZFlGV1EwMUk5TlR5dFI?oc=5"
+      "title_th": "DeepSeek เปิดตัว v4.1 Flash โมเดลเร็ว 812 โทเค็นต่อวินาที ราคาประหยัด",
+      "why_it_matters": "เหมาะสำหรับสร้างแชทบอตและแอป AI ที่ต้องการตอบสนองเรียลไทม์ด้วยต้นทุนต่ำ ช่วยให้วิศวกรต้นแบบฟีเจอร์ความหน่วงต่ำได้ง่ายขึ้น",
+      "vendor": "DeepSeek",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash"
     },
     {
-      "title_th": "INTELLECT-4 โมเดล MoE 284B สำหรับ Agent ระยะยาว",
-      "why_it_matters": "โมเดล Mixture-of-Experts ขนาด 284B (active 13B) ออกแบบมาสำหรับงาน Agent ที่ซับซ้อนและรันต่อเนื่อง ช่วยให้วิศวกรสร้างระบบแก้ปัญหาหลายขั้นตอนได้มีประสิทธิภาพสูงขึ้น",
-      "vendor": "OpenSource",
-      "url": "https://openrouter.ai/prime-intellect/intellect-4"
+      "title_th": "Anthropic ห้ามใช้ Claude ฝึกหรือสร้างโมเดล AI ตัวใหม่แล้ว",
+      "why_it_matters": "ป้องกันการทำ Model Distillation และละเมิดทรัพย์สินทางปัญญา วิศวกรต้องตรวจสอบการใช้ Prompt และ API ก่อนสังเคราะห์ข้อมูลเทรนโมเดลแข่งขัน",
+      "vendor": "Anthropic",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
     },
     {
-      "title_th": "Meta เปิดตัว Muse Glimmer 1.5 Multimodal 30B รันบน Consumer GPU",
-      "why_it_matters": "โมเดล open-weight ขนาด 30B ออกแบบมาสำหรับเขียนโค้ดและ Agent โดยเฉพาะ รันบนการ์ดจอเดี่ยวได้ เหมาะสำหรับสร้าง Local Coding Assistant โดยไม่ต้องพึ่ง API คลาวด์",
-      "vendor": "OpenSource",
-      "url": "https://openrouter.ai/meta/muse-glimmer-1.5"
+      "title_th": "เทคนิคลดค่าใช้จ่าย Claude API สำหรับนักพัฒนา AI",
+      "why_it_matters": "ช่วยบริหารต้นทุนการเรียก LLM ในแอปที่เรียกบ่อยโดยไม่ลดประสิทธิภาพ นำไปใช้ควบคุมงบประมาณในระบบจริงได้ทันที",
+      "vendor": "Tooling",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
     }
   ],
   "model_used": "nvidia/nemotron-3.5-super-vl:free"
