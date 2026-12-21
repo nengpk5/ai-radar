@@ -1,5 +1,30 @@
 [
   {
+    "id": "hf_nvidia_Nemotron-Labs-Cascade-3-30B-A3B",
+    "timestamp": "2026-12-18T05:31:50.000Z",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "NVIDIA เปิดตัว Nemotron-Labs-Cascade-3-30B-A3B บน HuggingFace",
+    "summary_th": "โมเดล Open Source ขนาด 30B ตัวใหม่จาก NVIDIA สำหรับงาน Text Generation ที่มีความสามารถสูง | ให้ประสิทธิภาพคุ้มค่าขนาด เหมาะกับการรันบนฮาร์ดแวร์ท้องถิ่นหรือปรับแต่งเฉพาะทาง | นำไป fine-tune ทำ Custom LLM หรือใช้เป็น Local Agent แทนโมเดลปิดได้",
+    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+  },
+  {
+    "id": "hf_unsloth_Muse-Glimmer-1_5-30B-GGUF",
+    "timestamp": "2026-12-18T22:10:22.000Z",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "Unsloth ปล่อย Muse-Glimmer-1.5-30B ในรูปแบบ GGUF",
+    "summary_th": "โมเดล Multimodal ขนาด 30B (Image-Text-to-Text) ที่ถูกแปลงเป็น GGUF เพื่อรันบนเครื่องทั่วไปได้ง่ายขึ้น | ประหยัด VRAM และรันได้เร็วกว่าเดิมด้วยเครื่องมือจาก Unsloth | นำไปพัฒนาแอปพลิเคชันที่ต้องวิเคราะห์รูปภาพและข้อความแบบ Offline ได้ทันที",
+    "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+    "deep_dive_th": {
+      "highlights": "Unsloth ปล่อยโมเดล Multimodal ขนาด 30B ในรูปแบบ GGUF ช่วยให้ความสามารถ Image-Text-to-Text เข้าถึงฮาร์ดแวร์ระดับ Consumer ได้ผ่านเทคนิคการบีบอัดและปรับแต่งความเร็วในการรัน ส่งผลให้ใช้ VRAM ลดลงอย่างมีนัยสำคัญโดยยังรักษาคุณภาพการประมวลผล",
+      "pros_cons": "ข้อดีคือช่วยประหยัดต้นทุนโครงสร้างพื้นฐานและรันโมเดล Multimodal แบบ Offline ได้ แต่ข้อจำกัดคือแม้จะแปลงเป็น GGUF แล้ว โมเดลขนาด 30B ยังคงต้องการ RAM และ VRAM สูงพอสมควรในการรันด้วยความเร็วที่เหมาะสมสำหรับการใช้งานจริงบน Production",
+      "actionable": "เหมาะสำหรับนำไปต่อยอดสร้างแอปพลิเคชันประเภท Visual QA, Document Parsing หรือระบบวิเคราะห์ภาพในพื้นที่ปิด (On-premise/Edge) ที่มีความกังวลเรื่องความเป็นส่วนตัวของข้อมูล โดยสามารถโหลดผ่าน Unsloth ไปทดสอบบน Llama.cpp หรือ Ollama ได้ทันที"
+    }
+  },
+  {
     "id": "hn_50983734",
     "timestamp": "2026-12-21T00:50:08.000Z",
     "score": 6,
@@ -2483,25 +2508,5 @@
     "title_th": "เผยผลวิจัย OpenAI ว่า AI กำลังเปลี่ยนงานวิจัยอย่างไร",
     "summary_th": "คือข้อมูลจากโอเพนเอไอว่าการใช้ AI ในงานวิจัยเพิ่มขึ้นแบบเอ็กซ์โพนेंटเชียล | เอเจนต์ทำงานที่ยาวขึ้นได้ แต่มนุษย์ยังคงมีบทบาทสำคัญและเป็นศูนย์กลาง | วิศวกร AI นำไปออกแบบระบบเอเจนต์และกำหนดบทบาทความร่วมมือระหว่างคนกับ AI ได้",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95VXBKQ2kwNUZMLUJZMTZzWmpUeGpWa09tbVRhNXF6T3FKOFpxYWU3cWNobnFDWVYtdEVzeWdOMUpFc0ZmcWhvR1JPaTl3TU9LQVU0aU5OVkJVQW8?oc=5"
-  },
-  {
-    "id": "gn_d33dd8f942dbaaf6",
-    "timestamp": "2026-11-18T21:35:30.000Z",
-    "score": 9,
-    "vendor": "Google",
-    "category": "Model Release",
-    "title_th": "Google เปิดตัว Gemini 4 Neon โมเดลใหม่เน้นความฉลาดระดับแนวหน้าและความเร็วสูง",
-    "summary_th": "เปิดตัวโมเดล Gemini 4 Neon ที่ผสมผสานความฉลาดระดับฟรอนเทียร์เข้ากับการประมวลผลงานซับซ้อนได้อย่างรวดเร็ว\nดีกว่าเดิมในด้านความเร็วและความสมดุลในการทำงานเฉพาะทาง เช่น วิศวกรรมซอฟต์แวร์และงานวิจัย\nนำไปใช้เรียกผ่าน API หรือ Google AI Studio เพื่อเร่งความเร็วในการทำงานอัตโนมัติที่ซับซ้อน",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tYkJXWXZ1R0xSaDByZjRLNWthOUlKc3VzdVhyQmJTWUwxemlQYlZlQW9wT1dhSl9sZ2xEVjlmOGQ0dnM2eklLczM3Sk82bTNVQVdCUUlYdDJ3VjV6ZGc?oc=5"
-  },
-  {
-    "id": "gn_3f301e8bfcff8173",
-    "timestamp": "2026-11-18T22:54:47.000Z",
-    "score": 8,
-    "vendor": "OpenAI",
-    "category": "Model Release",
-    "title_th": "OpenAI เพิ่ม Responses API Background Mode สำหรับ GPT-6.2 ประหยัดต้นทุนโทเค็นสูงสุด 40%",
-    "summary_th": "ฟีเจอร์ใหม่ใน Responses API สำหรับงานที่ไม่จำเป็นต้องตอบทันที โดยเลือกประมวลผลแบบเบื้องหลังในเวลา 2 หรือ 8 ชั่วโมง\nช่วยประหยัดค่าใช้จ่ายต่อโทเค็นได้ถึง 40% เมื่อเทียบกับโหมด Standard\nเหมาะสำหรับงานแบตช์ งานวิเคราะห์ หรือเวิร์กโฟลว์หลายขั้นตอนที่ไม่รีบร้อน",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50U1FfZWFEc3FwT3lUXzlTSTg3YWUwdVdIUDdNRnlGQlNGWjZmZ1JNdDdXTlo2T2ZWeGxXNmNUeVdRcjdoT2VaSW1RVThEdHhsb2JmU2tUY3Jqb2gtWF9ObA?oc=5"
   }
 ]
