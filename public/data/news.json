@@ -1,5 +1,35 @@
 [
   {
+    "id": "hn_50983734",
+    "timestamp": "2026-12-21T00:50:08.000Z",
+    "score": 6,
+    "vendor": "Anthropic",
+    "category": "Research",
+    "title_th": "กระแสต่อต้านนักพัฒนาต่อ Anthropic ทำลายสถิติบน GitHub",
+    "summary_th": "ประเด็นถกเถียงและกระแสความไม่พอใจของกลุ่มนักพัฒนาที่มีต่อทิศทางนโยบายของ Anthropic จนสร้างสถิติใหม่บน GitHub | ช่วยให้เข้าใจภาพรวมความขัดแย้งระหว่างผู้ให้บริการ AI และนักพัฒนาปลายน้ำ | ใช้เป็นข้อมูลประกอบการตัดสินใจเลือกใช้โมเดลและประเมินความเสี่ยงในการพึ่งพา Vendor แต่ละค่าย",
+    "url": "https://twitter.com/hanoverr56/status/2134663585133412667"
+  },
+  {
+    "id": "hn_50984048",
+    "timestamp": "2026-12-21T01:30:52.000Z",
+    "score": 6,
+    "vendor": "Anthropic",
+    "category": "Model Release",
+    "title_th": "Anthropic เตรียมบล็อกไม่ให้ใช้ Claude เพื่อการ Pre-train โมเดล AI ตัวใหม่",
+    "summary_th": "นโยบายใหม่ของ Anthropic ที่ห้ามนำโมเดล Claude ไปใช้ในการสร้างหรือฝึกโมเดล AI ตัวอื่นต่อ | ป้องกันการทำ Model Distillation และปกป้องทรัพย์สินทางปัญญาของบริษัท | นักพัฒนาต้องระมัดระวังการใช้ Prompt และ API ในการสังเคราะห์ข้อมูลเพื่อเทรุ่นโมเดลแข่งขัน",
+    "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+  },
+  {
+    "id": "bsky_bafyreibnq3bis7fmp675brmfxagoxjsf4bjczsy7lr2vvx3pk4nhw6d7kq",
+    "timestamp": "2026-12-21T00:28:32.790Z",
+    "score": 6,
+    "vendor": "OpenSource",
+    "category": "Dev Tool",
+    "title_th": "Datasette Lite ปล่อยใช้งานในรูปแบบ Web Component แล้ว",
+    "summary_th": "เครื่องมือรัน Datasette (Python web app) บนเบราว์เซอร์ผ่าน WebAssembly และ Pyodide ในรูปแบบ Web Component | ติดตั้งและฝังลงในหน้าเว็บใดก็ได้ง่ายขึ้นเพื่อจัดการข้อมูล | นำไปใช้ทำ Data Dashboard หรือแอปวิเคราะห์ข้อมูลขนาดเล็กแบบไม่ต้องตั้งค่าเซิร์ฟเวอร์",
+    "url": "https://bsky.app/profile/simonwillison.net/post/3n55bs2obis2c"
+  },
+  {
     "id": "gn_df8f25dc404539cb",
     "timestamp": "2026-12-19T02:49:29.000Z",
     "score": 8,
@@ -2473,35 +2503,5 @@
     "title_th": "OpenAI เพิ่ม Responses API Background Mode สำหรับ GPT-6.2 ประหยัดต้นทุนโทเค็นสูงสุด 40%",
     "summary_th": "ฟีเจอร์ใหม่ใน Responses API สำหรับงานที่ไม่จำเป็นต้องตอบทันที โดยเลือกประมวลผลแบบเบื้องหลังในเวลา 2 หรือ 8 ชั่วโมง\nช่วยประหยัดค่าใช้จ่ายต่อโทเค็นได้ถึง 40% เมื่อเทียบกับโหมด Standard\nเหมาะสำหรับงานแบตช์ งานวิเคราะห์ หรือเวิร์กโฟลว์หลายขั้นตอนที่ไม่รีบร้อน",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50U1FfZWFEc3FwT3lUXzlTSTg3YWUwdVdIUDdNRnlGQlNGWjZmZ1JNdDdXTlo2T2ZWeGxXNmNUeVdRcjdoT2VaSW1RVThEdHhsb2JmU2tUY3Jqb2gtWF9ObA?oc=5"
-  },
-  {
-    "id": "hn_50553843",
-    "timestamp": "2026-11-18T23:30:09.000Z",
-    "score": 8,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "Anthropic เคาะราคาขายหุ้น IPO ที่ 83 ดอลลาร์ต่อหุ้น พร้อมระดมทุนครั้งใหญ่",
-    "summary_th": "ข่าวการเสนอขายหุ้น IPO ของ Anthropic ที่ราคา 83 ดอลลาร์ต่อหุ้น สูงกว่าช่วงที่คาดการณ์ไว้เดิม\nสะท้อนถึงมูลค่าตลาดและความเชื่อมั่นในทิศทางธุรกิจ AI ของบริษัท\nส่งผลต่อทิศทางอุตสาหกรรมและการลงทุนในโครงสร้างพื้นฐาน AI สำหรับนักพัฒนา",
-    "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
-  },
-  {
-    "id": "or_google_gemini-4-neon",
-    "timestamp": "2026-11-18T13:02:57.000Z",
-    "score": 9,
-    "vendor": "Google",
-    "category": "Model Release",
-    "title_th": "เปิดตัว Gemini 4 Neon โมเดลใหม่เน้นงานเขียนโค้ดและเอเจนต์",
-    "summary_th": "คือโมเดลตระกูล Gemini 4 รุ่นความเร็วสูงและราคากลางจาก Google ที่ออกแบบมาเพื่องานด้านซอฟต์แวร์และการทำงานแบบเอเจนต์โดยเฉพาะ | ดีกว่าเดิมด้วยความเร็วระดับท็อปและการทำ End-to-end task สำเร็จรวดเร็วในงานเขียนโค้ด งานวิจัย และงานไอที | นำไปใช้ต่อยอดสร้างระบบ AI Coding Assistant, Terminal Agent หรือระบบอัตโนมัติที่ซับซ้อนผ่าน Gemini API",
-    "url": "https://openrouter.ai/google/gemini-4-neon"
-  },
-  {
-    "id": "bsky_bafyreigsrcohz4ds74jfznr6i2imyvm6g3apa2etrxq7pvz47pnowtjfzq",
-    "timestamp": "2026-11-17T22:43:06.480Z",
-    "score": 9,
-    "vendor": "OpenAI",
-    "category": "Model Release",
-    "title_th": "OpenAI เปิดตัวโมเดลใหม่ GPT-6.2 Astra และ GPT-6.2 Sol",
-    "summary_th": "โมเดลปัญญาประดิษฐ์รุ่นใหม่ล่าสุดจาก OpenAI ที่เน้นประสิทธิภาพสูงและการทำงานในโลกจริง | รองรับงานเขียนโค้ด การสร้างแอนิเมชัน 3 มิติ และเชื่อมต่อผ่าน API ได้ทันที | นำไปพัฒนา AI Agents และระบบอโตเมชันที่ซับซ้อนขึ้น",
-    "url": "https://bsky.app/profile/simonwillison.net/post/3n2k4j57tg22m"
   }
 ]
