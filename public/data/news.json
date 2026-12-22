@@ -1,5 +1,20 @@
 [
   {
+    "id": "hn_50999634",
+    "timestamp": "2026-12-22T00:09:39.000Z",
+    "score": 9,
+    "vendor": "Anthropic",
+    "category": "Model Release",
+    "title_th": "Anthropic เปิดตัว Claude 5.6 Sonnet และ Opus พร้อมทักษะเชิงพื้นที่ที่ดีขึ้น",
+    "summary_th": "โมเดลตระกูลใหม่ล่าสุดจาก Anthropic ที่ยกระดับความสามารถด้าน Spatial Skills และ Physics Simulation ได้อย่างยอดเยี่ยม | มีความฉลาดและแม่นยำสูงขึ้น รองรับงานจำลองและสร้างโมเดล 3 มิติที่ซับซ้อนได้ดีกว่าเดิม | นำไปประยุกต์ใช้กับงานเขียนโค้ด งานสร้างกราฟิก 3D และ Agent ที่ต้องอาศัยความเข้าใจทางกายภาพ",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "deep_dive_th": {
+      "highlights": "Claude 5.6 Sonnet และ Opus ยกระดับความสามารถเชิงพื้นที่ (Spatial Skills) และการจำลองฟิสิกส์ได้อย่างโดดเด่น ทำให้เข้าใจโครงสร้าง 3 มิติและแรงกายภาพได้แม่นยำกว่ารุ่นก่อนมาก พร้อมทั้งมีประสิทธิภาพด้านการเขียนโค้ดและเหตุผลเชิงพื้นที่ที่ดีขึ้นอย่างเห็นได้ชัด",
+      "pros_cons": "ข้อดีคือความแม่นยำสูงในงานจำลอง 3D, ฟิสิกส์ และการเขียนโค้ดที่ซับซ้อน เหมาะกับ Agent ที่ต้องโต้ตอบกับสภาพแวดล้อมจริง ข้อจำกัดคืออาจมีต้นทุนการใช้งานสูง ควรทดสอบ Edge Case ด้านฟิสิกส์อย่างเข้มข้นก่อน deploy ใน Production จริง",
+      "actionable": "นักพัฒนาสามารถทดลองนำไปใช้สร้างเครื่องมือออกแบบ 3 มิติ, ระบบจำลองการเคลื่อนที่ หรือ Agent ควบคุมหุ่นยนต์ แนะนำเริ่มจากการสร้าง Proof of Concept ด้าน Spatial Reasoning ก่อนค่อยขยายไปยังงาน Production จริง ติดตามค่า latency และค่าใช้จ่ายต่อ token อย่างใกล้ชิด"
+    }
+  },
+  {
     "id": "or_anthropic_claude-opus-5_6",
     "timestamp": "2026-12-21T18:22:39.000Z",
     "score": 9,
@@ -2518,15 +2533,5 @@
     "title_th": "Google เปิดฟีเจอร์ Computer Use บนแอป Gemini สำหรับ Mac ให้ AI ช่วยทำงานหน้าจอแทน",
     "summary_th": "เครื่องมือ Computer Use ที่ให้ Gemini ควบคุมการคลิก เลื่อน และพิมพ์ในหน้าต่างเบื้องหลังบน Mac ได้ | ทำงานข้ามแอปและเว็บได้โดยผู้ใช้ยังควบคุมเคอร์เซอร์ตัวเองอยู่ | นำไปสร้าง Workflow อัตโนมัติสำหรับงานซ้ำๆ บนเดสก์ท็อป",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43dWNnY2k5cG9sc3ptaVR0YjlQeERVQ0ZMYTQyV0plQmVxWHdMNjI5Q291U29velhaVU9CdDU3aXItdkZSUWxPSmNQT0VUdEx6REJrbFRTbUFvNmhRWVFF?oc=5"
-  },
-  {
-    "id": "gn_297e677012518395",
-    "timestamp": "2026-11-19T17:42:03.000Z",
-    "score": 8,
-    "vendor": "OpenAI",
-    "category": "Dev Tool",
-    "title_th": "OpenAI เปิดตัว Performance Factory ระบบ Agent ช่วยตรวจจับและแก้ไขโค้ดที่ทำให้ระบบช้า",
-    "summary_th": "ระบบประสานงาน AI Agent สำหรับตรวจสอบปัญหา Performance Regression และเสนอทางแก้ให้วิศวกรตรวจสอบ | ช่วยรักษาความเร็วและประสิทธิภาพของระบบอัตโนมัติ | นำไปประยุกต์ใช้ใน CI/CD Pipeline เพื่อทำ Code Optimization อัตโนมัติ",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXM0tReHdUblp5em1ja0FkWEVrcHBlLVVOanJ4LXFsYkdVdzVicEVNQkxES1BSU1hzdHFZb3cwbThiTk1ab2UyZ2dUS0pKSGctQkxnd1NHbWU4N21RX19IOQ?oc=5"
   }
 ]
