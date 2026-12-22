@@ -1,5 +1,90 @@
 [
   {
+    "id": "hn_51012951",
+    "timestamp": "2026-12-22T20:33:31.000Z",
+    "score": 6,
+    "vendor": "OpenSource",
+    "category": "Dev Tool",
+    "title_th": "OpenRouter เปิดตัวฟีเจอร์ \"Verified ZDR\"",
+    "summary_th": "ฟีเจอร์ Zero Data Retention ที่ผ่านการตรวจสอบความถูกต้องบน OpenRouter เพื่อรับรองความเป็นส่วนตัวของข้อมูลผู้ใช้งาน | ช่วยให้มั่นใจได้ว่า API จะไม่เก็บบันทึกข้อมูล prompt และ response ไว้ | นำไปใช้ในแอปพลิเคชันองค์กรที่ต้องการความปลอดภัยของข้อมูลขั้นสูง",
+    "url": "https://openrouter.ai/blog/announcements/verified-zdr/"
+  },
+  {
+    "id": "hn_51012173",
+    "timestamp": "2026-12-22T19:47:35.000Z",
+    "score": 8,
+    "vendor": "Google",
+    "category": "Model Release",
+    "title_th": "Google พาโมเดล Gemini กลับคืนสู่แถวหน้าของวงการ AI",
+    "summary_th": "บทวิเคราะห์เบื้องหลังการพัฒนาและกระบวนการ Post-training ของทีม Google DeepMind สำหรับ Gemini | เพิ่มประสิทธิภาพและความสามารถในการแข่งขันกับโมเดลชั้นนำอื่นๆ ได้อย่างสูสี | ใช้เป็นแนวทางในการติดตามความก้าวหน้าทางสถาปัตยกรรม LLM และการเลือกใช้งาน API",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+    "deep_dive_th": {
+      "highlights": "โมเดล Gemini รุ่นล่าสุดผ่านกระบวนการ Post-training ของ DeepMind ที่ผสมผสานทั้ง Supervised Fine-Tuning (SFT) และ Reinforcement Learning from Human Feedback (RLHF) ทำให้ความสามารถในการตอบสนองและการปฏิบัติตามคำสั่งซับซ้อนดีขึ้นอย่างมีนัยสำคัญ สถาปัตยกรรมได้รับการปรับปรุงด้านประสิทธิภาพการคิดวิเคราะห์และการแข่งขันกับโมเดลชั้นนำอื่นๆ ได้อย่างสูสีเมื่อเทียบกับรุ่นก่อนหน้า",
+      "pros_cons": "ข้อดีคือความสามารถด้านการให้เหตุผลและเขียนโค้ดที่แข่งขันกับโมเดลระดับแนวหน้าได้ พร้อมการรองรับผ่าน Google Cloud API ที่สะดวกต่อการนำไปผลิต ข้อจำกัดคือต้นทุนการใช้งาน API ที่อาจสูงเมื่อสเกิล และความเสี่ยง Hallucination ที่ต้องออกแบบ Guardrail ควบคุมก่อน deploy จริง",
+      "actionable": "เริ่มต้นทดลองผ่าน Gemini API ใน Google AI Studio หรือ Vertex AI เพื่อทดสอบ Prompt Engineering กับงานสรุปความและเขียนโค้ด ก่อนนำไปต่อยอดเป็นระบบ RAG หรือ AI Agent สำหรับงานเฉพาะทาง AI Engineer ควรเปรียบเทียบประสิทธิภาพกับโมเดลอื่นในเคสใช้งานจริง และออกแบบ Fallback mechanism รวมถึง Monitoring ก่อน deploy สู่ Production"
+    }
+  },
+  {
+    "id": "hn_51012335",
+    "timestamp": "2026-12-22T19:56:29.000Z",
+    "score": 7,
+    "vendor": "Anthropic",
+    "category": "Research",
+    "title_th": "Anthropic เผยแพร่ชุดข้อมูลและงานวิจัย Crypto-Notes",
+    "summary_th": "เอกสารและบันทึกทางเทคนิคเกี่ยวกับระบบคริปโตกราฟีจากทีม Anthropic บน GitHub | ช่วยให้เข้าใจการประยุกต์ใช้โมเดลภาษาในงานด้านความปลอดภัยและการเข้ารหัสลับ | นำไปศึกษาเพื่อสร้างระบบตรวจสอบโค้ดหรือเครื่องมือด้านความปลอดภัยที่แม่นยำขึ้น",
+    "url": "https://github.com/anthropics/crypto-notes"
+  },
+  {
+    "id": "gn_8a081459eb101bad",
+    "timestamp": "2026-12-22T20:02:55.000Z",
+    "score": 8,
+    "vendor": "OpenAI",
+    "category": "Model Release",
+    "title_th": "ChatGPT สำหรับบริการทางการเงินอัปเกรดครั้งใหญ่ด้วย GPT-6.3 Astra",
+    "summary_th": "การอัปเกรดเครื่องมือวิเคราะห์การลงทุนและค้นหาข้อมูลการเงินโดยขับเคลื่อนด้วย GPT-6.3 Astra | มีความสามารถด้านการใช้เหตุผลทางการเงินที่แม่นยำและข้อมูลเชิงลึกที่รวดเร็วยิ่งขึ้น | นำไปประยุกต์ใช้สร้างบอทหรือระบบช่วยวิเคราะห์การลงทุนอัตโนมัติ",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yZ3lTeTZQcmpUWFVqTUFNSGRLMjhBTjVoS2JDYnVYdW1fdU5YMkJMbGRuQnh2YlF2d3p3Snc3MDBWLUhyZ0p4MVpyS0lqeXhEeUJLMXNqSFZjblk?oc=5",
+    "deep_dive_th": {
+      "highlights": "สถาปัตยกรรม GPT-6.3 Astra เน้นการเพิ่มชั้นการใช้เหตุผลเชิงการเงิน (financial reasoning layer) รวมถึงการดึงข้อมูลตลาดแบบเรียลไทม์และการอ้างอิงแหล่งข้อมูลที่แม่นยำยิ่งขึ้นเมื่อเทียบกับรุ่นก่อนหน้า รองรับบริบทหน้าต่างยาวขึ้นสำหรับการวิเคราะห์งบการเงินและเอกสารกฎหมายที่ซับซ้อน พร้อมการปรับแต่งพารามิเตอร์ให้เหมาะกับงานตัวเลขและการคาดการณ์แนวโน้มการลงทุน",
+      "pros_cons": "ข้อดีคือความแม่นยำในการคำนวณตัวชี้วัดทางการเงินและลดผลซับซ้อน (hallucination) ในงานตัวเลข ช่วยให้นักพัฒนาสร้างบอทวิเคราะห์ลงทุนอัตโนมัติได้เร็วขึ้น อย่างไรก็ตาม ควรระวังเรื่องความหน่วง (latency) สูงในการตอบกลับแบบเรียลไทม์ และยังต้องมีชั้นตรวจสอบโดยมนุษย์ก่อนตัดสินใจลงทุนจริงเนื่องจากข้อมูลตลาดอาจเปลี่ยนแปลงอย่างรวดเร็ว",
+      "actionable": "นักพัฒนาสามารถเริ่มต้นโดยเรียกใช้ API GPT-6.3 Astra พร้อมระบบ RAG ดึงข้อมูลจากตลาดหลักทรัพย์หรือฐานข้อมูลภายใน แล้วสร้างแดชบอร์ดแจ้งเตือนความเสี่ยงหรือบอทให้คำปรึกษาการลงทุนเบื้องต้น ไอเดียต่อยอดคือเชื่อมต่อกับระบบอัตโนมัติจัดการพอร์ต (automated portfolio rebalancing) และทดสอบย้อนกลับ (backtesting) ก่อนเปิดใช้จริง"
+    }
+  },
+  {
+    "id": "gn_f621d369c79a570e",
+    "timestamp": "2026-12-22T20:58:37.000Z",
+    "score": 7,
+    "vendor": "Anthropic",
+    "category": "Research",
+    "title_th": "Claude เผยแพร่รีวิวทางเทคนิค 17 บทเกี่ยวกับระบบ Post-quantum ของ Bitcoin",
+    "summary_th": "รายงานวิเคราะห์ทางเทคนิคความยาว 17 บทที่เขียนโดย Claude พร้อมหลักความปลอดภัยและ test vectors | มีความละเอียดสูงในการตรวจสอบช่องโหว่และข้อเสนอแนะสำหรับกระเป๋าเงินดิจิทัล | นำไปใช้เป็นกรณีศึกษาในการให้ AI ช่วยตรวจสอบโค้ดและสถาปัตยกรรมระบบที่ซับซ้อน",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JeE52VEEwd1Q1dGEtOFlDdkxTMVNmV1VUQ3VKQjBSRzdNR1dWeFNwM1RKVFN2WU9VVjh1Sk5scXNaZGdFWFNkVTZLMXlQOXNyX1J5SnotUElSbEJ2eVQwR1JyZm1ra00?oc=5"
+  },
+  {
+    "id": "gn_3e473095d2cb9bae",
+    "timestamp": "2026-12-22T22:10:55.000Z",
+    "score": 8,
+    "vendor": "DeepSeek",
+    "category": "Model Release",
+    "title_th": "DeepSeek V4.1 Flash 1214 เปิดให้บริการบน 28 API endpoints แล้ว",
+    "summary_th": "โมเดลโอเพนซอร์ส DeepSeek V4.1 Flash 1214 (ภายใต้ MIT license) พร้อมใช้งานผ่านผู้ให้บริการหลากหลายราย | เด่นเรื่องความเร็วและต้นทุนที่ถูกกว่าเดิมอย่างมากต่อหนึ่งงานประมวลผล | นำไปใช้ลดต้นทุนระบบ AI Agent และงานประมวลผลข้อความขนาดใหญ่",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aemw5eVBXUko4NjdxS3NyUkpGd0dhZlZ4TGliQzlCTExWYVlMZFNsTW03X0dWTG5PUjlMN1NwT0Y1Y2R3WmI5aU5pc3dvY3Fkd0lNNzNfR3FHbmhFb2FNRC05cnZ6VmM?oc=5",
+    "deep_dive_th": {
+      "highlights": "โมเดล DeepSeek V4.1 Flash 1214 ออกภายใต้ใบอนุญาต MIT แบบโอเพนซอร์ส พร้อมกระจายบริการผ่าน 28 API endpoints ช่วยให้เข้าถึงและรันอินเฟอเรนซ์ได้กว้างขวางยิ่งขึ้น สถาปัตยกรรมเวอร์ชันนี้ถูกปรับให้เน้นความเร็วในการสรุปผลและลดต้นทุนต่อหน่วยงานประมวลผลอย่างมีนัยสำคัญเมื่อเทียบกับรุ่นก่อนหน้า",
+      "pros_cons": "ข้อดีคือต้นทุนต่อ Token ที่ต่ำมากและเวลาตอบสนองที่สั้น เหมาะกับระบบ AI Agent ที่ต้องเรียกโมเดลบ่อยครั้งหรืองานประมวลผลข้อความขนาดใหญ่ ข้อจำกัดคือในฐานะเวอร์ชัน Flash ใหม่ อาจยังขาดข้อมูลประเมินเชิงลึกด้านความเสถียรและกรณีขอบ ควรทดสอบ Regression ก่อนนำขึ้น Production จริง",
+      "actionable": "เริ่มทดลองเรียกผ่านหนึ่งใน 28 API endpoints โดยสร้างโปรเจกต์ต้นแบบสำหรับ AI Agent ที่จัดการงานข้อความจำนวนมาก เช่น สรุปเอกสารยาวหรือแชทบอทตอบคำถามภายในองค์กร วัด latency และค่าใช้จ่ายจริงก่อนตัดสินใจย้าย workload จากโมเดลเดิม หรือนำไป Fine-tune ต่อยอดภายใต้เงื่อนไข MIT license ตามความต้องการทางธุรกิจ"
+    }
+  },
+  {
+    "id": "gn_c34775c5348f384a",
+    "timestamp": "2026-12-22T21:03:12.000Z",
+    "score": 8,
+    "vendor": "Anthropic",
+    "category": "Benchmark",
+    "title_th": "ผลลัพธ์จริงของ Claude Sonnet 5.6 (Max) บน Agent Arena Index",
+    "summary_th": "ผลการทดสอบ Claude Sonnet 5.6 (Max) ที่คว้าอันดับ 4 บน Agent Arena Index จากการทดสอบกว่า 6,900 เซสชัน | สร้างมาตรฐานใหม่ด้านความคุ้มค่าและต้นทุนต่อภารกิจสำหรับ Agent ในโลกจริง | นำไปใช้พิจารณาเลือกใช้โมเดลสำหรับงาน Agentic Workflow ที่ต้องการความคุ้มทุนสูง",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nVjZERUFZUmRDYTI4SHdnZHJqbi1kTDRNQ0I2Z0F2VndBZ1l3THpvTGgtVjZvOThrT2NaS0ZDcXjqdEJCancyc0dmZnlTXzgyQWxST2c3M19OZw?oc=5"
+  },
+  {
     "id": "or_anthropic_claude-opus-5_6_batch",
     "timestamp": "2026-12-21T18:22:39.000Z",
     "score": 9,
@@ -2483,75 +2568,5 @@
     "title_th": "ตารางเปรียบเทียบตระกูลโมเดล Gemini 4 (Carbon, Neon, Hydrogen)",
     "summary_th": "ตารางเปรียบเทียบความสามารถของ Gemini 4 ทุกรุ่นย่อยและระดับการคิดวิเคราะห์ | ช่วยให้เห็นภาพชัดเจนว่าแต่ละรุ่นตอบโจทย์งานประเภทไหนและคุ้มค่าต้นทุนอย่างไร | นำไปเลือกใช้โมเดลให้เหมาะกับงานจริงและปรับระดับ Reasoning Effort ได้แม่นยำขึ้น",
     "url": "https://bsky.app/profile/simonwillison.net/post/3n2ttinqjkc27"
-  },
-  {
-    "id": "bsky_bafyreicte4u64lwtyhdcetwg7setlygesapw3nprsvagjaa4haaifc3bra",
-    "timestamp": "2026-11-21T19:06:19.565Z",
-    "score": 8,
-    "vendor": "Google",
-    "category": "Model Release",
-    "title_th": "เจาะลึกความต่างระหว่างโหมด High และ Xhigh บน Gemini 4 Hydrogen",
-    "summary_th": "การเปรียบเทียบผลลัพธ์และต้นทุนของ Gemini 4 Hydrogen ระหว่างโหมดคิดสูง (high) กับโหมดคิดสูงมาก (xhigh) | เผยให้เห็นการกระโดดของปริมาณ Token และคุณภาพงานที่ต่างกันอย่างชัดเจน | ใช้เป็นแนวทางบริหารต้นทุน API และเลือกปรับค่า Thinking Effort ตามความซับซ้อนของโจทย์",
-    "url": "https://bsky.app/profile/simonwillison.net/post/3n2tsb6pguk27"
-  },
-  {
-    "id": "or_thinkingmachines_inkling-2-mini",
-    "timestamp": "2026-11-21T02:19:45.000Z",
-    "score": 7,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "เปิดตัว Inkling 2 Mini โมเดล Multimodal Looped Transformer แบบ Open-Weight",
-    "summary_th": "โมเดล Multimodal ขนาดเล็กความสามารถสูงจาก Thinking Machines ใช้โครงสร้าง Looped Transformer ช่วยเพิ่มประสิทธิภาพการประมวลผลต่อพารามิเตอร์ | ทำงานเร็วและประหยัดทรัพยากรมากขึ้น เหมาะสำหรับงานประมวลผลภาพและข้อความบนอุปกรณ์ขนาดเล็ก | นำไปปรับใช้ทำ Vision-Language Applications หรือ Fine-tune ต่อสำหรับ Edge AI",
-    "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini"
-  },
-  {
-    "id": "or_radixark_daisyrose-27b",
-    "timestamp": "2026-11-21T00:49:48.000Z",
-    "score": 7,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "เปิดตัว DaisyRose 27B โมเดล Open-Weight สำหรับงาน Agent โดยเฉพาะ",
-    "summary_th": "โมเดล Open-weight ขนาด 27B ที่ฝึกด้วย Reinforcement Learning ล้วนสำหรับงาน Agent ระยะยาวโดยไม่ผ่านการ SFT | มีความสามารถด้านการวางแผนและทำตามคำสั่งในระยะยาวได้ดีขึ้นเทียบเท่าโมเดลขนาดใหญ่ | นำไปใช้พัฒนา Autonomous AI Agents ที่ต้องรันงานซับซ้อนหลายขั้นตอน",
-    "url": "https://openrouter.ai/radixark/daisyrose-27b"
-  },
-  {
-    "id": "gn_f0c3dbb600f2e00e",
-    "timestamp": "2026-11-20T19:09:39.000Z",
-    "score": 6,
-    "vendor": "Google",
-    "category": "Benchmark",
-    "title_th": "เปิดตัว MedChemBench เกณฑ์มาตรฐานวัดการใช้เหตุผลด้านเคมีและยาสำหรับ AI",
-    "summary_th": "ชุดทดสอบใหม่สำหรับประเมินความสามารถของโมเดล AI ในการคิดวิเคราะห์และค้นคว้ายาเชิงลึก | ช่วยให้วัดศักยภาพของ Frontier Models ในงานวิทยาศาสตร์การแพทย์ได้อย่างแม่นยำขึ้น | ใช้เป็น Benchmark สำหรับทดสอบและเปรียบเทียบโมเดลที่จะนำไปประยุกต์ใช้ในอุตสาหกรรม Biotech และ Healthcare",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SaHY3RkFNNFo1MFVHbFZMYW1HMmg5c3dEck5ZY083eVZ5UkFzamw1T1VtVUFCdWp3cEJfY1VCTmkxY3NldjZ2MUZXLTVBZG42WGI0T3hMVTROSmM?oc=5"
-  },
-  {
-    "id": "gn_a53691419c3cceac",
-    "timestamp": "2026-11-20T17:13:21.000Z",
-    "score": 8,
-    "vendor": "Google",
-    "category": "Dev Tool",
-    "title_th": "Google เปิดให้ Developer ใช้ความสามารถ Voice Editing ผ่าน Gemini API แล้ว",
-    "summary_th": "ฟีเจอร์แก้ไขข้อความด้วยเสียงจาก Gemini 3.5 Transcribe ที่เคยอยู่บน Gboard ถูกปล่อยให้เรียกใช้ผ่าน API | ช่วยให้การสั่งแก้ แปล หรือเรียบเรียงข้อความผ่านเสียงทำได้อย่างลื่นไหลและแม่นยำขึ้น | นำไปสร้างแอปพลิเคชันประเภท Voice Assistant, เครื่องมือเขียนหนังสือ หรือระบบ Dictation อัจฉริยะ",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vSHpOaFJST2w4OVJuQS1mRmNzVGN0Q01PbkJsLWw2OW9zU05uRHB0d05zcUlQSm9SR0EzLWcybFk5akJhTV9wSXdLYjlhc0NtTGVYWVVSem5uZW8?oc=5"
-  },
-  {
-    "id": "hn_50572503",
-    "timestamp": "2026-11-20T10:01:41.000Z",
-    "score": 8,
-    "vendor": "OpenSource",
-    "category": "Research",
-    "title_th": "Frostbite: สถาปัตยกรรม CPU ใหม่ที่ออกแบบและตรวจสอบโดย AI",
-    "summary_th": "คือสถาปัตยกรรม CPU ตัวใหม่ที่ถูกค้นพบ ออกแบบ และตรวจสอบการทำงานโดย AI ทั้งหมด | ดีกว่าเดิมยังไงเพราะช่วยลดขั้นตอนและเพิ่มประสิทธิภาพในการออกแบบฮาร์ดแวร์ที่มนุษย์อาจมองข้าม | เอาไปศึกษาเพื่อต่อยอดในการทำ Chip Design Automation หรือสร้าง Hardware accelerators ด้วย AI",
-    "url": "https://architectlabs.com/blog/frostbite"
-  },
-  {
-    "id": "gn_13de302702e0bde3",
-    "timestamp": "2026-11-20T16:17:36.000Z",
-    "score": 8,
-    "vendor": "Google",
-    "category": "Model Release",
-    "title_th": "Google เปิดตัว Gemini Omni 1.2 Flash รองรับการสร้าง GIF อัตโนมัติ",
-    "summary_th": "คือโมเดลวิดีโอรุ่นใหม่ล่าสุดจาก Google ที่มีความสามารถในการสร้าง GIF และเอฟเฟกต์ภาพเคลื่อนไหว | ดีกว่าเดิมยังไงด้วยความสามารถของโมเดลที่ทำให้การเคลื่อนไหวราบรื่นและรักษาคุณภาพความคมชัดในทุกเฟรม | เอาไปประยุกต์ใช้สร้างฟีเจอร์สร้างสื่อมีเดียและมีมในแอปพลิเคชัน",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EM0ljUmRsMldVN254VEdFM0FyclgyTDNBdVdGM1k4RzQ4RzJIamx3ZXpYZlNPRjFNenRvS3lQbHJzdVJwVm1VWEM4RXowNTM0d2hVbG9XQ1lwN3NTcTJJ?oc=5"
   }
 ]
