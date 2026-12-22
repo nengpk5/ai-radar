@@ -1,5 +1,60 @@
 [
   {
+    "id": "or_anthropic_claude-opus-5_6_batch",
+    "timestamp": "2026-12-21T18:22:39.000Z",
+    "score": 9,
+    "vendor": "Anthropic",
+    "category": "Model Release",
+    "title_th": "Anthropic เปิดตัว Claude Opus 5.6 รุ่นเรือธง เน้นการใช้เหตุผลและการเขียนโค้ด",
+    "summary_th": "คือโมเดลเรือธงรุ่นใหม่ล่าสุดจาก Anthropic สำหรับงานประมวลผลเชิงเหตุผลที่ซับซ้อนและการเขียนโค้ดระดับสูง | ดีกว่าเดิมด้วยความสามารถในการเขียนโค้ดและทำงานแบบ Agentic ได้แม่นยำขึ้นในราคาเดิม | นำไปใช้พัฒนา AI Agent ขั้นสูงและงานพัฒนาซอฟต์แวร์ขนาดใหญ่",
+    "url": "https://openrouter.ai/anthropic/claude-opus-5.6:batch",
+    "deep_dive_th": {
+      "highlights": "Claude Opus 5.6 ปรับสถาปัตยกรรมเพื่อเน้นการใช้เหตุผลเชิงลึกและการเขียนโค้ดระดับสูง โดยเพิ่มประสิทธิภาพการทำงานแบบ Agentic ให้แม่นยำขึ้นในราคาเดิม รองรับบริบทยาวและการตรวจสอบตรรกะโค้ดที่ซับซ้อนได้ดีกว่ารุ่นก่อนหน้า",
+      "pros_cons": "ข้อดีหลักคือความแม่นยำในการสร้างโค้ดและทำงานเป็นเอเยนต์ที่สูงขึ้นโดยไม่เพิ่มต้นทุน ข้อจำกัดคืออาจยังมีความล่าช้าในงานสตรีมมิ่งเรียลไทม์ และควรทดสอบกรณีข้อผิดพลาดของโค้ดที่สร้างขึ้นก่อน Deploy จริง",
+      "actionable": "นักพัฒนาสามารถเริ่มทดลองสร้าง AI Agent สำหรับตรวจสอบและเขียนโค้ดอัตโนมัติผ่าน API เหมาะสำหรับงานพัฒนาซอฟต์แวร์ขนาดใหญ่ เช่น การรีแฟกทอริ่งหรือสร้างทดสอบอัตโนมัติ แนะนำให้สร้าง Pipeline ประเมินคุณภาพโค้ดก่อนรวมเข้าระบบจริง"
+    }
+  },
+  {
+    "id": "or_anthropic_claude-sonnet-5_6_batch",
+    "timestamp": "2026-12-21T18:22:38.000Z",
+    "score": 9,
+    "vendor": "Anthropic",
+    "category": "Model Release",
+    "title_th": "Anthropic เปิดตัว Claude Sonnet 5.6 สำหรับงานเขียนโค้ดและงานความรู้อัตโนมัติ",
+    "summary_th": "คือโมเดลคลาส Sonnet รุ่นใหม่ที่ออกแบบมาเพื่อรองรับงานปริมาณมากและการทำงานร่วมกับ Agent | ดีกว่าเดิมในด้านความฉลาดที่เพิ่มขึ้นอย่างก้าวกระโดดโดยคงราคาต่อ Token เท่าเดิม | นำไปใช้สร้างแอปพลิเคชัน AI ที่เน้นความเร็วและความคุ้มค่าในการประมวลผล",
+    "url": "https://openrouter.ai/anthropic/claude-sonnet-5.6:batch",
+    "deep_dive_th": {
+      "highlights": "Claude Sonnet 5.6 ยกระดับความสามารถด้านการเขียนโค้ดและงานความรู้อัตโนมัติอย่างก้าวกระโดด โดยยังคงราคาต่อ Token เท่ารุ่นก่อน ชูสถาปัตยกรรมที่ปรับให้เหมาะกับงานปริมาณมากและการทำงานร่วมกับ AI Agent ได้อย่างมีประสิทธิภาพ",
+      "pros_cons": "ข้อดีคือความฉลาดที่สูงขึ้นในต้นทุนเดิม เหมาะกับงาน production ที่ต้องการความเร็วและความคุ้มค่า ข้อจำกัดคือยังต้องทดสอบความเสถียรในระยะยาวและจัดการกับปัญหา hallucination ก่อนนำไปใช้จริง",
+      "actionable": "นักพัฒนาสามารถเริ่มทดลองผ่าน OpenRouter หรือ API ของ Anthropic เพื่อสร้าง coding agent และระบบฐานความรู้อัตโนมัติ แนะนำให้สร้างชุดทดสอบ (benchmark) เฉพาะทางก่อนนำไปใช้บน production จริง"
+    }
+  },
+  {
+    "id": "hn_51008586",
+    "timestamp": "2026-12-22T15:58:09.000Z",
+    "score": 8,
+    "vendor": "Google",
+    "category": "Model Release",
+    "title_th": "Mistral Discovery: นวัตกรรม Frontier AI สำหรับงานวิทยาศาสตร์และนักวิจัย",
+    "summary_th": "คือการเปิดตัวความสามารถด้าน AI ระดับแนวหน้าจาก Mistral เพื่อสนับสนุนงานวิจัยทางวิทยาศาสตร์โดยเฉพาะ | ดีกว่าเดิมด้วยการปรับแต่งโมเดลให้เข้ากับกระบวนการคิดและวิเคราะห์เชิงลึกของนักวิทยาศาสตร์ | นำไปประยุกต์ใช้ในงานวิจัยขั้นสูงและการวิเคราะห์ข้อมูลเชิงวิทยาศาสตร์",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "deep_dive_th": {
+      "highlights": "โมเดลได้รับการปรับแต่งให้เหมาะกับกระบวนการคิดและการวิเคราะห์เชิงลึกของนักวิทยาศาสตร์โดยเฉพาะ แตกต่างจากรุ่นก่อนหรือโมเดลทั่วไปที่เน้นภาษาธรรมชาติหรืองานเขียนโค้ด และออกแบบมาเพื่อรองรับงานวิจัยขั้นสูงในหลายสาขาวิทยาศาสตร์",
+      "pros_cons": "ข้อดีหลักคือความสามารถในการวิเคราะห์ข้อมูลเชิงวิทยาศาสตร์และสนับสนุนการคิดแบบนักวิจัย ซึ่งช่วยเร่งการทดลองและการตั้งสมมติฐานได้อย่างมีนัยสำคัญ ข้อควรระวังคืออาจเกิดภาพหลอนในข้อมูลเฉพาะทาง และต้องผ่านการตรวจสอบจากผู้เชี่ยวชาญก่อนนำไปใช้งานบนระบบ Production จริง",
+      "actionable": "นักพัฒนาสามารถเริ่มทดลองโดยป้อนข้อมูลวิจัยหรือบทความทางวิทยาศาสตร์ให้โมเดลช่วยสรุปและตั้งสมมติฐานเบื้องต้น เหมาะสำหรับนำไปต่อยอดเป็นเครื่องมือช่วยวิจัยในสมุดบันทึกห้องปฏิบัติการ หรือสร้าง pipeline วิเคราะห์ข้อมูลทดลองอัตโนมัติสำหรับทีม AI และนักวิจัย"
+    }
+  },
+  {
+    "id": "gn_765c5be4aa3b9989",
+    "timestamp": "2026-12-22T16:10:00.000Z",
+    "score": 8,
+    "vendor": "Anthropic",
+    "category": "Dev Tool",
+    "title_th": "Claude เพิ่มฟีเจอร์เก็บบัญชีผู้ใช้และเข้าสู่ระบบเว็บไซต์อัตโนมัติสำหรับงาน Agent",
+    "summary_th": "คือความสามารถใหม่ของ Claude ที่อนุญาตให้บันทึกข้อมูลการเข้าสู่ระบบเพื่อใช้งานเว็บไซต์ต่างๆ ได้ต่อเนื่องโดยอัตโนมัติ | ดีกว่าเดิมช่วยให้ AI ทำงานข้ามแพลตฟอร์มที่มีการล็อกอินได้ด้วยการขออนุมัติความปลอดภัยจากผู้ใช้ | นำไปใช้สร้าง Workflow อัตโนมัติที่ต้องเข้าถึงเว็บแอปพลิเคชันภายนอก",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52WVJyRTZTZEVJaFBzaWFXNWlqcjg5WlA3eUxBdlYzTUNFcjhzZkxjdDc2UkNBa0R0TE5fUDgwTUZmNy1IRWJiQlM2RDVyZnNubk5wc0ZqcU1CaDI4NGc?oc=5"
+  },
+  {
     "id": "hn_51002442",
     "timestamp": "2026-12-22T06:05:14.000Z",
     "score": 8,
@@ -2498,45 +2553,5 @@
     "title_th": "Google เปิดตัว Gemini Omni 1.2 Flash รองรับการสร้าง GIF อัตโนมัติ",
     "summary_th": "คือโมเดลวิดีโอรุ่นใหม่ล่าสุดจาก Google ที่มีความสามารถในการสร้าง GIF และเอฟเฟกต์ภาพเคลื่อนไหว | ดีกว่าเดิมยังไงด้วยความสามารถของโมเดลที่ทำให้การเคลื่อนไหวราบรื่นและรักษาคุณภาพความคมชัดในทุกเฟรม | เอาไปประยุกต์ใช้สร้างฟีเจอร์สร้างสื่อมีเดียและมีมในแอปพลิเคชัน",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EM0ljUmRsMldVN254VEdFM0FyclgyTDNBdVdGM1k4RzQ4RzJIamx3ZXpYZlNPRjFNenRvS3lQbHJzdVJwVm1VWEM4RXowNTM0d2hVbG9XQ1lwN3NTcTJJ?oc=5"
-  },
-  {
-    "id": "gn_de8d296eb3add169",
-    "timestamp": "2026-11-20T14:16:41.000Z",
-    "score": 8,
-    "vendor": "Anthropic",
-    "category": "Research",
-    "title_th": "นักวิจัย Anthropic อ้างใช้ AI ช่วยแก้โจทย์ปัญหา Riemann Hypothesis สำเร็จ",
-    "summary_th": "คือความพยายามครั้งสำคัญในการใช้นักวิจัยและ AI ของ Anthropic แก้ไขปัญหาคณิตศาสตร์ระดับโลกอย่าง Riemann Hypothesis | ดีกว่าเดิมยังไงเพราะแสดงให้เห็นถึงขีดความสามารถในการใช้ LLM ช่วยแก้โจทย์ตรรกะและคณิตศาสตร์ที่ซับซ้อนเกินกว่ามนุษย์ทำคนเดียว | เอาไปศึกษาแนวทางการใช้ AI ช่วยพิสูจน์ทฤษฎีทางวิทยาศาสตร์และคณิตศาสตร์ขั้นสูง",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HYWo5QVZKTWpTZVNNV0pLLWFpMHBPbXJ4aWJvX3BVbnhFRlBjUlRUMHBLYWNZUXlIdjAzNUFCV19YT05OeFg2eEw2N1pDRk1mT004akFpT3dEdw?oc=5"
-  },
-  {
-    "id": "gn_8d6d2941cfb389ca",
-    "timestamp": "2026-11-19T23:56:07.000Z",
-    "score": 9,
-    "vendor": "OpenAI",
-    "category": "Model Release",
-    "title_th": "OpenAI อัปเดต Responses API สำหรับฟีเจอร์การใช้เหตุผลบนโมเดลใหม่",
-    "summary_th": "ระบบ Responses API ที่เชื่อมโยงเหตุผลกับประวัติการสนทนา | ช่วยลดการใช้ Token และเพิ่มอัตรา Cache Hit ให้สูงขึ้น | นำไปพัฒนา AI Agent ที่ซับซ้อนและประหยัดต้นทุนค่า API มากขึ้น",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fMFBfVjkzOUtiXzZHOUJzZVZvTXhkS2JrUHQ0RFpNcUhwN0M3M250VldJb0FYUGhfaFVMbmdYZ1dCX1pWVlQ1N19CRjRBZjVTbzBZQ19kWm1yTnkzNTVjVw?oc=5"
-  },
-  {
-    "id": "or_mistralai_pixtral-large-2502",
-    "timestamp": "2026-11-20T00:51:05.000Z",
-    "score": 7,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "Pixtral Large 2502: โมเดล Multimodal รุ่นใหม่จาก Mistral AI",
-    "summary_th": "โมเดลประมวลผลมัลติโมดัลขนาดใหญ่เวอร์ชันล่าสุดจาก Mistral AI ที่รองรับทั้งข้อความและรูปภาพ เอกสาร กราฟ ได้ดีขึ้น | ประมวลผลเอกสารและภาพซับซ้อนแม่นยำขึ้น เหมาะกับการทำ Document AI และ RAG ที่ต้องอ่านรูปภาพหรือแผนภูมิ",
-    "url": "https://openrouter.ai/mistralai/pixtral-large-2502"
-  },
-  {
-    "id": "gn_e94840b28369eb6c",
-    "timestamp": "2026-11-19T20:00:32.000Z",
-    "score": 8,
-    "vendor": "OpenAI",
-    "category": "Model Release",
-    "title_th": "OpenAI เปิดตัว GPT-Live-1.1 ผ่าน API พร้อมเสียงที่เป็นธรรมชาติและโหมด Standby ประหยัดต้นทุน",
-    "summary_th": "โมเดลสนทนาสดรุ่นใหม่ผ่าน API ที่รองรับการออกเสียงสำเนียงธรรมชาติสม่ำเสมอทุกภาษา และมีโหมด Standby ลดค่าใช้จ่ายยามว่าง | พูดคุยเป็นธรรมชาติขึ้น ค่าไอเดิลถูกลง ทำงานเสถียรขึ้น | นำไปพัฒนาแอปพลิเคชัน Real-time Voice Bot หรือ AI Assistant",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03UmkyM0Rra1ktUGpneU5uYmFoSDlpdXRlbkc2NXU5QVRYeFhiQkd1VlNUZlhmU1JCY3RJMjZCQ0JUdXgxeTRyeHNiemFUT2swaU5TNTRzVEhNcm5FYTFqYw?oc=5"
   }
 ]

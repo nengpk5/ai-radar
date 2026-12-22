@@ -1,4 +1,15 @@
 [
+  "or_anthropic_claude-opus-5_6_batch",
+  "or_anthropic_claude-sonnet-5_6_batch",
+  "hf_AtomicChat_Muse-Glimmer-1_5-30B-Uncensored-GGUF",
+  "hn_51008586",
+  "hn_51010756",
+  "hn_51010508",
+  "hn_51009951",
+  "hn_51010557",
+  "gn_765c5be4aa3b9989",
+  "gn_757ac882cc4e3ece",
+  "gn_6a52cbede8114377",
   "hn_51002442",
   "hn_51004044",
   "hn_51002896",
@@ -487,16 +498,5 @@
   "hf_unsloth_Qwen4-35B-A3B-GGUF",
   "hn_50757517",
   "hn_50754860",
-  "hn_50751970",
-  "hn_50756365",
-  "hn_50752625",
-  "hn_50754549",
-  "bsky_bafyreidv7fqe2owahdd2yetvi4w3ama2cvpyzt6vuqrravrrlclqulsxtm",
-  "bsky_bafyreif7ltdyhor4oxaajwli4wjkjtz53u3wfat6umkdnqjmug5lqpml54",
-  "gn_eac6ca3b7241d8cb",
-  "gn_696d42e743fe1f2f",
-  "gn_efe1e1ab9cb3a0e6",
-  "gn_c354a2c774d83a22",
-  "gn_48578136c1403cf4",
-  "or_minimax_minimax-m4"
+  "hn_50751970"
 ]
