@@ -1,5 +1,20 @@
 [
   {
+    "id": "hn_51002442",
+    "timestamp": "2026-12-22T06:05:14.000Z",
+    "score": 8,
+    "vendor": "Anthropic",
+    "category": "Model Release",
+    "title_th": "ประเด็นข้อจำกัดด้านความปลอดภัยของ Claude ในการทำ XSS Audit",
+    "summary_th": "คือการถกเถียงและรายงานปัญหาที่ Claude ปฏิเสธการทำ XSS audit บนเว็บไซต์ตัวเองโดยติดระบบป้องกันความปลอดภัย | ดีกว่าเดิมในแง่การควบคุมความปลอดภัย แต่อาจสร้างความหงุดหงิดให้ Developer ในงาน Security | นำไปปรับใช้เป็นแนวทางในการตั้งค่า Prompt และเข้าใจขอบเขตการทำงานด้าน Penetration Testing ของ AI",
+    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+    "deep_dive_th": {
+      "highlights": "Claude ติดระบบป้องกันความปลอดภัยที่ปฏิเสธการทำ XSS audit บนเว็บไซต์ของตนเอง สะท้อนสถาปัตยกรรมด้านความปลอดภัยที่เข้มงวดขึ้นจากรุ่นก่อนหน้า แต่เผยขอบเขตการปฏิเสธงาน penetration testing ของโมเดลอย่างชัดเจน",
+      "pros_cons": "ข้อดีคือลดความเสี่ยงที่โมเดลจะถูกใช้เป็นเครื่องมือโจมตีหรือช่วยค้นหาช่องโหละทางเว็บ ลดภาระด้าน governance ในระบบ production ข้อจำกัดคือนักพัฒนาอาจรู้สึกหงุดหงิดเมื่อ Claude ปฏิเสธช่วยเหลือด้าน security audit จึงยังต้องพึ่งเครื่องมือหรือผู้เชี่ยวชาญด้าน security จริง",
+      "actionable": "แนะนำให้นักพัฒนาออกแบบ prompt ที่แยกงานด้านความปลอดภัยออกจากงานทั่วไป ใช้ Claude เป็นผู้ช่วยอธิบายแนวคิดหรือเขียนกฎการป้องกันแทนการเจาะระบบ และนำข้อจำกัดนี้ไปปรับเป็นแนวทางตั้งค่า prompt สำหรับงาน penetration testing ที่ต้องให้ AI อยู่ในกรอบที่ปลอดภัย"
+    }
+  },
+  {
     "id": "hn_50999634",
     "timestamp": "2026-12-22T00:09:39.000Z",
     "score": 9,
@@ -2523,15 +2538,5 @@
     "title_th": "OpenAI เปิดตัว GPT-Live-1.1 ผ่าน API พร้อมเสียงที่เป็นธรรมชาติและโหมด Standby ประหยัดต้นทุน",
     "summary_th": "โมเดลสนทนาสดรุ่นใหม่ผ่าน API ที่รองรับการออกเสียงสำเนียงธรรมชาติสม่ำเสมอทุกภาษา และมีโหมด Standby ลดค่าใช้จ่ายยามว่าง | พูดคุยเป็นธรรมชาติขึ้น ค่าไอเดิลถูกลง ทำงานเสถียรขึ้น | นำไปพัฒนาแอปพลิเคชัน Real-time Voice Bot หรือ AI Assistant",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03UmkyM0Rra1ktUGpneU5uYmFoSDlpdXRlbkc2NXU5QVRYeFhiQkd1VlNUZlhmU1JCY3RJMjZCQ0JUdXgxeTRyeHNiemFUT2swaU5TNTRzVEhNcm5FYTFqYw?oc=5"
-  },
-  {
-    "id": "gn_470ba4234b5116ff",
-    "timestamp": "2026-11-19T20:26:15.000Z",
-    "score": 8,
-    "vendor": "Google",
-    "category": "Dev Tool",
-    "title_th": "Google เปิดฟีเจอร์ Computer Use บนแอป Gemini สำหรับ Mac ให้ AI ช่วยทำงานหน้าจอแทน",
-    "summary_th": "เครื่องมือ Computer Use ที่ให้ Gemini ควบคุมการคลิก เลื่อน และพิมพ์ในหน้าต่างเบื้องหลังบน Mac ได้ | ทำงานข้ามแอปและเว็บได้โดยผู้ใช้ยังควบคุมเคอร์เซอร์ตัวเองอยู่ | นำไปสร้าง Workflow อัตโนมัติสำหรับงานซ้ำๆ บนเดสก์ท็อป",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43dWNnY2k5cG9sc3ptaVR0YjlQeERVQ0ZMYTQyV0plQmVxWHdMNjI5Q291U29velhaVU9CdDU3aXItdkZSUWxPSmNQT0VUdEx6REJrbFRTbUFvNmhRWVFF?oc=5"
   }
 ]
