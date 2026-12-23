@@ -1,5 +1,60 @@
 [
   {
+    "id": "hf_zai-org_GLM-5_4",
+    "timestamp": "2026-12-01T12:44:53.000Z",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "เปิดตัวโมเดลโอเพนซอร์ส zai-org/GLM-5.4 บน HuggingFace",
+    "summary_th": "โมเดลภาษาขนาดใหญ่รุ่นใหม่จาก zai-org ที่ได้รับความนิยมสูงบน HuggingFace ทรงพลังและยืดหยุ่นกว่ารุ่นก่อนหน้าในการสร้างข้อความ นำไปปรับใช้ทำ Fine-tuning หรือสร้างแอปพลิเคชัน LLM แบบ Self-hosted ได้ทันที",
+    "url": "https://huggingface.co/zai-org/GLM-5.4",
+    "deep_dive_th": {
+      "highlights": "GLM-5.4 มาพร้อมสถาปัตยกรรมโมเดลภาษาขนาดใหญ่ที่ปรับปรุงให้สร้างข้อความได้ทรงพลังและยืดหยุ่นกว่ารุ่นก่อนหน้า ออกแบบมาเพื่อรองรับการ Fine-tuning และการ Self-hosted บน HuggingFace ได้ทันทีในฐานะโมเดลโอเพนซอร์ส",
+      "pros_cons": "ข้อดีหลักคือสามารถนำไปปรับใช้บนระบบของตนเองได้เต็มรูปแบบภายใต้ใบอนุญาตโอเพนซอร์ส และควบคุมข้อมูลได้อย่างอิสระ ข้อจำกัดคืออาจยังขาดการทดสอบด้านความเสถียรในระบบผลิตระดับองค์กร และต้องบริหารทรัพยากร GPU เองทั้งหมด",
+      "actionable": "นักพัฒนาสามารถดาวน์โหลดน้ำหนักโมเดลจาก HuggingFace Hub แล้วทดลอง Fine-tuning ด้วยข้อมูลเฉพาะทางขององค์กรได้ทันที เหมาะสำหรับสร้างแชทบอทภายในบริษัท หรือระบบช่วยเขียนโค้ดแบบ Self-hosted เพื่อรักษาความเป็นส่วนตัวของข้อมูล"
+    }
+  },
+  {
+    "id": "hn_51028083",
+    "timestamp": "2026-12-23T19:56:25.000Z",
+    "score": 7,
+    "vendor": "Tooling",
+    "category": "Dev Tool",
+    "title_th": "เปรียบเทียบ Firecracker และ GVisor สำหรับทำ AI Agent Sandboxes",
+    "summary_th": "บทความวิเคราะห์เจาะลึกการเลือกใช้เทคโนโลยี Sandbox ระหว่าง Firecracker และ GVisor สำหรับรันโค้ดของ AI Agent ช่วยให้เลือกสถาปัตยกรรมที่ปลอดภัยและลดความเสี่ยงได้ดีขึ้น เหมาะสำหรับนักพัฒนาที่สร้างระบบ Autonomous Agent ที่ต้องรันโค้ดภายนอก",
+    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
+  },
+  {
+    "id": "gn_1f8a9c6493d4e1bc",
+    "timestamp": "2026-12-23T19:46:38.000Z",
+    "score": 8,
+    "vendor": "Anthropic",
+    "category": "Dev Tool",
+    "title_th": "Anthropic เปิดตัว Agents API Beta พร้อม Prebuilt Agents สามรูปแบบ",
+    "summary_th": "ชุดเครื่องมือ Agents API ในสถานะ Beta ที่เพิ่ม Prebuilt Agents สำหรับตรวจจับ CI, ทำ Code Review และตรวจสอบความปลอดภัย ดีกว่าเดิมด้วยการนำกระบวนการภายในมาให้dev ปรับแต่งใช้ได้ง่าย เอาไปอินทิกรัลเข้ากับระบบ DevOps และ CI/CD Pipeline เพื่ออัปเกรดกระบวนการพัฒนาซอฟต์แวร์",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uVkUtTUhncFFkaFVQMjFfT2FuYkNCQjhVZ05LUVJXM2NYNFJycE1uRU81bXlXREM5cE0wYlJoYlpxWU1DUjVhcjluc3F3ZG5HbzZ0bGpxOHJLc01hODlkMw?oc=5",
+    "deep_dive_th": {
+      "highlights": "Anthropic Agents API เวอร์ชัน Beta มาพร้อม Prebuilt Agents สามรูปแบบสำหรับตรวจจับ CI, Code Review และสแกนความปลอดภัย โดยนำกระบวนการ Agentic ภายในของ Anthropic มาเปิดให้นักพัฒนาปรับแต่งได้ง่ายขึ้น สถาปัตยกรรมออกแบบมาให้ต่อเข้ากับ DevOps และ CI/CD Pipeline ได้โดยตรง เพื่ออัปเกรดเวิร์กโฟลว์การพัฒนาซอฟต์แวร์อัตโนมัติ",
+      "pros_cons": "ข้อดีคือช่วยลดแรงงานในการสร้าง Agent ตั้งแต่เริ่มต้น และพร้อมใช้งานสำหรับภารกิจ DevOps ทั่วไปทันที แต่เนื่องจากยังอยู่ในสถานะ Beta อาจมีการเปลี่ยนแปลง API หรือประสิทธิภาพที่ไม่เสถียร ควรทดสอบความแม่นยำและ latency ก่อนนำไปใช้จริงในสภาพแวดล้อม Production",
+      "actionable": "นักพัฒนาสามารถเริ่มทดลองเชื่อมต่อ Agents API เข้ากับ GitHub Actions หรือ GitLab CI เพื่ออัตโนมัติ Code Review และตรวจสอบช่องโหว่ แนวทางต่อยอดคือสร้าง Custom Agent เสริมสำหรับตรวจจับ business logic ที่เฉพาะเจาะจงของโปรเจกต์ ควรวางแผน fallback และ human-in-the-loop ก่อนขยายการใช้งานไปยังระบบผลิตจริง"
+    }
+  },
+  {
+    "id": "gn_6f02647be804b3ba",
+    "timestamp": "2026-12-23T20:16:51.000Z",
+    "score": 9,
+    "vendor": "Anthropic",
+    "category": "Benchmark",
+    "title_th": "Claude Opus 5.6 คว้าอันดับ 1 บน Artificial Analysis Healthcare Index",
+    "summary_th": "โมเดล Claude Opus 5.6 ทำคะแนนนำเป็นอันดับ 1 ในหมวดการแพทย์และสุขภาพ โดยมีความแม่นยำสูงขึ้นและอัตราการตอบผิดพลาด (Hallucination) ลดลงถึง 25% นำไปประยุกต์พัฒนาแอปพลิเคชันด้านการแพทย์, สุขภาพ และระบบตอบคำถามเฉพาะทางที่มีความน่าเชื่อถือสูง",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FeUhIbGFkTDZnd2RSNllBMTB5UXhBMDYyaC0wYy1rbjd1ajA3MXJwSWhMcVFEWk52VFg4czVYY01HZ0VjM0FJSlhWVmc0dUhMMkZKcWdnYkx4aDcxNUFFT2NJaXFldXc?oc=5",
+    "deep_dive_th": {
+      "highlights": "Claude Opus 5.6 ปรับปรุงประสิทธิภาพด้านการแพทย์จนครองอันดับ 1 Healthcare Index ด้วยความแม่นยำสูงขึ้นและลดอัตรา hallucination ลง 25% เมื่อเทียบกับรุ่นก่อน ถูกออกแบบมาเพื่อให้ตอบคำถามเฉพาะทางด้านสุขภาพได้น่าเชื่อถือยิ่งขึ้นผ่านการปรับแต่งโมเดลและข้อมูลฝึกอบรมในโดเมนทางการแพทย์",
+      "pros_cons": "ข้อดีคือความแม่นยำสูง ลดความเสี่ยงจากข้อมูลผิดพลาดในงานคลินิก และเหมาะสำหรับระบบสนับสนุนการตัดสินใจทางการแพทย์ อย่างไรก็ตามยังไม่ควรใช้แทนวินิจฉัยของแพทย์โดยตรง และต้องมีการทดสอบความปลอดภัย (safety testing) ก่อนนำขึ้น production จริง",
+      "actionable": "นักพัฒนาสามารถเริ่มทดลองผ่าน Anthropic API โดยสร้างระบบถามตอบด้านสุขภาพหรือผู้ช่วยจดบันทึกทางการแพทย์ แนะนำให้ใช้เทคนิค RAG ร่วมกับฐานความรู้ทางการแพทย์ที่เชื่อถือได้ และทำ human-in-the-loop ก่อนเปิดให้ผู้ใช้งานจริง"
+    }
+  },
+  {
     "id": "hn_51022963",
     "timestamp": "2026-12-23T13:43:24.000Z",
     "score": 8,
@@ -2533,45 +2588,5 @@
       "pros_cons": "ข้อดีคือช่วยให้ทีมคาดการณ์ทิศทาง capability และวาง roadmap ได้ดีขึ้น รวมถึงใช้เป็นเกณฑ์อ้างอิงเวลาเปรียบเทียบ model รุ่นถัดไป แต่ข้อจำกัดสำคัญคือ loss curve ไม่การันตีคุณภาพงาน task-specific, ความปลอดภัย, latency หรือต้นทุน inference จึงไม่ควรนำไปสรุปความเหมาะสมกับ production โดยไม่ผ่าน evaluation จริงบน use case ของคุณ",
       "actionable": "ให้เริ่มจากสร้าง eval harness ภายในองค์กรที่วัดคุณภาพ, safety, latency และต้นทุนต่อ request จากนั้นทดลองใช้โมเดลรุ่นใหม่ในงาน pilot เช่น coding assistant, document QA หรือ agent workflow โดยตั้งชุดเปรียบเทียบกับ baseline ที่มีอยู่ แนะนำใช้ loss curve เป็นข้อมูลประกอบการวางแผน capacity และ model selection ไม่ใช่ตัวตัดสินคุณภาพการใช้งานจริง"
     }
-  },
-  {
-    "id": "hf_apple_DepthPro2",
-    "timestamp": "2026-11-03T16:55:03.000Z",
-    "score": 7,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "โมเดลประมาณความลึก DepthPro2 จาก Apple",
-    "summary_th": "คืออะไร: โมเดลประมาณความลึก (depth-estimation) จาก Apple ที่กำลังมาแรงบน HuggingFace ดีกว่าเดิมยังไง: ให้ความแม่นยำสูงในการหาความลึกของภาพ เหมาะสำหรับงานมุมมองคอมพิวเตอร์ เอาไปใช้อะไรต่อได้: นำไปประยุกต์ใช้ในงาน AR/VR, หุ่นยนต์ หรือการสร้างภาพสามมิติได้ทันที",
-    "url": "https://huggingface.co/apple/DepthPro2"
-  },
-  {
-    "id": "hn_50597959",
-    "timestamp": "2026-11-22T09:57:01.000Z",
-    "score": 6,
-    "vendor": "Tooling",
-    "category": "Dev Tool",
-    "title_th": "Muru เซิร์ฟเวอร์ Rust ช่วยเขียนโค้ดด้วย AI สำหรับแอป Python",
-    "summary_th": "คืออะไร: เซิร์ฟเวอร์ Rust ที่ช่วยเขียนโค้ดด้วย AI สำหรับแอปพลิเคชัน Python ผลงานของผู้สร้าง mod_WSGI ดีกว่าเดิมยังไง: ผสมผสานประสิทธิภาพของ Rust เข้ากับการช่วยเขียนโค้ดของ AI ทำให้บริการ Python เร็วและชาญฉลาดยิ่งขึ้น เอาไปใช้อะไรต่อได้: วิศวกร AI สามารถนำไปวางเป็นชั้นเสริมหลังบ้านเพื่อเร่งการพัฒนาและปรับแต่งเซิร์ฟเวอร์ได้",
-    "url": "https://simonwillison.net/2026/Nov/21/muru/"
-  },
-  {
-    "id": "gn_ed2f60277467ca2b",
-    "timestamp": "2026-11-21T09:18:53.000Z",
-    "score": 7,
-    "vendor": "Google",
-    "category": "Dev Tool",
-    "title_th": "Gemini ปรับปรุงระบบแคช เพิ่มปริมาณโควตาที่ใช้ได้ 22%",
-    "summary_th": "คืออะไร: Google ปรับปรุงระบบแคชของ Gemini ทำให้ใช้งานภายใต้โควตาเดิมได้มากขึ้น 22% ดีกว่าเดิมยังไง: ลดต้นทุนการเรียก API และเพิ่มปริมาณงานที่ทำได้ต่อโควตาที่มีอยู่ เอาไปใช้อะไรต่อได้: วิศวกร AI สามารถสร้างแอปที่ใช้ Gemini ได้หนักขึ้นโดยไม่ต้องเพิ่มงบประมาณโควตา",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RVnlhSmo1Q0NrN3BtTWdIdkpVWEhHOTV2cEd1R1JkMDFlbXZWdEk2QmNJcElNV05CcXZTUmZISV9yX3JPX2drOFFNam95S19qcnltdXJPNjV6N0ZHeW5xWg?oc=5"
-  },
-  {
-    "id": "gn_081ee24d986818c8",
-    "timestamp": "2026-11-21T19:06:22.000Z",
-    "score": 7,
-    "vendor": "Google",
-    "category": "Research",
-    "title_th": "Gemini 4 โหมดคิดสูงสุด xhigh ใช้ต้นทุนสูงกว่ามาก",
-    "summary_th": "คืออะไร: การเปรียบเทียบโหมดการคิด \"high\" กับ \"xhigh\" ของ Gemini 4 Hydrogen ว่าใช้โทเค็นและค่าใช้จ่ายแตกต่างกันมาก ดีกว่าเดิมยังไง: ช่วยให้นักพัฒนาเห็นข้อแลกเปลี่ยนระหว่างความละเอียดของการคิดกับต้นทุนอย่างชัดเจน เอาไปใช้อะไรต่อได้: เลือกระดับความพยายามในการคิดให้เหมาะสมกับงาน เพื่อควบคุมค่าใช้จ่ายและเวลาตอบสนองของแอป AI",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zRW5seTBuTkhfOHhSUlVQeUljNlc4Qk5WWlg1NGoyRmhGNnd2Sml5eWRTVWxzZjBHM25PQTFxbGs2QldNQjVlNmNobGdlX1FQNHk5WU9WUWlDNWM?oc=5"
   }
 ]
