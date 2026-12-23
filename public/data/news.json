@@ -1,5 +1,15 @@
 [
   {
+    "id": "hn_51019266",
+    "timestamp": "2026-12-23T06:40:37.000Z",
+    "score": 7,
+    "vendor": "Anthropic",
+    "category": "Research",
+    "title_th": "รายงานประเมินอิสระระบบควบคุมและตรวจสอบ Agent ของ Anthropic",
+    "summary_th": "ผลการประเมินอิสระเกี่ยวกับระบบความปลอดภัยและการควบคุม AI Agent ของ Anthropic | ช่วยให้เห็นจุดแข็งและช่องโหว่ในการจัดการ Agent ที่ซับซ้อนได้ชัดเจนขึ้น | นำไปใช้เป็นแนวทางในการออกแบบสถาปัตยกรรมความปลอดภัยและการมอนิเตอร์ Agent ในระบบผลิตจริง",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+  },
+  {
     "id": "hf_Qwen_Qwen4-35B-A3B",
     "timestamp": "2026-12-03T02:45:46.000Z",
     "score": 8,
@@ -2558,20 +2568,5 @@
     "title_th": "Pandex เปิดตัวระบบกฎหมายยุโรปสำหรับ AI Agents ผ่าน Model Context Protocol (MCP)",
     "summary_th": "ชุดข้อมูลและบริการเชื่อมต่อกฎหมายสหภาพยุโรปสำหรับ AI ผ่าน MCP | ช่วยให้ AI Agent เข้าถึงข้อบังคับทางกฎหมายได้อย่างแม่นยำและเป็นทางการผ่านโปรโตคอลมาตรฐาน | นำไปพัฒนาแอปพลิเคชัน Legal Tech หรือ Agent ที่ต้องปฏิบัติตามกฎหมายยุโรป",
     "url": "https://www.pandex.io"
-  },
-  {
-    "id": "gn_1b991cff54f36fe6",
-    "timestamp": "2026-11-20T17:08:35.000Z",
-    "score": 8,
-    "vendor": "Google",
-    "category": "Model Release",
-    "title_th": "Google เปิดตัว Gemini 4 Hydrogen เน้นความเร็วสูงและเวิร์กโฟลว์แบบ Agentic",
-    "summary_th": "โมเดลใหม่จาก Google ที่ออกแบบมาเน้นความเร็วและการทำงานประจำวันรวมถึง Agentic Workflows | ทำงานได้รวดเร็วและมีประสิทธิภาพมากขึ้น เหมาะกับงานที่ต้องการความเร็วสูง | นำไปบูรณาการในแอปพลิเคชันและระบบอัตโนมัติที่ต้องการ Response Time รวดเร็ว",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aLURmdl9qbllkS3d4UGNpM0hEN0NYYlE0c0s2cjVnTDJSZHd2NXJSMEpEVWpYXzhPUzc5b215N0NDY0JpYXRscDRZNnVZSU1KNjJmUHQwNEQtY00?oc=5",
-    "deep_dive_th": {
-      "highlights": "จุดเด่นที่ประกาศคือการปรับความเร็วและประสิทธิภาพให้เหมาะกับงานใช้งานประจำวัน รวมถึง Agentic Workflows ที่ต้องการการวางแผนและเรียกใช้เครื่องมือต่อเนื่อง จึงควรมองการเปลี่ยนแปลงในมิติ latency/throughput และ orchestration มากกว่าตัวเลขสเปกที่เพิ่งเปิดเผย จุดนี้ทำให้ต่างจากโมเดลรุ่นก่อนที่เน้นความสามารถล้วนในบางเคส แต่ข้อมูลเชิงลึกยังต้องรอตรวจสอบ benchmark และเอกสารทางเทคนิคอย่างเป็นทางการ",
-      "pros_cons": "ข้อดีหลักคือตอบสนองเร็วและดูเหมาะกับระบบอัตโนมัติ/agent ที่ต้องการ throughput สูงหรือผู้ใช้รอ feedback น้อย ข้อจำกัดคือยังไม่มีรายละเอียดสเปก ราคา ข้อจำกัดอัตราการเรียก และผลทดสอบ reliability ของ tool calling ให้ยืนยันเพียงพอ ก่อนขึ้นสายการผลิตควรประเมิน accuracy, safety, cost per task และ fallback behavior ในงานจริง",
-      "actionable": "แนะนำเริ่มจาก use case ที่วัดผลได้ชัด เช่น agent ติดต่อฐานความรู้/ระบบภายใน, chatbot สนทนาเชิงปฏิบัติการ หรือ automation ที่ต้องการ response time ต่ำ แล้วทำ A/B เทียบกับโมเดลเดิมด้วย latency p95, success rate ของ tool call, ต้นทุนต่อเคส และอัตราการดึงข้อมูลผิด ควรวาง routing/fallback, guardrail, การ log prompt/response และทดสอบ canary ก่อน rollout เพื่อลดความเสี่ยงเมื่อ behavioral ของโมเดลล่าสุดยังไม่ผ่านการพิสูจน์ในสภาพ production ของคุณ"
-    }
   }
 ]
