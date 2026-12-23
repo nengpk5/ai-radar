@@ -1,5 +1,20 @@
 [
   {
+    "id": "hf_Qwen_Qwen4-35B-A3B",
+    "timestamp": "2026-12-03T02:45:46.000Z",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "Qwen4-35B-A3B โมเดลโอเพนซอร์สใหม่รองรับรูปภาพและข้อความ",
+    "summary_th": "คือโมเดล Multimodal ขนาด 35B จากทีม Qwen ที่รองรับการประมวลผลทั้งภาพและข้อความ | ประสิทธิภาพสูงขึ้นในขนาดที่บริหารจัดการง่ายสำหรับการรันบนเซิร์ฟเวอร์ส่วนตัว | นำไปปรับใช้ทำระบบ Vision-Language Assistant หรือระบบ RAG ที่เข้าใจเอกสารรูปภาพได้",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "deep_dive_th": {
+      "highlights": "Qwen4-35B-A3B เป็นโมเดล Multimodal ขนาด 35B พารามิเตอร์ที่ประมวลผลทั้งภาพและข้อความในอาร์กิเทกเจอร์เดียว ถูกออกแบบมาให้มีประสิทธิภาพสูงขึ้นแต่มีขนาดที่บริหารจัดการง่ายกว่ารุ่นก่อนหน้า จึงเหมาะสำหรับการรันบนเซิร์ฟเวอร์ส่วนตัวหรือฮาร์ดแวร์ที่มีทรัพยากรจำกัด",
+      "pros_cons": "ข้อดีหลักคือเป็นโอเพนซอร์ส รองรับงาน Vision-Language ได้ครบวงจร และใช้ทรัพยากรน้อยกว่ามอเดลขนาดใหญ่ระดับ 70B ขึ้นไป สิ่งที่ควรระวังคืออาจยังไม่มี benchmark หรือระบบ eval ที่ครอบคลุมสำหรับภาษาไทย และควรทดสอบ latency รวมถึงความเสถียรแบบ real-time ก่อนนำไปใช้บน Production จริง",
+      "actionable": "นักพัฒนาสามารถทดลอง fine-tune บนข้อมูลเอกสารภาพภาษาไทยแล้วเชื่อมต่อกับระบบ RAG เพื่อตอบคำถามจากไฟล์ PDF หรือสแกนเอกสาร หรือสร้าง Vision-Language Assistant สำหรับงาน OCR และสรุปเนื้อหาจากภาพได้ทันทีผ่าน Hugging Face Transformers"
+    }
+  },
+  {
     "id": "hn_51012951",
     "timestamp": "2026-12-22T20:33:31.000Z",
     "score": 6,
@@ -2558,15 +2573,5 @@
       "pros_cons": "ข้อดีหลักคือตอบสนองเร็วและดูเหมาะกับระบบอัตโนมัติ/agent ที่ต้องการ throughput สูงหรือผู้ใช้รอ feedback น้อย ข้อจำกัดคือยังไม่มีรายละเอียดสเปก ราคา ข้อจำกัดอัตราการเรียก และผลทดสอบ reliability ของ tool calling ให้ยืนยันเพียงพอ ก่อนขึ้นสายการผลิตควรประเมิน accuracy, safety, cost per task และ fallback behavior ในงานจริง",
       "actionable": "แนะนำเริ่มจาก use case ที่วัดผลได้ชัด เช่น agent ติดต่อฐานความรู้/ระบบภายใน, chatbot สนทนาเชิงปฏิบัติการ หรือ automation ที่ต้องการ response time ต่ำ แล้วทำ A/B เทียบกับโมเดลเดิมด้วย latency p95, success rate ของ tool call, ต้นทุนต่อเคส และอัตราการดึงข้อมูลผิด ควรวาง routing/fallback, guardrail, การ log prompt/response และทดสอบ canary ก่อน rollout เพื่อลดความเสี่ยงเมื่อ behavioral ของโมเดลล่าสุดยังไม่ผ่านการพิสูจน์ในสภาพ production ของคุณ"
     }
-  },
-  {
-    "id": "bsky_bafyreiepm76cn4ees2opagt6i3y4s4py3kdj4ylbmq3x6kh3g3tooddcgq",
-    "timestamp": "2026-11-21T19:28:23.958Z",
-    "score": 9,
-    "vendor": "Google",
-    "category": "Model Release",
-    "title_th": "ตารางเปรียบเทียบตระกูลโมเดล Gemini 4 (Carbon, Neon, Hydrogen)",
-    "summary_th": "ตารางเปรียบเทียบความสามารถของ Gemini 4 ทุกรุ่นย่อยและระดับการคิดวิเคราะห์ | ช่วยให้เห็นภาพชัดเจนว่าแต่ละรุ่นตอบโจทย์งานประเภทไหนและคุ้มค่าต้นทุนอย่างไร | นำไปเลือกใช้โมเดลให้เหมาะกับงานจริงและปรับระดับ Reasoning Effort ได้แม่นยำขึ้น",
-    "url": "https://bsky.app/profile/simonwillison.net/post/3n2ttinqjkc27"
   }
 ]
