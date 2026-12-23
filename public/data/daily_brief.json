@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-22T06:53:09.973Z",
-  "date_th": "22 ธ.ค. 2569",
-  "headline_th": "Anthropic และ OpenAI ปล่อยโมเดลเรือธงรุ่นใหม่ พร้อมเจาะตลาดความปลอดภัยและวิศวกรรมองค์กร",
-  "trend_th": "กระแสหลักคือการออกแบบโมเดลเฉพาะทางด้านความปลอดภัย ฟิสิกส์ และวิศวกรรมระดับองค์กร พร้อมทั้งการแข่งขันด้านประสิทธิภาพการเขียนโค้ดและเหตุผลเชิงตรรกะที่ดุเดือดระหว่างค่ายโมเดลยักษ์ใหญ่",
+  "generated_at": "2026-12-23T06:18:32.085Z",
+  "date_th": "23 ธ.ค. 2569",
+  "headline_th": "Claude 5.6 ครองอันดับ 1 ด้านประมวลผล AI ขณะ Gemini และโมเดลคู่แข่งเร่งแข่งขันในสาย LLM",
+  "trend_th": "เทรนด์วันนี้คือการเปิดตัวโมเดล LLM รุ่นใหม่ที่ยกระดับทั้งความสามารถด้านการใช้เหตุผล การเขียนโค้ด และทักษะเชิงพื้นที่ โดยผู้นำอย่าง Anthropic ขึ้นแท่นอันดับหนึ่ง พร้อมรักษาราคาต่อโทเค็นไว้เท่าเดิม ขณะที่ค่ายใหญ่อย่าง Google เน้นการปรับแต่ง post-training เพื่อแข่งขันในระดับแนวหน้า",
   "top_stories": [
     {
-      "title_th": "Anthropic เปิดตัว Claude Opus 5.6 และ Sonnet 5.6 ครองอันดับ 1 ด้านความฉลาด",
-      "why_it_matters": "วิศวกรควรสนใจเพราะมีความสามารถด้านโค้ด การให้เหตุผล และ Vision ที่ก้าวกระโดด เหมาะสำหรับสร้าง AI Agents ซับซ้อนและงานวิเคราะห์โค้ดขนาดใหญ่โดยยังคงราคาต่อ Token เดิม",
+      "title_th": "Anthropic เปิดตัว Claude Opus 5.6 และ Sonnet 5.6 ขยับขึ้นแท่นเบอร์ 1 ด้านการประมวลผล",
+      "why_it_matters": "โมเดลใหม่ให้ประสิทธิภาพการเขียนโค้ด การใช้เหตุผล และ Vision ที่ดีขึ้นก้าวกระโดด โดยยังคงราคาเดิมต่อโทเค็น วิศวกรสามารถนำไปพัฒนา AI Agent ซับซ้อนและระบบจำลองภาพได้ทันที",
       "vendor": "Anthropic",
       "url": "https://openrouter.ai/anthropic/claude-opus-5.6"
     },
     {
-      "title_th": "OpenAI เปิดโครงการ Voyager นำ AI แก้ปัญหาวิศวกรรมให้องค์กร",
-      "why_it_matters": "เปิดทางให้นักพัฒนาและองค์กรใช้โมเดลระดับ frontier ออกแบบ CPU RISC-V หรือสร้างโลก 3 มิติแบบ End-to-end เร่งนวัตกรรมวิศวกรรมขั้นสูง",
-      "vendor": "OpenAI",
-      "url": "https://openai.com/index/voyager/"
+      "title_th": "Anthropic เปิดตัว Claude Sonnet 5.6 สำหรับงานเขียนโค้ดและงานความรู้อัตโนมัติ",
+      "why_it_matters": "รุ่น Sonnet เน้นงานปริมาณมากและ Agentic Workflow ด้วยความฉลาดที่เพิ่มขึ้นแต่ราคาต่อโทเค็นเท่าเดิม เหมาะสำหรับสร้างแอป AI ที่ต้องการความเร็วและความคุ้มค่า",
+      "vendor": "Anthropic",
+      "url": "https://openrouter.ai/anthropic/claude-sonnet-5.6:batch"
     },
     {
-      "title_th": "OpenAI เปิดตัว GPT-6.2 Cyber โมเดลมืออาชีพด้านความปลอดภัย",
-      "why_it_matters": "เหมาะสำหรับทีม Security และวิศวกรที่ต้องการเครื่องมือวิเคราะห์ช่องโหว่ เขียนแพตช์ และทำ Red Teaming บน Binary ได้อย่างแม่นยำ ลดเวลาตรวจสอบโค้ดเชิงลึก",
-      "vendor": "OpenAI",
-      "url": "https://openrouter.ai/openai/gpt-6.2-cyber"
+      "title_th": "Google พาโมเดล Gemini กลับคืนสู่แถวหน้าของวงการ AI",
+      "why_it_matters": "เบื้องหลังการพัฒนาและ Post-training ของ Gemini จาก DeepMind ให้แนวทางด้านสถาปัตยกรรม LLM และการปรับปรุงโมเดลให้แข่งขันกับคู่แข่งชั้นนำได้สูสี",
+      "vendor": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
     }
   ],
   "model_used": "nvidia/nemotron-3.5-super-vl:free"
