@@ -1,5 +1,30 @@
 [
   {
+    "id": "hn_51036170",
+    "timestamp": "2026-12-24T11:33:09.000Z",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "Nvidia ประกาศลุยตลาดพัฒนาโมเดล AI ระดับแนวหน้า (Frontier AI Model Company)",
+    "summary_th": "Nvidia ประกาศยตัวเข้าสู่ตลาดผู้พัฒนาโมเดล AI แถวหน้าด้วยตนเอง | ทำให้ระบบนิเวศและฮาร์ดแวร์มีความเชื่อมโยงกับตัวโมเดลลึกซึ้งยิ่งขึ้น | เตรียมนำโมเดลและไลบรารีใหม่ๆ ไปปรับใช้ร่วมกับโครงสร้างพื้นฐาน GPU สำหรับงานซอฟต์แวร์ระดับองค์กร",
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "deep_dive_th": {
+      "highlights": "Nvidia ประกาศพัฒนาโมเดล AI ระดับแนวหน้าเอง โดยเชื่อมโยงสถาปัตยกรรมโมเดลกับฮาร์ดแวร์ GPU รุ่นล่าสุดอย่างใกล้ชิด การออกแบบแบบ co-design ระหว่างซอฟต์แวร์และฮาร์ดแวร์ช่วยเพิ่มประสิทธิภาพการฝึกและอนุมานโมเดลขนาดใหญ่ได้อย่างมีนัยสำคัญ",
+      "pros_cons": "ข้อดีหลักคือการผสานรวมระหว่างโมเดลกับระบบนิเวศ CUDA และ GPU ของ Nvidia ทำให้รองรับงานระดับองค์กรได้อย่างมีประสิทธิภาพ ข้อจำกัดคืออาจผูกติดกับฮาร์ดแวร์ของ Nvidia สูง ส่งผลทั้งต้นทุนและความเสี่ยงเรื่อง vendor lock-in ที่ต้องพิจารณาก่อนนำไปใช้จริง",
+      "actionable": "นักพัฒนาสามารถทดลองนำโมเดลและไลบรารีใหม่ของ Nvidia มารันบนสภาพแวดล้อม GPU ของตน หรือผสานรวมกับ NVIDIA NIM และ TensorRT-LLM เพื่อเร่งการอนุมาน ไอเดียต่อยอด เช่น สร้างแอป AI องค์กรที่ปรับแต่งโมเดลให้เข้ากับฮาร์ดแวร์โดยตรงเพื่อประสิทธิภาพสูงสุด"
+    }
+  },
+  {
+    "id": "gn_b94398a075d4a8fa",
+    "timestamp": "2026-12-24T02:10:07.000Z",
+    "score": 6,
+    "vendor": "Tooling",
+    "category": "Benchmark",
+    "title_th": "Artificial Analysis อัปเดต Intelligence Index v5.1.1 เพิ่ม Terminal-Bench และปรับปรุงเกณฑ์คะแนน",
+    "summary_th": "ชุดทดสอบประสิทธิภาพ AI เวอร์ชันใหม่ที่เพิ่ม Terminal-Bench 4.1, Terminal-Bench Science และปรับเกณฑ์ FrontierPhysics | ช่วยให้การวัดผลความสามารถของโมเดลในการใช้งานจริงแม่นยำและครอบคลุมขึ้น | ใช้เป็นเกณฑ์อ้างอิงในการเลือกใช้โมเดลสำหรับงาน Agent และงานคำนวณขั้นสูง",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DdW0zVUR2N1dSWnRhdkc1bU9fWVhpX1E4ZFd4NTJsekZTb0wtaUNzSWhaNmUwRUo0R1pnd2tPX2g0dGRqNmVsUlhyb3hYZ3M2WmRtMjNxV0NNbjdTeloza1RLMEt1Y3c?oc=5"
+  },
+  {
     "id": "or_tencent_hy4_1-flash",
     "timestamp": "2026-12-24T04:01:42.000Z",
     "score": 7,
@@ -2573,25 +2598,5 @@
       "pros_cons": "ข้อดีคือลดการสลับระบบ ติดตั้งครั้งเดียวได้ทั้งการเรียกเครื่องมือและการสอนทักษะ ทำให้เร็วขึ้นสำหรับทีมที่ต้องต่อ repo, ticket, API หรือ workflow ภายในองค์กร แต่ก่อนขึ้น Production ต้องระวังเรื่อง supply chain ของ plugin, การมอบสิทธิ์แบบ least-privilege, การป้องกัน prompt injection ผ่านเอกสาร/ผลลัพธ์จากภายนอก, versioning และ observability เพราะพฤติกรรมเปลี่ยนตามชุด plugin ที่โหลด",
       "actionable": "เริ่มจากสร้าง internal plugin เล็ก ๆ ที่เชื่อม repo, ticket และ API ของทีม 1 บริการ พร้อมกำหนด scope การเข้าถึงขั้นต่ำและบันทึก trace ทุก tool call จากนั้นทดสอบด้วย canary บน task จริง เช่น สรุป issue, ดึง log หรือเตรียม PR draft แล้ววัด accuracy, latency, ความปลอดภัย และต้นทุนก่อนอนุญาตให้นำไปใช้กับทีมกว้าง"
     }
-  },
-  {
-    "id": "gn_2313a622cfc20a50",
-    "timestamp": "2026-11-23T18:15:52.000Z",
-    "score": 6,
-    "vendor": "OpenAI",
-    "category": "Dev Tool",
-    "title_th": "ZDR กับ Enterprise Frontier Safeguards เปิด public beta",
-    "summary_th": "คืออะไร: Zero Data Retention ร่วมกับ Enterprise Frontier Safeguards เปิด beta สำหรับองค์กรที่มีสิทธิ์ เพื่อลดการ misuse โดยไม่ต้องจัดเก็บข้อมูล\nดีกว่าเดิมยังไง: ตรวจการใช้งานผิดปกติข้ามหลาย request ได้มากขึ้นแต่ยังคงโหมดไม่ retain ข้อมูล\nเอาไปใช้อะไรต่อ: ใช้เป็นองค์ประกอบ safety/governance สำหรับ API หรือ agent ในองค์กรที่มีข้อบังคับข้อมูล",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhR2FjNXA5T241eXFRMGJsNVhoMC1PcHlLRlo0a1RSUHpNV2ZLZEtJS3VnZTlJWWZwYzUtNV8tUUNTS0FhZXlKSjdCbldlcHpiMC1rWVdaRTRJMVV4cXc?oc=5"
-  },
-  {
-    "id": "hn_50615520",
-    "timestamp": "2026-11-23T17:19:25.000Z",
-    "score": 6,
-    "vendor": "Tooling",
-    "category": "Research",
-    "title_th": "LLM ควรมองเห็นคอมพิวเตอร์อย่างไร",
-    "summary_th": "คืออะไร: บทความและการถกกันเกี่ยวกับการออกแบบให้ LLM เห็นสภาพแวดล้อมคอมพิวเตอร์เพื่อทำงาน computer-use\nดีกว่าเดิมยังไง: ให้มุมมองว่าควรแทนหน้าจอ/ไฟล์/เหตุการณ์อย่างไรให้ต้นแบบทำงานได้จริง ไม่ใช่แค่ prompt หรือ text-only\nเอาไปใช้อะไรต่อ: ใช้คิดออกแบบ agent computer-use, tool schema, การจับ state และเมตริตวัดความปลอดภัย",
-    "url": "https://www.greptile.com/blog/trex-computer-use"
   }
 ]
