@@ -1,5 +1,30 @@
 [
   {
+    "id": "or_tencent_hy4_1-flash",
+    "timestamp": "2026-12-24T04:01:42.000Z",
+    "score": 7,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "Tencent เปิดตัว Hy4.1 flash โมเดล Multimodal Reasoning โอเพนซอร์ส",
+    "summary_th": "โมเดลประมวลผลเหตุผลแบบ Multimodal รองรับทั้งข้อความและรูปภาพ ขนาด 12 พันล้านพารามิเตอร์ พร้อม Context Window ยาวถึง 1 ล้านโทเค็น | ทำงานเร็วขึ้นและประหยัดทรัพยากร เหมาะสำหรับนำไป fine-tune และพัฒนาแอปพลิเคชัน AI ที่ต้องการประมวลผลเอกสารหรือภาพขนาดยักษ์",
+    "url": "https://openrouter.ai/tencent/hy4.1-flash"
+  },
+  {
+    "id": "gn_eb25bd10b2a19d91",
+    "timestamp": "2026-12-24T06:08:16.000Z",
+    "score": 8,
+    "vendor": "Google",
+    "category": "Model Release",
+    "title_th": "Google เปิดตัว Gemini Helium โมเดลขนาดเล็กสำหรับ Coding Agent",
+    "summary_th": "โมเดล AI ขนาดเล็กตระกูลใหม่จาก Google ที่ทำคะแนน Coding Agent Index ได้สูงใกล้เคียงรุ่นใหญ่ แต่ประหยัดต้นทุนและเวลาต่อ Task มากกว่า | ช่วยลดค่าใช้จ่ายในการรัน Agent และตอบสนองได้รวดเร็วยิ่งขึ้น | นำไปใช้เป็น Backbone สำหรับระบบ AI Coding Assistant หรือ Workflow Agent อัตโนมัติ",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ob3ROdmRKRWlPQlZrOXFqbGJyS21pd0l6UHd2ZWJ2VkpaT2kxREVPN1F0MWNaZ2FJM3loVVJpUzBKRUxzSXBpeTRPVFZCcVM0ZXlYOHNHcXNqZ0M2QU10WGhrOXBJOHM?oc=5",
+    "deep_dive_th": {
+      "highlights": "Gemini Helium ถูกออกแบบให้เป็นโมเดลขนาดเล็ก (Small Model) ที่เน้นภารกิจ Coding Agent โดยเฉพาะ ทำคะแนน Coding Agent Index สูงใกล้เคียงโมเดลขนาดใหญ่รุ่นก่อน แต่ใช้ทรัพยากรน้อยกว่าและมีเวลาตอบสนองต่อ Task รวดเร็วขึ้น สถาปัตยกรรมถูกปรับให้เหมาะกับการรัน Agent ซ้ำๆ หลายรอบโดยไม่กระทบประสิทธิภาพการเขียนโค้ดมากนัก",
+      "pros_cons": "ข้อดีคือต้นทุนต่อ Task ต่ำมาก หน่วงเวลาตอบสนองสั้น เหมาะกับระบบ Agent ที่ต้องเรียกโมเดลบ่อยครั้ง ข้อจำกัดคือความสามารถในการแก้โจทย์เชิงซ้อนหรือบริบทยาวอาจสู้โมเดลขนาดใหญ่ไม่ได้ ควรทดสอบกรณีข้างเคียง (Edge case) และกำหนดเกณฑ์ fallback ก่อนนำขึ้น Production",
+      "actionable": "นักพัฒนาสามารถนำ Gemini Helium ไปทดสอบเป็น Backbone ของ AI Coding Assistant หรือ Workflow Agent อัตโนมัติได้ทันที เหมาะกับงาน Review โค้ด, สร้าง Unit Test, หรือแก้ Bug ซ้ำๆ แนะนำให้เริ่มทดลองในสภาพแวดล้อม Staging ก่อน จากนั้นจึงวัด Latency และต้นทุนจริงต่อ Task เปรียบเทียบกับโมเดลรุ่นใหญ่ที่ใช้อยู่"
+    }
+  },
+  {
     "id": "gn_456e4e808c51fb60",
     "timestamp": "2026-12-23T20:02:41.000Z",
     "score": 8,
@@ -2568,25 +2593,5 @@
     "title_th": "LLM ควรมองเห็นคอมพิวเตอร์อย่างไร",
     "summary_th": "คืออะไร: บทความและการถกกันเกี่ยวกับการออกแบบให้ LLM เห็นสภาพแวดล้อมคอมพิวเตอร์เพื่อทำงาน computer-use\nดีกว่าเดิมยังไง: ให้มุมมองว่าควรแทนหน้าจอ/ไฟล์/เหตุการณ์อย่างไรให้ต้นแบบทำงานได้จริง ไม่ใช่แค่ prompt หรือ text-only\nเอาไปใช้อะไรต่อ: ใช้คิดออกแบบ agent computer-use, tool schema, การจับ state และเมตริตวัดความปลอดภัย",
     "url": "https://www.greptile.com/blog/trex-computer-use"
-  },
-  {
-    "id": "hn_50603845",
-    "timestamp": "2026-11-22T21:01:16.000Z",
-    "score": 6,
-    "vendor": "OpenSource",
-    "category": "Dev Tool",
-    "title_th": "คู่มือเริ่มต้นใช้งาน Local AI สำหรับนักพัฒนาด้วย Inkling, Qwen และ Unsloth",
-    "summary_th": "คู่มือการรันและปรับแต่งโมเดล AI บนเครื่องตัวเอง | ช่วยให้การใช้งานโมเดลโอเพนซอร์สเช่น Qwen และการปรับแต่งด้วย Unsloth ง่ายขึ้นสำหรับมือใหม่ | นำไปใช้สร้างระบบ AI ภายในองค์กรหรือแอปพลิเคชันที่ไม่ต้องการส่งข้อมูลออกภายนอก",
-    "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth"
-  },
-  {
-    "id": "hn_50604314",
-    "timestamp": "2026-11-22T21:53:45.000Z",
-    "score": 7,
-    "vendor": "OpenSource",
-    "category": "Research",
-    "title_th": "Agent Swarm ทดลองแก้ปัญหาทางคณิตศาสตร์ P vs. NP",
-    "summary_th": "โปรเจกต์ทดลองใช้ระบบ Agent หลายตัวทำงานร่วมกัน (Swarm) เพื่อแก้ปัญหาทางวิทยาการคอมพิวเตอร์ที่ยากที่สุดข้อหนึ่ง | แสดงให้เห็นถึงศักยภาพของการใช้ AI หลายตัวช่วยกันคิดและวิเคราะห์ปัญหาซับซ้อน | นำไปประยุกต์ใช้เป็นแนวทางออกแบบระบบ Multi-Agent สำหรับงานวิจัยหรือการแก้ปัญหาโจทย์ยากๆ",
-    "url": "https://pequalnp.com/"
   }
 ]
