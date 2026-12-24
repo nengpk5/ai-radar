@@ -1,5 +1,20 @@
 [
   {
+    "id": "gn_456e4e808c51fb60",
+    "timestamp": "2026-12-23T20:02:41.000Z",
+    "score": 8,
+    "vendor": "Anthropic",
+    "category": "Dev Tool",
+    "title_th": "Claude Code Projects สามารถส่งข้อความหากันข้าม Context ได้แล้ว",
+    "summary_th": "ฟีเจอร์ใหม่ที่ช่วยให้แต่ละโปรเจกต์ของ Claude Code สามารถดึงข้อมูลและสื่อสารกันเองได้ | ช่วยลดข้อจำกัดเรื่อง Context ยาวๆ และทำให้แยกจัดการโค้ดแต่ละส่วนได้ง่ายขึ้น | นำไปประยุกต์ใช้สร้าง Multi-Agent Workflow ในการพัฒนาโปรเจกต์ซอฟต์แวร์ขนาดใหญ่",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wdm92MDQzZXJQS1BReU1maXJ2aXZaSmZSOHNNT1pqbUZFSVZ1NnRCNGJoMjBJdjVWdFc2cFdkcFdZdjMwemx6eE5wU0dOcFNzNHJnS3BzeVFXbW1KYWctaQ?oc=5",
+    "deep_dive_th": {
+      "highlights": "Claude Code Projects รองรับการส่งข้อความและแชร์ข้อมูลข้าม Context ระหว่างโปรเจกต์ได้แล้ว ช่วยแก้ปัญหา Context Window ที่ยาวเกินไปในรุ่นก่อน และทำให้การแบ่งโค้ดออกเป็นโมดูลย่อยจัดการได้ง่ายขึ้น สถาปัตยกรรมใหม่เน้นการแยกบริบทแต่ยังคงเชื่อมต่อกันได้อย่างราบรื่น",
+      "pros_cons": "ข้อดีคือลดการซ้ำซ้อนของการใส่บริบทในแต่ละแชท และรองรับ Multi-Agent Workflow สำหรับโปรเจกต์ขนาดใหญ่ได้ดี ข้อจำกัดคืออาจมีความล่าช้าในการซิงค์ข้อมูลข้ามโปรเจกต์ และต้องทดสอบเรื่องความถูกต้องของบริบทก่อนใช้งานจริงบน Production",
+      "actionable": "ลองสร้างโปรเจกต์ย่อยแยกตามโมดูล เช่น Frontend, Backend, และ DevOps แล้วใช้ส่งข้อความประสานงานระหว่างกัน เหมาะสำหรับนักพัฒนาที่ต้องการสร้างระบบ Multi-Agent ช่วยเขียนและรีวิวโค้ดร่วมกัน ควรเริ่มจากโครงการทดลองขนาดเล็กก่อนขยายไปสู่ระบบจริง"
+    }
+  },
+  {
     "id": "hf_zai-org_GLM-5_4",
     "timestamp": "2026-12-01T12:44:53.000Z",
     "score": 8,
@@ -2573,20 +2588,5 @@
     "title_th": "Agent Swarm ทดลองแก้ปัญหาทางคณิตศาสตร์ P vs. NP",
     "summary_th": "โปรเจกต์ทดลองใช้ระบบ Agent หลายตัวทำงานร่วมกัน (Swarm) เพื่อแก้ปัญหาทางวิทยาการคอมพิวเตอร์ที่ยากที่สุดข้อหนึ่ง | แสดงให้เห็นถึงศักยภาพของการใช้ AI หลายตัวช่วยกันคิดและวิเคราะห์ปัญหาซับซ้อน | นำไปประยุกต์ใช้เป็นแนวทางออกแบบระบบ Multi-Agent สำหรับงานวิจัยหรือการแก้ปัญหาโจทย์ยากๆ",
     "url": "https://pequalnp.com/"
-  },
-  {
-    "id": "gn_cd9fc514a9704e50",
-    "timestamp": "2026-11-22T17:25:50.000Z",
-    "score": 8,
-    "vendor": "OpenAI",
-    "category": "Research",
-    "title_th": "OpenAI เปิดเผยข้อมูล Pretraining Loss Curves และความคืบหน้าโมเดลภายใน",
-    "summary_th": "รายงานความคืบหน้าการฝึกโมเดลปี 2026 ที่เร่งตัวขึ้นด้วยพลังคำนวณและการที่ AI ช่วยพัฒนาตัวเอง | แสดงให้เห็นแนวโน้มขีดความสามารถโมเดลรุ่นใหม่ที่ล้ำหน้ากว่าเดิม | นำไปใช้คาดการณ์ทิศทางเทคโนโลยี LLM และเตรียมรับมือกับโมเดลยุคถัดไปในการพัฒนาแอปพลิเคชัน",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SMU56VGhtNVZpT2tDMWJEUXlyZlNYQmVTYVJWQl9PSkMwY2k2aVJ0UGpsM1JrTUZCb25yY3dKSHp0TGxDNF9BNXZIQldQeFdSR3lUV3BCeU1yODJXQVhlNWtB?oc=5",
-    "deep_dive_th": {
-      "highlights": "รายงานเน้นเส้น Pretraining Loss Curves ซึ่งเป็นตัวชี้วัดพื้นฐานของการอัปscale capability และเปิดเผยว่าแรงกดดันด้านคำนวณในปี 2026 เร่งการเพิ่มขึ้นของ model progress ผ่านการขยาย compute และวงจรที่ AI ช่วยพัฒนาเองมากขึ้น อย่างไรก็ตามเป็นข้อมูลเชิง research ไม่ได้เปิดเผยสถาปัตยกรรมหรือสเปกเชิงลึกโดยตรง จึงควรอ่านเป็น signal ด้านแนวโน้ม ไม่ใช่รายละเอียดโมเดลภายใน",
-      "pros_cons": "ข้อดีคือช่วยให้ทีมคาดการณ์ทิศทาง capability และวาง roadmap ได้ดีขึ้น รวมถึงใช้เป็นเกณฑ์อ้างอิงเวลาเปรียบเทียบ model รุ่นถัดไป แต่ข้อจำกัดสำคัญคือ loss curve ไม่การันตีคุณภาพงาน task-specific, ความปลอดภัย, latency หรือต้นทุน inference จึงไม่ควรนำไปสรุปความเหมาะสมกับ production โดยไม่ผ่าน evaluation จริงบน use case ของคุณ",
-      "actionable": "ให้เริ่มจากสร้าง eval harness ภายในองค์กรที่วัดคุณภาพ, safety, latency และต้นทุนต่อ request จากนั้นทดลองใช้โมเดลรุ่นใหม่ในงาน pilot เช่น coding assistant, document QA หรือ agent workflow โดยตั้งชุดเปรียบเทียบกับ baseline ที่มีอยู่ แนะนำใช้ loss curve เป็นข้อมูลประกอบการวางแผน capacity และ model selection ไม่ใช่ตัวตัดสินคุณภาพการใช้งานจริง"
-    }
   }
 ]
