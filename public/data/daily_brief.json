@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-23T06:18:32.085Z",
-  "date_th": "23 ธ.ค. 2569",
-  "headline_th": "Claude 5.6 ครองอันดับ 1 ด้านประมวลผล AI ขณะ Gemini และโมเดลคู่แข่งเร่งแข่งขันในสาย LLM",
-  "trend_th": "เทรนด์วันนี้คือการเปิดตัวโมเดล LLM รุ่นใหม่ที่ยกระดับทั้งความสามารถด้านการใช้เหตุผล การเขียนโค้ด และทักษะเชิงพื้นที่ โดยผู้นำอย่าง Anthropic ขึ้นแท่นอันดับหนึ่ง พร้อมรักษาราคาต่อโทเค็นไว้เท่าเดิม ขณะที่ค่ายใหญ่อย่าง Google เน้นการปรับแต่ง post-training เพื่อแข่งขันในระดับแนวหน้า",
+  "generated_at": "2026-12-24T06:27:08.319Z",
+  "date_th": "24 ธ.ค. 2569",
+  "headline_th": "วันนี้ Anthropic ครองเครื่องทั้งโมเดลการแพทย์ระดับโลกและ Agents API รุ่นเบต้า ขณะ OpenSource ปลดล็อกให้รันโมเดล MoE 95B บน Mac เครื่องเดียวได้อย่างมีประสิทธิภาพ",
+  "trend_th": "วิศวกร AI กำลังเข้าสู่ยุค Agentic Workflow ที่ประกอบง่ายขึ้นผ่าน API มาตรฐานและ Prebuilt Agents ควบคู่กับอนาคตของโมเดลขนาดใหญ่ที่รันบนอุปกรณ์ส่วนตัวได้อย่างคุ้มทุน",
   "top_stories": [
     {
-      "title_th": "Anthropic เปิดตัว Claude Opus 5.6 และ Sonnet 5.6 ขยับขึ้นแท่นเบอร์ 1 ด้านการประมวลผล",
-      "why_it_matters": "โมเดลใหม่ให้ประสิทธิภาพการเขียนโค้ด การใช้เหตุผล และ Vision ที่ดีขึ้นก้าวกระโดด โดยยังคงราคาเดิมต่อโทเค็น วิศวกรสามารถนำไปพัฒนา AI Agent ซับซ้อนและระบบจำลองภาพได้ทันที",
+      "title_th": "Claude Opus 5.6 คว้าอันดับ 1 บน Artificial Analysis Healthcare Index",
+      "why_it_matters": "วิศวกรที่สร้างแอปด้านการแพทย์หรือระบบตอบคำถามเฉพาะทางสามารถนำไปเป็นโมเดลพื้นฐานที่มีอัตราฮัลลูซิเนชันลดลง 25% เพื่อเพิ่มความน่าเชื่อถือและความแม่นยำในงานสุขภาพได้ทันที",
       "vendor": "Anthropic",
-      "url": "https://openrouter.ai/anthropic/claude-opus-5.6"
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FeUhIbGFkTDZnd2RSNllBMTB5UXhBMDYyaC0wYy1rbjd1ajA3MXJwSWhMcVFEWk52VFg4czVYY01HZ0VjM0FJSlhWVmc0dUhMMkZKcWdnYkx4aDcxNUFFT2NJaXFldXc?oc=5"
     },
     {
-      "title_th": "Anthropic เปิดตัว Claude Sonnet 5.6 สำหรับงานเขียนโค้ดและงานความรู้อัตโนมัติ",
-      "why_it_matters": "รุ่น Sonnet เน้นงานปริมาณมากและ Agentic Workflow ด้วยความฉลาดที่เพิ่มขึ้นแต่ราคาต่อโทเค็นเท่าเดิม เหมาะสำหรับสร้างแอป AI ที่ต้องการความเร็วและความคุ้มค่า",
+      "title_th": "Anthropic เปิดตัว Agents API Beta พร้อม Prebuilt Agents สามรูปแบบ",
+      "why_it_matters": "ช่วยให้ทีมพัฒนาต่อยอดระบบ CI/CD และ DevOps ได้เร็วขึ้นด้วย Agents สำเร็จรูปด้าน Code Review, ตรวจจับปัญหา CI และความปลอดภัย ลดเวลาสร้าง Agent จากศูนย์",
       "vendor": "Anthropic",
-      "url": "https://openrouter.ai/anthropic/claude-sonnet-5.6:batch"
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uVkUtTUhncFFkaFVQMjFfT2FuYkNCQjhVZ05LUVJXM2NYNFJycE1uRU81bXlXREM5cE0wYlJoYlpxWU1DUjVhcjluc3F3ZG5HbzZ0bGpxOHJLc01hODlkMw?oc=5"
     },
     {
-      "title_th": "Google พาโมเดล Gemini กลับคืนสู่แถวหน้าของวงการ AI",
-      "why_it_matters": "เบื้องหลังการพัฒนาและ Post-training ของ Gemini จาก DeepMind ให้แนวทางด้านสถาปัตยกรรม LLM และการปรับปรุงโมเดลให้แข่งขันกับคู่แข่งชั้นนำได้สูสี",
-      "vendor": "Google",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+      "title_th": "Inferrax: เอ็นจิ้นรัน LLM บน Rust และ Metal สำหรับรันโมเดล MoE ขนาด 95B บนแรม 23 GiB",
+      "why_it_matters": "เปิดทางให้วิศวกรทดสอบและพัฒนางานกับโมเดลขนาดใหญ่บนเครื่อง Mac ในสภาพแวดล้อมท้องถิ่นโดยไม่ต้องพึ่งคลาวด์ ลดต้นทุนและเพิ่มความเป็นส่วนตัวในระหว่างพัฒนา",
+      "vendor": "OpenSource",
+      "url": "https://github.com/erfanzar/inferrex"
     }
   ],
   "model_used": "nvidia/nemotron-3.5-super-vl:free"
