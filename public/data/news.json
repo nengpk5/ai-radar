@@ -1,5 +1,20 @@
 [
   {
+    "id": "gn_29899c42cbdfe99a",
+    "timestamp": "2026-12-24T18:29:15.000Z",
+    "score": 8,
+    "vendor": "Google",
+    "category": "Model Release",
+    "title_th": "เผยความสามารถ Gemini 4 ในด้านการแพทย์และการวิจัยทางคลินิก",
+    "summary_th": "รายงานการประเมินศักยภาพ Gemini 4 ด้านการแพทย์ จีโนมิกส์ และมะเร็งวิทยา | มีความแม่นยำสูงขึ้นในต้นทุนที่คุ้มค่ากว่าเดิม | นำไปประยุกต์ใช้พัฒนา AI ช่วยวินิจฉัยโรคและวิเคราะห์ข้อมูลทางคลินิกขั้นสูง",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04dGFPbjNvRllEX1RBLVlJSThnNkFUeEowTWpCeGxEUWROcWpOUDVPRGEzWHJIUkthbVRCd3NtV09zb3otT2k4dDFrclhmbTRYUjJNZ1BJTzhfR2VfNDJpT1lGcw?oc=5",
+    "deep_dive_th": {
+      "highlights": "Gemini 4 ปรับปรุงศักยภาพด้านการแพทย์ จีโนมิกส์ และมะเร็งวิทยาผ่านสถาปัตยกรรมที่รองรับบริบทยาวและการให้เหตุผลเชิงคลินิกที่แม่นยำยิ่งขึ้น ต้นทุนต่อโทเค็นลดลงเมื่อเทียบกับรุ่นก่อนหน้า ทำให้การประมวลผลข้อมูลทางการแพทย์ขนาดใหญ่คุ้มค่ามากขึ้น",
+      "pros_cons": "ข้อดีคือความแม่นยำสูงในงานวินิจฉัยเบื้องต้นและการสรุปเอกสารทางคลินิก ช่วยลดภาระงานด้านเอกสารของบุคลากรทางการแพทย์ อย่างไรก็ตามยังอาจเกิดภาพซ้อนในข้อมูลยาหรือแนวทางการรักษา จึงจำเป็นต้องมีมนุษย์ควบคุมก่อนใช้งานจริงบน Production",
+      "actionable": "นักพัฒนาสามารถเริ่มทดลองสร้างระบบสรุปประวัติผู้ป่วยหรือดึงข้อมูลจากบทความวิจัยทางคลินิกแบบอัตโนมัติ แนะนำให้สร้าง pipeline ตรวจสอบข้อเท็จจริงกับฐานความรู้ทางการแพทย์ที่เชื่อถือได้ก่อนเปิดใช้ AI Engineer ควรออกแบบเกตเวย์กรองคำตอบที่เกี่ยวข้องกับยาและการวินิจฉัยเพื่อความปลอดภัย"
+    }
+  },
+  {
     "id": "hn_51036170",
     "timestamp": "2026-12-24T11:33:09.000Z",
     "score": 8,
@@ -2582,21 +2597,6 @@
       "highlights": "Claude Ship (beta) ย้ายบทบาทจากแชทผู้ช่วยเป็น agent ใน delivery loop โดยตรวจ PR แก้ไฟล์และอนุมัติตามนโยบายทีมได้ในที่เดียว จุดเปลี่ยนสำคัญคือการผูก code review เข้ากับ CI/PR workflow แทนการรอคำสั่งแบบแชต และมี approval policy เป็นกลไกควบคุมการอนุมัติอัตโนมัติ",
       "pros_cons": "ข้อดีคือเร่ง review-fix-merge ลดงานซ้ำ และกำหนดกฎอนุมัติให้สอดคล้องกับนโยบายทีมได้ แต่ข้อควรระวังคือเป็น beta จึงต้องทดสอบใน repo ความเสี่ยงต่ำ จำกัด permission ตรวจสอบ diff ก่อนรวม และใช้ branch protection หรือ human-in-the-loop เพื่อกันการอนุมัติและการแก้ไฟที่ผิดพลาด",
       "actionable": "เริ่มจากใช้ต่อกับ GitHub หรือ GitLab PR workflow ในเส้นทาง CI ที่มี test และ lint อัตโนมัติ ตั้งกฎอนุมัติเฉพาะ label หรือ path ที่ปลอดภัย พร้อม audit log และวัดผล review time กับ change failure rate ก่อนใช้จริง และใช้ use case เช่นตรวจ PR เล็ก แก้ lint หรือ dependency ที่มีขอบเขตชัด หรือเตรียม summary สำหรับ reviewer"
-    }
-  },
-  {
-    "id": "gn_dfeb6b3b770ae37a",
-    "timestamp": "2026-11-23T20:56:12.000Z",
-    "score": 8,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "Claude เปิด Plugin รวม Connectors และ Skills พร้อมใช้ทั้ง Free ถึง Ultra",
-    "summary_th": "คืออะไร: Anthropic รวม connectors กับ skills เป็น plugin เดียว มีคลังให้เลือกกว่า 10,000 รายการ\nดีกว่าเดิมยังไง: ต่อเครื่องมือและสอนทักษะให้ Claude ได้ในแอปเดียว ลดการสลับระหว่างระบบ\nเอาไปใช้อะไรต่อ: สร้าง plugin สำหรับงาน internal เช่น เชื่อม repo, ticket, API หรือ workflow ของทีม",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IdXNpRFM0ODVTMnVTUFNNUjg4alRWek5nMzRyVmM2RTU0b3FkMi1RZVY3UzhPUTZSbGRyc3BReWtRN01SOE0zbDd6MERjQWpIZ3hrUGlYeEVPR0ctaXc?oc=5",
-    "deep_dive_th": {
-      "highlights": "Anthropic รวม connectors กับ skills เป็น plugin เดียวที่ติดตั้งและใช้ร่วมกันได้ พร้อมคลังเลือกใช้กว่า 10,000 รายการและเปิดให้ใช้ทั้ง Free ถึง Ultra จุดเปลี่ยนสำคัญคือการยกระดับจาก “เชื่อมต่อทีละตัว” ไปเป็นการห่อ capability, ข้อมูล และ workflow เป็นชุดเดียวที่จัดการ version และสิทธิ์ได้ง่ายขึ้น",
-      "pros_cons": "ข้อดีคือลดการสลับระบบ ติดตั้งครั้งเดียวได้ทั้งการเรียกเครื่องมือและการสอนทักษะ ทำให้เร็วขึ้นสำหรับทีมที่ต้องต่อ repo, ticket, API หรือ workflow ภายในองค์กร แต่ก่อนขึ้น Production ต้องระวังเรื่อง supply chain ของ plugin, การมอบสิทธิ์แบบ least-privilege, การป้องกัน prompt injection ผ่านเอกสาร/ผลลัพธ์จากภายนอก, versioning และ observability เพราะพฤติกรรมเปลี่ยนตามชุด plugin ที่โหลด",
-      "actionable": "เริ่มจากสร้าง internal plugin เล็ก ๆ ที่เชื่อม repo, ticket และ API ของทีม 1 บริการ พร้อมกำหนด scope การเข้าถึงขั้นต่ำและบันทึก trace ทุก tool call จากนั้นทดสอบด้วย canary บน task จริง เช่น สรุป issue, ดึง log หรือเตรียม PR draft แล้ววัด accuracy, latency, ความปลอดภัย และต้นทุนก่อนอนุญาตให้นำไปใช้กับทีมกว้าง"
     }
   }
 ]
