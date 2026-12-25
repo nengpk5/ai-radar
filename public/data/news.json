@@ -1,5 +1,15 @@
 [
   {
+    "id": "hf_Lightricks_LTX-2_5",
+    "timestamp": "2026-07-23T07:55:24.000Z",
+    "score": 7,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "โมเดล OpenSource LTX-2.5 จาก Lightricks บน Hugging Face",
+    "summary_th": "โมเดล Open-source สำหรับแปลงรูปภาพเป็นวิดีโอ (Image-to-Video) ที่ได้รับความนิยมสูงบน Hugging Face | มีประสิทธิภาพและความคมชัดที่ดีขึ้นกว่ารุ่นก่อนหน้า | นำไปประยุกต์ใช้สร้างท่อส่งข้อมูล (Pipeline) ผลิตสื่อวิดีโออัตโนมัติในแอปพลิเคชันได้",
+    "url": "https://huggingface.co/Lightricks/LTX-2.5"
+  },
+  {
     "id": "gn_29899c42cbdfe99a",
     "timestamp": "2026-12-24T18:29:15.000Z",
     "score": 8,
@@ -2583,20 +2593,5 @@
     "title_th": "Datasette-charts เพิ่มการรองรับ Datasette Agent แล้ว",
     "summary_th": "ปลั๊กอินแสดงผลข้อมูลที่ผสานการทำงานร่วมกับ AI Agent ช่วยเลือกรูปแบบ Visualization อัตโนมัติจากชุดข้อมูลที่ป้อนเข้าไป | ช่วยให้การสร้างกราฟและวิเคราะห์ข้อมูลผ่านแชททำได้ง่ายขึ้นมาก | นำไปใช้ทำแดชบอร์ดข้อมูลแบบไดนามิกผ่าน AI",
     "url": "https://bsky.app/profile/simonwillison.net/post/3n2zw7g54os2g"
-  },
-  {
-    "id": "gn_bb3269d34876fe1d",
-    "timestamp": "2026-11-23T20:13:04.000Z",
-    "score": 8,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "Claude Ship เปิด beta ให้คลังเมน ตรวจ PR แก้บั๊ก และอนุมัติได้",
-    "summary_th": "คืออะไร: Claude Ship (beta) ของ Anthropic ช่วยตรวจ PR, แก้ไฟล์, และอนุมัติตามนโยบายทีม\nดีกว่าเดิมยังไง: ย้ายงานรีวิวโค้ดเข้าไปอยู่ในลูป delivery ของ AI ได้มากขึ้น ไม่ใช่แค่แชท\nเอาไปใช้อะไรต่อ: ลองต่อกับ CI/PR workflow เพื่อเร่ง review-fix-merge และตั้งกฎการอนุมัติให้ปลอดภัย",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iR2JDQTg2YlVNQ3d2blU2R2RfSHBST1F0VmpDZU5oUEh1SHV5RmtQUGtCa185ZkpqVkw5akdoaUFjUTZJYU8xMVcyTWpha2JvREo5LVRuMDVSVnpGQzFGMg?oc=5",
-    "deep_dive_th": {
-      "highlights": "Claude Ship (beta) ย้ายบทบาทจากแชทผู้ช่วยเป็น agent ใน delivery loop โดยตรวจ PR แก้ไฟล์และอนุมัติตามนโยบายทีมได้ในที่เดียว จุดเปลี่ยนสำคัญคือการผูก code review เข้ากับ CI/PR workflow แทนการรอคำสั่งแบบแชต และมี approval policy เป็นกลไกควบคุมการอนุมัติอัตโนมัติ",
-      "pros_cons": "ข้อดีคือเร่ง review-fix-merge ลดงานซ้ำ และกำหนดกฎอนุมัติให้สอดคล้องกับนโยบายทีมได้ แต่ข้อควรระวังคือเป็น beta จึงต้องทดสอบใน repo ความเสี่ยงต่ำ จำกัด permission ตรวจสอบ diff ก่อนรวม และใช้ branch protection หรือ human-in-the-loop เพื่อกันการอนุมัติและการแก้ไฟที่ผิดพลาด",
-      "actionable": "เริ่มจากใช้ต่อกับ GitHub หรือ GitLab PR workflow ในเส้นทาง CI ที่มี test และ lint อัตโนมัติ ตั้งกฎอนุมัติเฉพาะ label หรือ path ที่ปลอดภัย พร้อม audit log และวัดผล review time กับ change failure rate ก่อนใช้จริง และใช้ use case เช่นตรวจ PR เล็ก แก้ lint หรือ dependency ที่มีขอบเขตชัด หรือเตรียม summary สำหรับ reviewer"
-    }
   }
 ]
