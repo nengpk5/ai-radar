@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-24T06:27:08.319Z",
-  "date_th": "24 ธ.ค. 2569",
-  "headline_th": "วันนี้ Anthropic ครองเครื่องทั้งโมเดลการแพทย์ระดับโลกและ Agents API รุ่นเบต้า ขณะ OpenSource ปลดล็อกให้รันโมเดล MoE 95B บน Mac เครื่องเดียวได้อย่างมีประสิทธิภาพ",
-  "trend_th": "วิศวกร AI กำลังเข้าสู่ยุค Agentic Workflow ที่ประกอบง่ายขึ้นผ่าน API มาตรฐานและ Prebuilt Agents ควบคู่กับอนาคตของโมเดลขนาดใหญ่ที่รันบนอุปกรณ์ส่วนตัวได้อย่างคุ้มทุน",
+  "generated_at": "2026-12-25T06:33:16.670Z",
+  "date_th": "25 ธ.ค. 2569",
+  "headline_th": "Anthropic และ Google ปล่อยโมเดลและ API ใหม่เจาะตลาด Healthcare และ Coding Agent ชูความแม่นยำและต้นทุนที่คุ้มค่า",
+  "trend_th": "วิศวกร AI ควรจับตาการเกิดขึ้นของโมเดลขนาดเล็กเฉพาะทางและ Agents API ระดับโปรดักชันที่ลดต้นทุนการรัน Agent ขณะยกระดับความแม่นยำในงานจริง โดยเฉพาะด้านการแพทย์และการพัฒนาซอฟต์แวร์อัตโนมัติ",
   "top_stories": [
     {
-      "title_th": "Claude Opus 5.6 คว้าอันดับ 1 บน Artificial Analysis Healthcare Index",
-      "why_it_matters": "วิศวกรที่สร้างแอปด้านการแพทย์หรือระบบตอบคำถามเฉพาะทางสามารถนำไปเป็นโมเดลพื้นฐานที่มีอัตราฮัลลูซิเนชันลดลง 25% เพื่อเพิ่มความน่าเชื่อถือและความแม่นยำในงานสุขภาพได้ทันที",
+      "title_th": "Claude Opus 5.6 ครองอันดับ 1 ดัชนีด้านการแพทย์ของ Artificial Analysis",
+      "why_it_matters": "ความแม่นยำสูงและลดการหลอนลง 25% ทำให้เหมาะสำหรับพัฒนาแอปด้านสุขภาพและระบบตอบคำถามเฉพาะทางที่เชื่อถือได้ วิศวกรสามารถนำไปเป็นโมเดลอ้างอิงหรือเปรียบเทียบประสิทธิภาพในโดเมนการแพทย์",
       "vendor": "Anthropic",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FeUhIbGFkTDZnd2RSNllBMTB5UXhBMDYyaC0wYy1rbjd1ajA3MXJwSWhMcVFEWk52VFg4czVYY01HZ0VjM0FJSlhWVmc0dUhMMkZKcWdnYkx4aDcxNUFFT2NJaXFldXc?oc=5"
     },
     {
       "title_th": "Anthropic เปิดตัว Agents API Beta พร้อม Prebuilt Agents สามรูปแบบ",
-      "why_it_matters": "ช่วยให้ทีมพัฒนาต่อยอดระบบ CI/CD และ DevOps ได้เร็วขึ้นด้วย Agents สำเร็จรูปด้าน Code Review, ตรวจจับปัญหา CI และความปลอดภัย ลดเวลาสร้าง Agent จากศูนย์",
+      "why_it_matters": "ช่วยให้ผสาน Agent ตรวจจับ CI, Code Review และความปลอดภัยเข้ากับ CI/CD ได้ง่ายขึ้น ลดเวลาสร้างระบบ Multi-Agent สำหรับงาน DevOps และพัฒนาซอฟต์แวร์อัตโนมัติ",
       "vendor": "Anthropic",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uVkUtTUhncFFkaFVQMjFfT2FuYkNCQjhVZ05LUVJXM2NYNFJycE1uRU81bXlXREM5cE0wYlJoYlpxWU1DUjVhcjluc3F3ZG5HbzZ0bGpxOHJLc01hODlkMw?oc=5"
     },
     {
-      "title_th": "Inferrax: เอ็นจิ้นรัน LLM บน Rust และ Metal สำหรับรันโมเดล MoE ขนาด 95B บนแรม 23 GiB",
-      "why_it_matters": "เปิดทางให้วิศวกรทดสอบและพัฒนางานกับโมเดลขนาดใหญ่บนเครื่อง Mac ในสภาพแวดล้อมท้องถิ่นโดยไม่ต้องพึ่งคลาวด์ ลดต้นทุนและเพิ่มความเป็นส่วนตัวในระหว่างพัฒนา",
-      "vendor": "OpenSource",
-      "url": "https://github.com/erfanzar/inferrex"
+      "title_th": "Google เปิดตัว Gemini Helium โมเดลขนาดเล็กสำหรับ Coding Agent",
+      "why_it_matters": "ให้คะแนน Coding Agent Index ใกล้เคียงรุ่นใหญ่แต่ประหยัดต้นทุนและตอบสนองเร็วกว่า เหมาะเป็น Backbone ของระบบ AI Coding Assistant หรือ Workflow Agent อัตโนมัติในองค์กร",
+      "vendor": "Google",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ob3ROdmRKRWlPQlZrOXFqbGJyS21pd0l6UHd2ZWJ2VkpaT2kxREVPN1F0MWNaZ2FJM3loVVJpUzBKRUxzSXBpeTRPVFZCcVM0ZXlYOHNHcXNqZ0M2QU10WGhrOXBJOHM?oc=5"
     }
   ],
   "model_used": "nvidia/nemotron-3.5-super-vl:free"
