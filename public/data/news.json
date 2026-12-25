@@ -1,5 +1,15 @@
 [
   {
+    "id": "or_moonshotai_kimi-k3_2-flash",
+    "timestamp": "2026-12-25T13:57:46.000Z",
+    "score": 7,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "MoonshotAI เปิดตัว Kimi K3.2 Flash โมเดล Multimodal Reasoning เน้นความเร็วและประหยัด",
+    "summary_th": "โมเดล Multimodal สำหรับการใช้เหตุผลตระกูล Kimi ตัวแรกในระดับ Flash จาก Moonshot AI เน้นงานที่ต้องการความเร็วและปริมาณมากโดยมีต้นทุนต่ำ | ทำงานได้รวดเร็วและประหยัดกว่ารุ่นมาตรฐาน เหมาะกับงานแบบ Real-time | นำไปประยุกต์ใช้ในระบบ Chatbot ปริมาณสูงหรือแอปพลิเคชันที่ต้องการประมวลผลข้อมูลหลายรูปแบบอย่างรวดเร็ว",
+    "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash"
+  },
+  {
     "id": "hf_Lightricks_LTX-2_5",
     "timestamp": "2026-07-23T07:55:24.000Z",
     "score": 7,
@@ -2583,15 +2593,5 @@
       "pros_cons": "ข้อดีคือลดงาน repetitive review ลด cycle time ของการส่งมอบโค้ด และบังคับมาตรฐานได้สม่ำเสมอทุก PR ข้อจำกัดคือความเสี่ยงจาก incorrect auto-approve prompt injection หรือการอนุมัติผิดบริบทเมื่อผลลัพธ์ CI ไม่ครบ จึงต้องมี sandbox, audit trail, สิทธิ์ขั้นต่ำ และ human-in-the-loop สำหรับ PR ที่มีผลกระทบสูง",
       "actionable": "เริ่มจาก canary ในโปรเจกต์ที่ไม่ critical โดยกำหนด policy ให้รีวิว แก้ หรือ merge เฉพาะ PR ที่ผ่าน test และไม่มี sensitive paths แล้ววัด metrics เช่น review latency, revert rate, false approval และ engineer trust ก่อน expand scope ควรใช้ร่วมกับ branch protection, signed commits และแดชบอร์ด audit เพื่อต่อยอดเป็น self-service PR automation ที่ปลอดภัย"
     }
-  },
-  {
-    "id": "bsky_bafyreihoofdq3qwsasxx5cxhlpqikris52u4bnf4hzyimgt3llcyeyqzle",
-    "timestamp": "2026-11-24T05:32:53.648Z",
-    "score": 6,
-    "vendor": "OpenSource",
-    "category": "Dev Tool",
-    "title_th": "Datasette-charts เพิ่มการรองรับ Datasette Agent แล้ว",
-    "summary_th": "ปลั๊กอินแสดงผลข้อมูลที่ผสานการทำงานร่วมกับ AI Agent ช่วยเลือกรูปแบบ Visualization อัตโนมัติจากชุดข้อมูลที่ป้อนเข้าไป | ช่วยให้การสร้างกราฟและวิเคราะห์ข้อมูลผ่านแชททำได้ง่ายขึ้นมาก | นำไปใช้ทำแดชบอร์ดข้อมูลแบบไดนามิกผ่าน AI",
-    "url": "https://bsky.app/profile/simonwillison.net/post/3n2zw7g54os2g"
   }
 ]
