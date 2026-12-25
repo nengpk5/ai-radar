@@ -1,5 +1,20 @@
 [
   {
+    "id": "hn_51051727",
+    "timestamp": "2026-12-25T17:35:19.000Z",
+    "score": 8,
+    "vendor": "Google",
+    "category": "Dev Tool",
+    "title_th": "Google เผยแพร่แพลตฟอร์มซัพพลายเชนศูนย์ข้อมูลด้วย ADK และ MCP",
+    "summary_th": "คืออะไร: สถาปัตยกรรมแพลตฟอร์ม AI จัดการซัพพลายเชนดาต้ามิดเดิลแวร์ผ่าน Agent Development Kit (ADK) และ Model Context Protocol (MCP) | ดีกว่าเดิมยังไง: ช่วยให้เชื่อมต่อและจัดการเครื่องมือระบบโครงสร้างพื้นฐานภายนอกได้เป็นมาตรฐานและปลอดภัยยิ่งขึ้น | เอาไปใช้อะไรต่อได้: นำไปประยุกต์สร้าง Agent สำหรับระบบอัตโนมัติภายในองค์กรและการจัดการทรัพยากรขนาดใหญ่",
+    "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+    "deep_dive_th": {
+      "highlights": "แพลตฟอร์มนี้ใช้ Agent Development Kit (ADK) ร่วมกับ Model Context Protocol (MCP) เพื่อสร้างชั้นกลางจัดการซัพพลายเชนข้อมูลในศูนย์ข้อมูล ทำให้เอเจนต์สามารถค้นพบและเรียกใช้เครื่องมือโครงสร้างพื้นฐานภายนอกผ่านมาตรฐานเดียว ลดการพัฒนาตัวเชื่อมต่อแบบแยกส่วนเมื่อเทียบกับสถาปัตยกรรมรุ่นก่อนหน้า",
+      "pros_cons": "ข้อดีหลักคือความปลอดภัยและการควบคุมสิทธิ์ที่ดีขึ้นจากโปรโตคอลมาตรฐาน รวมถึงการขยายระบบที่ทำได้ง่ายเมื่อมีเครื่องมือใหม่เข้ามา สิ่งที่ควรระวังคือ latency จากการเรียกเครื่องมือภายนอก และการจัดการสถานะของเอเจนต์ที่ซับซ้อนขึ้น ซึ่งต้องทดสอบอย่างละเอียดก่อนใช้งานจริงบน production",
+      "actionable": "นักพัฒนาสามารถเริ่มต้นสร้างเอเจนต์ต้นแบบสำหรับระบบอัตโนมัติภายในองค์กร เช่น การติดตามสต็อกฮาร์ดแวร์หรือการจัดการทรัพยากรศูนย์ข้อมูล แนะนำให้ทดลองเชื่อมต่อ ADK กับ MCP server จริงในสภาพแวดล้อมทดสอบก่อน แล้วค่อยขยายผลไปสู่ระบบจัดการซัพพลายเชนขนาดใหญ่ในอนาคต"
+    }
+  },
+  {
     "id": "or_moonshotai_kimi-k3_2-flash",
     "timestamp": "2026-12-25T13:57:46.000Z",
     "score": 7,
@@ -2577,21 +2592,6 @@
       "highlights": "Gemini 4 Neon จุดเน้นคือการเขียนโค้ดที่ซับซ้อน การให้เหตุผลเชิงวิเคราะห์ และเวิร์กโฟลว์ระดับองค์กร ซึ่งชี้ว่าทิศทางการปรับปรุงหลักอยู่ที่การเข้าใจบริบทของโค้ด การ debug และ data analysis มากกว่าภาษาธรรมชาติทั่วไป แนวโน้มนี้หมายความว่าโมเดลอาจถูกออกแบบมาให้ทำงานร่วมกับเครื่องมือและโครงสร้างข้อมูลระบบมากขึ้น จุดเปลี่ยนสำคัญจึงอยู่ที่ความเชื่อถือได้ในงานวิศวกรรมซอฟต์แวร์และการวิเคราะห์ข้อมูล ไม่ใช่เพียงคะแนน benchmark เพียงอย่างเดียว",
       "pros_cons": "ข้อดีคือเหมาะกับงาน AI Assistant สำหรับทีม Developer และทีม Data โดยเฉพาะงานที่ต้องการอ่านโค้ดขนาดใหญ่ ให้เหตุผลตามขั้นตอน และอธิบายผลลัพธ์ได้เชิงวิเคราะห์ สิ่งที่ควรระวังคือประสิทธิภาพและความแม่นยำต้องเปิดตรวจสอบบนข้อมูลภายในองค์กรจริง เพราะโค้ดเอกชนมีความซับซ้อนเฉพาะตัว รวมถึง rủi ro เรื่องการอ้างอิงห้องสมุดที่ไม่ถูกต้อง และ data leakage หากต่อกับระบบภายในโดยไม่มีแยกสิทธิ์",
       "actionable": "เริ่มจากสร้าง prototype โดยให้ Gemini 4 Neon ช่วย code review อัตโนมัติ อธิบาย dependency และแนะนำ patch โดยใช้ RAG บนเอกสารภายในขององค์กร จากนั้นทำ benchmark เปรียบเทียบกับโมเดลเดิมด้วยชุดงานจริง เช่น bug fixing, unit test generation และ data analysis บน dataset เอกชน ควรมี evaluation framework ที่นิยาม pass rate, false positive และ security check ก่อนนำไปใช้ใน production"
-    }
-  },
-  {
-    "id": "gn_8e87d29a1e453f89",
-    "timestamp": "2026-11-23T20:16:08.000Z",
-    "score": 9,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "Anthropic เปิดตัว Claude Ship ช่วยจัดการ Pull Request แบบครบวงจร",
-    "summary_th": "เครื่องมือใหม่ที่ให้ Claude ช่วยพา PR ผ่านกระบวนการรีวิว แก้ไขโค้ด และตัดสินใจอนุมัติได้เองตามนโยบายของทีม | ช่วยลดภาระงานซ้ำซ้อนและเร่งความเร็วในการส่งมอบโค้ดของทีมพัฒนา | นำไปintégration เข้ากับ GitHub CI/CD pipeline เพื่อทำ automated code review และ merge",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GNlUzNi1Vd0xSUFpXWEhOeTJyNVFrOWFCMUhIS2w4RjJjbl9nWC1RS1lNWGtVZ3pwMEdKbVdvME5MT0lZRUxhazkzVnh3RWtmZVN1dmdpREZha2U3bURVMg?oc=5",
-    "deep_dive_th": {
-      "highlights": "Claude Ship ถูกวางเป็น autonomous PR agent ไม่ใช่แค่ผู้ช่วยรีวิวแบบ passive โดยผูกเข้ากับ GitHub CI/CD อ่าน repo context ตีความ test results และใช้ policy ของทีมตัดสินใจรีวิว แก้ไข หรือ merge ได้เอง ความแตกต่างหลักคือการย้ายจาก code review เชิงข้อเสนอ ไปสู่การ orchestrate วงจร PR แบบปลายเปิดภายใต้นโยบายและ least-privilege",
-      "pros_cons": "ข้อดีคือลดงาน repetitive review ลด cycle time ของการส่งมอบโค้ด และบังคับมาตรฐานได้สม่ำเสมอทุก PR ข้อจำกัดคือความเสี่ยงจาก incorrect auto-approve prompt injection หรือการอนุมัติผิดบริบทเมื่อผลลัพธ์ CI ไม่ครบ จึงต้องมี sandbox, audit trail, สิทธิ์ขั้นต่ำ และ human-in-the-loop สำหรับ PR ที่มีผลกระทบสูง",
-      "actionable": "เริ่มจาก canary ในโปรเจกต์ที่ไม่ critical โดยกำหนด policy ให้รีวิว แก้ หรือ merge เฉพาะ PR ที่ผ่าน test และไม่มี sensitive paths แล้ววัด metrics เช่น review latency, revert rate, false approval และ engineer trust ก่อน expand scope ควรใช้ร่วมกับ branch protection, signed commits และแดชบอร์ด audit เพื่อต่อยอดเป็น self-service PR automation ที่ปลอดภัย"
     }
   }
 ]
