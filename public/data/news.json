@@ -1,5 +1,20 @@
 [
   {
+    "id": "gn_bf1e302974618442",
+    "timestamp": "2026-12-21T19:36:51.000Z",
+    "score": 9,
+    "vendor": "Anthropic",
+    "category": "Model Release",
+    "title_th": "เปิดตัว Claude Opus 5.6 และ Claude Sonnet 5.6 ยกระดับการเขียนโค้ดและวิเคราะห์",
+    "summary_th": "โมเดล AI รุ่นใหม่จาก Anthropic ที่ฉลาดขึ้นอย่างมากในด้านการเขียนโค้ด การวิเคราะห์ และงานออกแบบ พร้อมระบบป้องกันความปลอดภัยที่แน่นหนาในพื้นที่เสี่ยงสูง | ทำงานซับซ้อนและเขียนโค้ดได้แม่นยำกว่าเดิม ลดข้อผิดพลาดลง | นำไปประยุกต์ใช้เป็น AI Agent ช่วยพัฒนาซอฟต์แวร์แบบครบวงจรและวิเคราะห์ข้อมูลเชิงลึกในระดับองค์กร",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqX2toX3lsTHNybnR3TWV4dWVfbjBUa21OZVRTV2k4REpUYlVBYzQ5MEhyX1FVc0g1dXNvZnMxbUdadzNEbVpFa25wLVY0blN2aDJfbWo3REV4QklxQUE?oc=5",
+    "deep_dive_th": {
+      "highlights": "โมเดล Claude Opus 5.6 และ Sonnet 5.6 ปรับปรุงสถาปัตยกรรมการประมวลผลให้เขียนโค้ดและวิเคราะห์ข้อมูลซับซ้อนได้แม่นยำยิ่งขึ้น ลดอัตราการเกิดข้อผิดพลาดในงานเขียนโปรแกรมอย่างมีนัยสำคัญ รองรับการทำงานเป็น AI Agent สำหรับระบบพัฒนาซอฟต์แวร์ครบวงจรในระดับองค์กร",
+      "pros_cons": "ข้อดีคือประสิทธิภาพการเขียนโค้ดและการวิเคราะห์ที่เหนือกว่ารุ่นก่อน พร้อมระบบป้องกันความปลอดภัยที่เข้มงวดเหมาะกับงานความเสี่ยงสูง ข้อจำกัดคือต้นทุนการใช้งานที่สูง โดยเฉพาะ Opus และกรอบนโยบายความปลอดภัยอาจจำกัดความยืดหยุ่นในบาง use case ต้องทดสอบภารกิจจริงก่อน Deploy สู่ Production",
+      "actionable": "เริ่มต้นทดลองผ่าน Anthropic API โดยสร้างเครื่องมือช่วยเขียนโค้ดอัตโนมัติหรือ AI Agent ตรวจสอบโค้ดและวิเคราะห์ข้อมูลองค์กร เหมาะสำหรับนำไปต่อยอดเป็นระบบ pair programming อัตโนมัติ หรือ pipeline วิเคราะห์เชิงลึกแบบเรียลไทม์ ควรเริ่มจากโครงการนำร่องขนาดเล็กแล้ววัดผลด้าน latency และต้นทุนก่อนขยายผล"
+    }
+  },
+  {
     "id": "hn_51062875",
     "timestamp": "2026-12-26T16:19:19.000Z",
     "score": 8,
@@ -2578,20 +2593,5 @@
     "title_th": "Claude Artifacts รองรับการติดตั้งเป็นแอปบน Mac และ Windows",
     "summary_th": "เปลี่ยน Artifacts ให้เป็นแอปพลิเคชันบน Desktop | ใช้งานสะดวกขึ้นโดยไม่ต้องล็อกอินซ้ำหรือจัดการ API Key | นำไปใช้สร้างเครื่องมือภายในทีมเพื่อแชร์ผลลัพธ์จาก Claude ได้ทันที",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rcmFUSVQ2M21oODJWSzZSSUxCemtnTmhrYm9EOGhvc1NpOE1mLXk4RHpWYVA0ZXg0QUxXYndYQTUtbnJKR3dHbHRSZFlSTUdEYmNKNkVEbDJkWm5OQ3BVbA?oc=5"
-  },
-  {
-    "id": "gn_216b6126c6637745",
-    "timestamp": "2026-11-24T19:47:54.000Z",
-    "score": 9,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "Claude เปิดให้ติดตั้ง Artifacts เป็นเดสก์ท็อปแอปพลิเคชันบน Mac และ Windows ได้แล้ว",
-    "summary_th": "ฟีเจอร์ใหม่ให้ผู้ใช้แปลง Claude Artifacts เป็นแอปเดสก์ท็อปแบบสแตนด์อโลนได้ทันทีผ่านปุ่ม Install as app | สะดวกและใช้งานร่วมกับระบบ OS, Connectors และการแจ้งเตือนได้ดีขึ้น | นำไปพัฒนาเป็นแอปพลิเคชันใช้งานภายในหรือเครื่องมือเฉพาะกิจได้อย่างรวดเร็วโดยไม่ต้องตั้งค่าโปรเจกต์เอง",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXWDhqMUFjM3E2c2s4Qk9BZGxZQjdZelBqNFZOc2NERkVLelJBWi1tLTVWUXVITGFxVGtKbE9yb01pMnFCSWVvSUF5SEhQODlUUHpZMG4zcE5QcUwtWVh6ZQ?oc=5",
-    "deep_dive_th": {
-      "highlights": "จุดเปลี่ยนคือ Artifacts ถูกเปลี่ยนจากหน้าจอทดลองในเบราว์เซอร์เป็นแอปพลิเคชันเดสก์ท็อปแยกที่ติดตั้งบน Mac และ Windows ผ่านปุ่ม Install as app ทำให้เข้าถึงระบบแจ้งเตือน, connectors และบริบท OS ได้โดยตรงมากขึ้น โครงสร้างการใช้งานจึงขยับจากแท็บแชตแบบชั่วคราวไปสู่แอปที่มีวงจรการใช้งานและพื้นที่ทำงานแยก",
-      "pros_cons": "ข้อดีคือลด friction ในการสร้างเครื่องมือภายในและทดลองใช้ได้รวดเร็วถึงระดับแอปจริง พร้อมประสบการณ์แบบ native ที่แจ้งเตือนและสลับงานได้ดีขึ้น แต่ก่อนขึ้น Production ต้องพิจารณาสิทธิ์ของ connector, ความเสี่ยงจากการรันโค้ดฝั่ง client, การจัดการเวอร์ชัน/อัปเดต และข้อจำกัดด้าน authentication หรือการเข้าถึงทรัพยากรองค์กร",
-      "actionable": "แนะนำให้ลองทำ use case อย่างแดชบอร์ดสรุปงาน ฟอร์มอนุมัติ หรือเครื่องมือดึงข้อมูลผ่าน connector แล้วแปลง Artifact เป็นเดสก์ท็อปแอปเพื่อทดสอบ notification และการทำงานข้าม OS นักพัฒนาสามารถใช้เป็นชั้น UI สำหรับ prototype ก่อนเชื่อม API จริง ควรวาง audit log, feature flag และการจัดการสิทธิ์ไว้ตั้งแต่ต้นเพื่อคุมความเสี่ยงเมื่อขยายบน Production"
-    }
   }
 ]
