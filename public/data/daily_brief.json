@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-25T06:33:16.670Z",
-  "date_th": "25 ธ.ค. 2569",
-  "headline_th": "Anthropic และ Google ปล่อยโมเดลและ API ใหม่เจาะตลาด Healthcare และ Coding Agent ชูความแม่นยำและต้นทุนที่คุ้มค่า",
-  "trend_th": "วิศวกร AI ควรจับตาการเกิดขึ้นของโมเดลขนาดเล็กเฉพาะทางและ Agents API ระดับโปรดักชันที่ลดต้นทุนการรัน Agent ขณะยกระดับความแม่นยำในงานจริง โดยเฉพาะด้านการแพทย์และการพัฒนาซอฟต์แวร์อัตโนมัติ",
+  "generated_at": "2026-12-26T06:18:20.596Z",
+  "date_th": "26 ธ.ค. 2569",
+  "headline_th": "ระบบ AI Agent เข้าสู่ยุคใช้งานจริงด้วย API สำเร็จรูป โมเดลตัวเล็กประสิทธิภาพสูง และการอนุมานโมเดลใหญ่บนเครื่องส่วนตัว",
+  "trend_th": "วิศวกร AI ควรจับตาการเปลี่ยนผ่านจากโมเดลขนาดใหญ่ไปสู่สถาปัตยกรรม Agent ที่มาตรฐาน รวดเร็ว และรันบนฮาร์ดแวร์จำกัดได้ โดย Anthropic และ Google ต่างเปิดเครื่องมือที่ลดต้นทุนและซับซ้อนในการสร้างระบบอัตโนมัติด้านโค้ดและซอฟต์แวร์",
   "top_stories": [
     {
-      "title_th": "Claude Opus 5.6 ครองอันดับ 1 ดัชนีด้านการแพทย์ของ Artificial Analysis",
-      "why_it_matters": "ความแม่นยำสูงและลดการหลอนลง 25% ทำให้เหมาะสำหรับพัฒนาแอปด้านสุขภาพและระบบตอบคำถามเฉพาะทางที่เชื่อถือได้ วิศวกรสามารถนำไปเป็นโมเดลอ้างอิงหรือเปรียบเทียบประสิทธิภาพในโดเมนการแพทย์",
-      "vendor": "Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FeUhIbGFkTDZnd2RSNllBMTB5UXhBMDYyaC0wYy1rbjd1ajA3MXJwSWhMcVFEWk52VFg4czVYY01HZ0VjM0FJSlhWVmc0dUhMMkZKcWdnYkx4aDcxNUFFT2NJaXFldXc?oc=5"
-    },
-    {
       "title_th": "Anthropic เปิดตัว Agents API Beta พร้อม Prebuilt Agents สามรูปแบบ",
-      "why_it_matters": "ช่วยให้ผสาน Agent ตรวจจับ CI, Code Review และความปลอดภัยเข้ากับ CI/CD ได้ง่ายขึ้น ลดเวลาสร้างระบบ Multi-Agent สำหรับงาน DevOps และพัฒนาซอฟต์แวร์อัตโนมัติ",
+      "why_it_matters": "ให้วิศวกรนำ Agent ตรวจจับ CI, Code Review และความปลอดภัยไปต่อยอดใน DevOps/CI/CD ได้ทันที ลดเวลาสร้างระบบอัตโนมัติด้านซอฟต์แวร์ตั้งแต่เริ่มต้น",
       "vendor": "Anthropic",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uVkUtTUhncFFkaFVQMjFfT2FuYkNCQjhVZ05LUVJXM2NYNFJycE1uRU81bXlXREM5cE0wYlJoYlpxWU1DUjVhcjluc3F3ZG5HbzZ0bGpxOHJLc01hODlkMw?oc=5"
     },
     {
       "title_th": "Google เปิดตัว Gemini Helium โมเดลขนาดเล็กสำหรับ Coding Agent",
-      "why_it_matters": "ให้คะแนน Coding Agent Index ใกล้เคียงรุ่นใหญ่แต่ประหยัดต้นทุนและตอบสนองเร็วกว่า เหมาะเป็น Backbone ของระบบ AI Coding Assistant หรือ Workflow Agent อัตโนมัติในองค์กร",
+      "why_it_matters": "ทำคะแนน Coding Agent Index ใกล้รุ่นใหญ่แต่ต้นทุนและเวลาต่องานต่ำกว่า เหมาะเป็น Backbone สำหรับ AI Coding Assistant และ Workflow Agent",
       "vendor": "Google",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ob3ROdmRKRWlPQlZrOXFqbGJyS21pd0l6UHd2ZWJ2VkpaT2kxREVPN1F0MWNaZ2FJM3loVVJpUzBKRUxzSXBpeTRPVFZCcVM0ZXlYOHNHcXNqZ0M2QU10WGhrOXBJOHM?oc=5"
+    },
+    {
+      "title_th": "Inferrax ช่วยรัน LLM MoE ขนาด 95B บน Mac แรม 23 GiB ได้อย่างมีประสิทธิภาพ",
+      "why_it_matters": "เปิดทางให้วิศวกรทดสอบและดีบักโมเดลภาษาขนาดใหญ่บนเครื่องพัฒนาในพื้นที่โดยไม่พึ่ง GPU คลาวด์ ลดต้นทุนโครงสร้างพื้นฐานในช่วงพัฒนาต้นแบบ",
+      "vendor": "OpenSource",
+      "url": "https://github.com/erfanzar/inferrex"
     }
   ],
   "model_used": "nvidia/nemotron-3.5-super-vl:free"
