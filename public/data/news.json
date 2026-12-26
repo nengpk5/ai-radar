@@ -1,5 +1,20 @@
 [
   {
+    "id": "gn_fa88ee23b5296906",
+    "timestamp": "2026-12-26T07:18:29.000Z",
+    "score": 8,
+    "vendor": "Anthropic",
+    "category": "Dev Tool",
+    "title_th": "เทคนิคการใช้งาน Claude Code สำหรับงานโปรเจกต์ขนาดใหญ่บนคลาวด์",
+    "summary_th": "แนวทางการใช้ Claude Code จัดการงานเขียนโค้ดและโปรเจกต์ที่ซับซ้อน | ช่วยให้รันงานบนคลาวด์และทำ Agentic Testing ได้มีประสิทธิภาพสูงขึ้น | นำไปประยุกต์ใช้เป็นเวิร์กโฟลว์ในการพัฒนาซอฟต์แวร์ด้วย AI เอเจนต์ระดับโปรเจกต์",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12Rnk5YTdQNzJyM1puVmxtLVJudE00Q01pd0pxX29NbFNlMHhmN1c5b0RrVm5HWU0teFVhUERiZ2ltM2R6MXNEWVhsVzBhVHVwdHo5V3lPcm42Wk1vNnBQVQ?oc=5",
+    "deep_dive_th": {
+      "highlights": "โมเดลเอเจนต์ของ Claude Code รองรับการทำงานอัตโนมัติบน terminal และสภาพแวดล้อมคลาวด์ สามารถบริหาร context window ขนาดใหญ่สำหรับโค้ดเบสระดับโปรเจกต์ และใช้ tool use ร่วมกับการให้เหตุผลหลายขั้นตอนเพื่อวางแผนการแก้ไขโค้ดรวมถึงรันทดสอบแบบ agentic testing ได้อย่างมีประสิทธิภาพ",
+      "pros_cons": "ข้อดีหลักคือช่วยลดแรงงานเขียนโค้ดซ้ำซ้อน รีแฟกทอริ่งโปรเจกต์ขนาดใหญ่ และสร้างการทดสอบอัตโนมัติบนคลาวด์ได้เร็วขึ้น ข้อจำกัดที่ควรระวังคือต้นทุนโทเค็นสูงเมื่อประมวลผลโค้ดจำนวนมาก มีความเสี่ยงเรื่อง hallucination ในโค้ดที่สร้างขึ้น และจำเป็นต้องมีมนุษย์ตรวจสอบก่อน deploy สู่ production จริง",
+      "actionable": "นักพัฒนาสามารถเริ่มทดลองโดยติดตั้ง Claude Code บน cloud development environment เช่น DevContainer หรือ GitHub Codespaces แล้วใช้ทำ agentic testing กับ microservices ขนาดกลาง ไอเดียต่อยอดคือเชื่อมต่อ Claude Code เข้ากับ workflow CI/CD เพื่ออัตโนมัติการ review pull request และแก้ไขโค้ดจากผลการทดสอบโดยอัตโนมัติ"
+    }
+  },
+  {
     "id": "or_tencent_hy4_1-flash_tee",
     "timestamp": "2026-12-24T04:01:42.000Z",
     "score": 6,
@@ -2573,15 +2588,5 @@
     "title_th": "โมเดล Claude ภายใน Anthropic พิสูจน์ข้อสันนิษฐาน Valiant ผ่าน Lean",
     "summary_th": "คืออะไร: โมเดล Claude ภายในของ Anthropic สร้างหลักฐานข้อสันนิษฐาน Valiant ซึ่งเป็นสมมติฐานเชิงพีชคณิตเทียบเท่า P vs NP\nดีกว่าเดิม: ผลงานยาว 70 หน้าและผ่าน Lean proof อัตโนมัติ แสดงความน่าเชื่อถือของการพิสูจน์เชิงรูปนัย\nเอาไปใช้: ใช้ต่อยอดระบบพิสูจน์ทฤษฎีด้วย AI, Lean verification และ pipeline ตรวจสอบวิจัย",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzdTU1OUxkcDI5aF9SSFVwRDNuVHZTVktleGptY3dmQVd4TU4zd1ZIRHAtSFJ2c21wN19QdW5falc3by10MjJVZzVINHhZNTNkNlNHdXF1Vk9CcnE1QWlQU2VR?oc=5"
-  },
-  {
-    "id": "gn_19161f0f89959600",
-    "timestamp": "2026-11-23T21:30:01.000Z",
-    "score": 6,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "Claude Code เดสก์ท็อปเปิดไฟล์ เทอร์มินอล และเครื่องมือเป็นแท็บข้างเซสชัน",
-    "summary_th": "คืออะไร: Claude Code บนเดสก์ท็อปปรับแผงด้านข้างใหม่ให้ไฟล์ การเปลี่ยนแปลง เทอร์มินอล และเครื่องมือเปิดเป็นแท็บข้างเซสชัน\nดีกว่าเดิม: ย้ายแท็บ แยกเป็นหน้าต่าง หรือดูหลายส่วนพร้อมกันได้สะดวกขึ้น ลดการสลับหน้าต่าง\nเอาไปใช้: ใช้ในงาน code review, debugging และรันคำสั่งควบคู่กับ Claude ได้อย่างต่อเนื่อง",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA7cS03Vm1JUll6T1dVNlQxTVl2cF90YjBNTzJwZU1jTGNtTTJVZ1BCQUdKMVAtSi12ODdvWkNQanZUVjVHSVIzbXhpbkt1MUpNcVl4LVA5cUlZVU5XSk5xTQ?oc=5"
   }
 ]
