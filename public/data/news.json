@@ -1,5 +1,15 @@
 [
   {
+    "id": "or_tencent_hy4_1-flash_tee",
+    "timestamp": "2026-12-24T04:01:42.000Z",
+    "score": 6,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "เทนเซ็นต์เปิดตัว Hy4.1 flash (TEE) บน OpenRouter",
+    "summary_th": "โมเดล Multimodal Reasoning โอเพ่นเวทจาก Tencent ที่มี 12B พารามิเตอร์ | รองรับ Context สูงถึง 1M โทเค็นและประมวลผลรูปภาพได้รวดเร็ว | นำไปใช้พัฒนาแอปพลิเคชัน AI ที่ต้องวิเคราะห์เอกสารยาวๆ หรือข้อมูลภาพขนาดใหญ่",
+    "url": "https://openrouter.ai/tencent/hy4.1-flash:tee"
+  },
+  {
     "id": "hn_51055600",
     "timestamp": "2026-12-26T00:25:10.000Z",
     "score": 6,
@@ -2573,20 +2583,5 @@
     "title_th": "Claude Code เดสก์ท็อปเปิดไฟล์ เทอร์มินอล และเครื่องมือเป็นแท็บข้างเซสชัน",
     "summary_th": "คืออะไร: Claude Code บนเดสก์ท็อปปรับแผงด้านข้างใหม่ให้ไฟล์ การเปลี่ยนแปลง เทอร์มินอล และเครื่องมือเปิดเป็นแท็บข้างเซสชัน\nดีกว่าเดิม: ย้ายแท็บ แยกเป็นหน้าต่าง หรือดูหลายส่วนพร้อมกันได้สะดวกขึ้น ลดการสลับหน้าต่าง\nเอาไปใช้: ใช้ในงาน code review, debugging และรันคำสั่งควบคู่กับ Claude ได้อย่างต่อเนื่อง",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA7cS03Vm1JUll6T1dVNlQxTVl2cF90YjBNTzJwZU1jTGNtTTJVZ1BCQUdKMVAtSi12ODdvWkNQanZUVjVHSVIzbXhpbkt1MUpNcVl4LVA5cUlZVU5XSk5xTQ?oc=5"
-  },
-  {
-    "id": "hn_50619630",
-    "timestamp": "2026-11-23T21:30:41.000Z",
-    "score": 8,
-    "vendor": "OpenAI",
-    "category": "Dev Tool",
-    "title_th": "OpenAI และ Cisco เปิดตัว Shirudo รันไทม์ eBPF ป้องกันช่องโหว่ Linux",
-    "summary_th": "รันไทม์โอเพนซอร์สที่เปิดให้ AI เอเจนต์สามารถเขียนกฎ eBPF แบบไดนามิกเพื่อป้องกันระบบจากช่องโหว่บน Linux ได้ทันทีโดยไม่ต้องรีบูต ช่วยซื้อเวลาให้ทีมเดฟทดสอบและแพตช์ระบบอย่างปลอดภัย | นำไปประยุกต์ใช้สร้างระบบ Auto-Remediation และความปลอดภัยคลาวด์",
-    "url": "https://openai.com/index/introducing-shirudo/",
-    "deep_dive_th": {
-      "highlights": "Shirudo เปลี่ยนการป้องกันช่องโหว่ Linux จากการแพตช์แบบสแตติกที่ต้องรีบูต ไปสู่ eBPF runtime ที่ทำให้ AI เอเจนต์สามารถเขียนและอัปเดตกฎป้องกันในเคอร์เนลแบบไดนามิกได้ทันที โดยใช้ Cisco เป็นพันธมิตรเชิงสถาปัตยกรรมเครือข่ายและคลาวด์ ถือเป็นการผสาน AI agent เข้ากับชั้น runtime security อย่างเป็นระบบมากกว่าการแนบคำสั่งแพตช์แบบมืออาชีพ",
-      "pros_cons": "ข้อดีคือช่วยซื้อเวลาให้ทีม DevOps/Cloud แพตช์ระบบโดยไม่กระทบชื่อ service ลดหน้าต่างโจมตีระหว่างรอ hotfix และใช้ eBPF ตรวจสอบ/บล็อกพฤติกรรมที่ผิดปกติได้ในระดับเคอร์เนลด้วย overhead ต่ำ แต่ควรระวังว่า AI ที่สร้างกฎ eBPF อัตโนมัติต้องผ่านการ audit, test และ least-privilege อย่างเข้มงวด เพื่อกฎที่ผิดพลาดหรือกว้างเกินไปอาจกระทบ availability หรือสร้างความเสี่ยงด้านความปลอดภัยได้หากควบคุมสคริปต์และ privilege ไม่ดี",
-      "actionable": "เริ่มนำไปใช้เป็น Auto-Remediation layer ในสภาพแวดล้อม non-prod หรือจุด canary ก่อน โดยเชื่อมสัญญาณ CVE/ความผิดปกติจาก SIEM หรือ runtime detector เข้ากับ AI agent เพื่อสร้างกฎ eBPF ชั่วคราวและบล็อกพฤติกรรมที่เกี่ยวข้อง จากนั้นวัดผลแล้วอัปเดตกฎอย่างเป็นระบบผ่าน CI/CD และ audit trail เพื่อต่อยอดเป็น runtime guardrail สำหรับคลาวด์และ workload สำคัญบนระบบ Linux"
-    }
   }
 ]
