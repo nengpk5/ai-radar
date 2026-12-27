@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-26T06:18:20.596Z",
-  "date_th": "26 ธ.ค. 2569",
-  "headline_th": "ระบบ AI Agent เข้าสู่ยุคใช้งานจริงด้วย API สำเร็จรูป โมเดลตัวเล็กประสิทธิภาพสูง และการอนุมานโมเดลใหญ่บนเครื่องส่วนตัว",
-  "trend_th": "วิศวกร AI ควรจับตาการเปลี่ยนผ่านจากโมเดลขนาดใหญ่ไปสู่สถาปัตยกรรม Agent ที่มาตรฐาน รวดเร็ว และรันบนฮาร์ดแวร์จำกัดได้ โดย Anthropic และ Google ต่างเปิดเครื่องมือที่ลดต้นทุนและซับซ้อนในการสร้างระบบอัตโนมัติด้านโค้ดและซอฟต์แวร์",
+  "generated_at": "2026-12-27T06:05:19.943Z",
+  "date_th": "27 ธ.ค. 2569",
+  "headline_th": "Claude รุ่นใหม่แรงทะลุชาร์ต ขณะ Nvidia และ Google จ่อเปิดโมเดล Frontier และตัวเล็กสำหรับ Coding Agent",
+  "trend_th": "แนวโน้มวันนี้มุ่งสู่โมเดลเฉพาะทางและโมเดลขนาดเล็กที่รันได้บนเครื่องหรือต้นทุนต่ำ พร้อมระบบ Agent ที่เชื่อมต่อเครื่องมือภายนอกได้ปลอดภัยยิ่งขึ้น วิศวกรควรจับตาทั้งประสิทธิภาพการเขียนโค้ดและมาตรฐานการเชื่อมต่อระบบ",
   "top_stories": [
     {
-      "title_th": "Anthropic เปิดตัว Agents API Beta พร้อม Prebuilt Agents สามรูปแบบ",
-      "why_it_matters": "ให้วิศวกรนำ Agent ตรวจจับ CI, Code Review และความปลอดภัยไปต่อยอดใน DevOps/CI/CD ได้ทันที ลดเวลาสร้างระบบอัตโนมัติด้านซอฟต์แวร์ตั้งแต่เริ่มต้น",
+      "title_th": "เปิดตัว Claude Opus 5.6 และ Claude Sonnet 5.6 ยกระดับการเขียนโค้ดและวิเคราะห์",
+      "why_it_matters": "โมเดลใหม่เขียนโค้ดและวิเคราะห์ข้อมูลแม่นยำขึ้น เหมาะสร้าง AI Agent พัฒนาซอฟต์แวร์ครบวงจรและลดข้อผิดพลาดในงานซับซ้อนได้ทันที",
       "vendor": "Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uVkUtTUhncFFkaFVQMjFfT2FuYkNCQjhVZ05LUVJXM2NYNFJycE1uRU81bXlXREM5cE0wYlJoYlpxWU1DUjVhcjluc3F3ZG5HbzZ0bGpxOHJLc01hODlkMw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqX2toX3lsTHNybnR3TWV4dWVfbjBUa21OZVRTV2k4REpUYlVBYzQ5MEhyX1FVc0g1dXNvZnMxbUdadzNEbVpFa25wLVY0blN2aDJfbWo3REV4QklxQUE?oc=5"
+    },
+    {
+      "title_th": "Nvidia ประกาศลุยตลาดพัฒนาโมเดล AI ระดับแนวหน้า (Frontier AI Model Company)",
+      "why_it_matters": "Nvidia ก้าวจากผู้จัดหาฮาร์ดแวร์สู่ผู้พัฒนาโมเดลเอง อาจเชื่อมโยง GPU กับตัวโมเดลลึกซึ้งขึ้น ให้วิศวกรจับตาไลบรารีและโมเดลใหม่ที่ปรับใช้บนระบบคลาวด์องค์กร",
+      "vendor": "OpenSource",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
     },
     {
       "title_th": "Google เปิดตัว Gemini Helium โมเดลขนาดเล็กสำหรับ Coding Agent",
-      "why_it_matters": "ทำคะแนน Coding Agent Index ใกล้รุ่นใหญ่แต่ต้นทุนและเวลาต่องานต่ำกว่า เหมาะเป็น Backbone สำหรับ AI Coding Assistant และ Workflow Agent",
+      "why_it_matters": "โมเดลขนาดเล็กทำคะแนน Coding Agent สูงใกล้เคียงรุ่นใหญ่ แต่ประหยัดต้นทุนและตอบสนองเร็วกว่า นำไปใช้เป็น Backbone สำหรับ Coding Assistant หรือ Workflow Agent อัตโนมัติได้เลย",
       "vendor": "Google",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ob3ROdmRKRWlPQlZrOXFqbGJyS21pd0l6UHd2ZWJ2VkpaT2kxREVPN1F0MWNaZ2FJM3loVVJpUzBKRUxzSXBpeTRPVFZCcVM0ZXlYOHNHcXNqZ0M2QU10WGhrOXBJOHM?oc=5"
-    },
-    {
-      "title_th": "Inferrax ช่วยรัน LLM MoE ขนาด 95B บน Mac แรม 23 GiB ได้อย่างมีประสิทธิภาพ",
-      "why_it_matters": "เปิดทางให้วิศวกรทดสอบและดีบักโมเดลภาษาขนาดใหญ่บนเครื่องพัฒนาในพื้นที่โดยไม่พึ่ง GPU คลาวด์ ลดต้นทุนโครงสร้างพื้นฐานในช่วงพัฒนาต้นแบบ",
-      "vendor": "OpenSource",
-      "url": "https://github.com/erfanzar/inferrex"
     }
   ],
   "model_used": "nvidia/nemotron-3.5-super-vl:free"
