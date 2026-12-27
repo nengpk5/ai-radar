@@ -1,5 +1,15 @@
 [
   {
+    "id": "gn_82bc3ed19086b8f2",
+    "timestamp": "2026-12-27T02:00:01.000Z",
+    "score": 6,
+    "vendor": "OpenSource",
+    "category": "Research",
+    "title_th": "Kai-Fu Lee แนะองค์กรใช้ Open Source ทำ Recursive Self-Improvement แทนการพึ่งพา AI ปิด",
+    "summary_th": "ความเห็นจากผู้ก่อตั้ง 01.ai ที่แนะนำให้องค์กรเก็บข้อมูลเฉพาะของตัวเองไว้ และใช้รันวงจรปรับปรุงตัวเองบนโมเดล Open Source เพื่อไม่ให้ตกเป็นทาสของผู้ให้บริการ AI รายใหญ่ | ช่วยลดความเสี่ยงเรื่องการผูกขาดและการรั่วไหลของข้อมูลความลับทางธุรกิจ | นำไปประยุกต์ใช้เป็นแนวทางออกแบบสถาปัตยกรรม AI ภายในองค์กรที่เน้นความปลอดภัยและความเป็นอิสระ",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QQlZRQy1HOFBCbVByNU93Z0hTTEhjMUVVMl9VQl9OM3docUhZWXFwT19NYmRsajRVZFF1OXZuY3lpU0lLcEVhQ1ZOMXdSOU13M3JUNE1vZU9IX2NzN1dMNUVjQQ?oc=5"
+  },
+  {
     "id": "gn_bf1e302974618442",
     "timestamp": "2026-12-21T19:36:51.000Z",
     "score": 9,
@@ -2583,15 +2593,5 @@
       "pros_cons": "ข้อดีคือมาตรฐานกลางลดการพัฒนา connector แบบกำหนดเอง ช่วยให้ AI เชื่อมต่อเครื่องมือและข้อมูลภายนอกได้ปลอดภัยและเป็นระบบมากขึ้น ข้อจำกัดคือระบบนิเวศยังใหม่ ควรระวังเรื่องการจัดการสถานะ ความปลอดภัย และการสังเกตการณ์ ก่อนนำไปใช้จริงบน Production รวมถึงอาจต้องปรับแต่งให้รองรับโหลดสูงและหน่วงน้อยในระดับ enterprise",
       "actionable": "เริ่มต้นด้วยการติดตั้ง MCP Server ในสภาพแวดล้อมท้องถิ่น แล้วออกแบบ Skill ตัวอย่าง เช่น ดึงข้อมูลจากฐานข้อมูลหรือเรียก API ภายใน ต่อยอดเป็น Task ที่ต่อหลาย Skill เข้าด้วยกันเพื่อสร้าง Agent ช่วยงานด้าน support หรือวิเคราะห์ข้อมูล นักพัฒนาสามารถทดลองผ่าน Anthropic SDK หรือ MCP Client แล้ววัดประสิทธิภาพก่อนผลักสู่ Production"
     }
-  },
-  {
-    "id": "gn_e4420a055c1312e6",
-    "timestamp": "2026-11-25T00:37:02.000Z",
-    "score": 6,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "Claude Artifacts รองรับการติดตั้งเป็นแอปบน Mac และ Windows",
-    "summary_th": "เปลี่ยน Artifacts ให้เป็นแอปพลิเคชันบน Desktop | ใช้งานสะดวกขึ้นโดยไม่ต้องล็อกอินซ้ำหรือจัดการ API Key | นำไปใช้สร้างเครื่องมือภายในทีมเพื่อแชร์ผลลัพธ์จาก Claude ได้ทันที",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rcmFUSVQ2M21oODJWSzZSSUxCemtnTmhrYm9EOGhvc1NpOE1mLXk4RHpWYVA0ZXg0QUxXYndYQTUtbnJKR3dHbHRSZFlSTUdEYmNKNkVEbDJkWm5OQ3BVbA?oc=5"
   }
 ]
