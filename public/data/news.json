@@ -1,5 +1,15 @@
 [
   {
+    "id": "hf_TelegramMessenger_TinyASR",
+    "timestamp": "2026-12-17T03:48:21.000Z",
+    "score": 6,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "โมเดล TinyASR สำหรับแปลงเสียงเป็นข้อความจาก Telegram",
+    "summary_th": "โมเดล Speech Recognition ขนาดเล็กตัวใหม่ที่กำลังได้รับความนิยมสูงบน HuggingFace | ทำงานได้รวดเร็วและมีประสิทธิภาพสูงขึ้นสำหรับการแปลงเสียงพูดเป็นข้อความ | นำไปประยุกต์ใช้สร้างระบบ Voice Bot หรือถอดเสียงข้อความในแอปพลิเคชันแชท",
+    "url": "https://huggingface.co/TelegramMessenger/TinyASR"
+  },
+  {
     "id": "hn_51074534",
     "timestamp": "2026-12-27T15:01:07.000Z",
     "score": 6,
@@ -2572,21 +2582,6 @@
       "highlights": "จุดเปลี่ยนทางเทคนิคคือการย้ายจากโมเดล Multi-tenant แบบมี Data Controls (ปิด training, Zero Data Retention) ไปสู่ Private Inference ที่มี Dedicated Compute Isolation แยกเป็น tenant เดี่ยวพร้อมขอบเขตเน็ตเวิร์กและคีย์การเข้ารหัสแยกจากโครงสร้างหลัก ทำให้เกิดชั้น Confidential Computing / Trusted Execution Environment ครอบทั้ง Inference Runtime, KV Cache และบันทึก Audit Log ขององค์กรเอง ส่งผลให้ Prompt และ Completion ไม่ปรากฏในสภาพแวดล้อมร่วงกับเจ้าหน้าที่ OpenAI หรือลูกค้ารายอื่น (No cross-tenant data plane) ซึ่งเป็นข้อกำหนดที่ API รุ่นก่อนตอบไม่ได้เมื่อเจอ Regulator ด้าน Data Privacy",
       "pros_cons": "ข้อดีคือปลดล็อก Use case ข้อมูลลับสุดยอด เช่น hợp đồng M&A, PHI หรือ Source code ทรัพย์สินทางปัญญา ได้โดยไม่ต้องลดโมเดลลงไปใช้รุ่นเล็กหรือ Fine-tune แบบ on-prem และช่วยลดภาระ Evidence Collection ใน Audit มาก แต่ข้อควรระวังคือสถานะนี้ยังเป็น Closed Testing/Waitlist จึงต้องยึด Spec จากเอกสารสัญญาและ DPA จริงมากกว่าโปรโมชั่น ส่วน Latency กับ Cost per Token สูงกว่าปกติชัดเจนเพราะจ่ายเพิ่มให้กับ Isolation และ Capacity ที่จองไว้ บวกกับความเสี่ยง Vendor Lock-in หากสถาปัตยกรรมพึ่งพาฟีเจอร์เฉพาะตัวโดยไม่มี Abstraction Layer รองรับ",
       "actionable": "เริ่มจากออกแบบ Data Sensitivity Router ให้จัดชั้นข้อมูลเป็น Public/Internal/Restricted แล้วส่งเฉพาะ Restricted ไป Private Inference ส่วน Internal ใช้ Standard API เพื่อคุมต้นทุน จากนั้น สร้าง Eval Harness เปรียบเทียบ Output Drift ระหว่างสอง Endpoints บนชุดคำถามจริง 200-500 เคส พร้อม Red-team Test ตรวจ Prompt Leakage และ Cross-tenant Contamination ก่อน จากนั้นต่อยอดเป็น RAG ภายในองค์กรบนเอกสาร ลับ, Agent ที่ดึงข้อมูลจาก ERP/CRM ภายใต้ Guardrail และ Code Assistant สำหรับ Repository ที่เป็นทรัพย์สินหลัก โดยห่อเป็น Provider-agnostic Interface ตั้งแต่ต้นเพื่อย้ายไปยัง Azure OpenAI, Bedrock หรือ Vertex แบบ Lock-in Low"
-    }
-  },
-  {
-    "id": "gn_e005527327304069",
-    "timestamp": "2026-11-25T04:25:35.000Z",
-    "score": 9,
-    "vendor": "OpenAI",
-    "category": "Research",
-    "title_th": "OpenAI พิสูจน์ทฤษฎีคณิตศาสตร์อายุ 57 ปีสำเร็จ",
-    "summary_th": "การพิสูจน์ค่า Matrix Multiplication Exponent (ω) ที่ 9/4 | เป็นก้าวสำคัญของอัลกอริทึมที่ส่งผลต่อประสิทธิภาพการคำนวณ | ใช้เป็นฐานความรู้ในการพัฒนาโมเดล AI ที่ประมวลผลเมทริกซ์ได้เร็วขึ้น",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qWlYxb0FaSy1BMDBLX1RjSWRQNXRwM2ZpdTJRMDlJWFg3MW5ud3BrbmZzdHQ2M0sydXdpRUhZMmJVTFU3T1V4RWRWdEd6QV9XSjlFWURFM0tQS0NoaFE?oc=5",
-    "deep_dive_th": {
-      "highlights": "หัวใจของงานคือการดันค่า Matrix Multiplication Exponent (ω) จาก ~2.371 ซึ่งเป็นสถิติเดิมสาย Coppersmith–Winograd + laser method ลงเหลือ 9/4 = 2.25 โดยค่าที่เป็นเศษส่วน “สะอาด” แบบนี้บ่งชี้ว่ามาจากกรอบเชิงพีคคณิต/กลุ่ม (group-theoretic) ใหม่ ไม่ใช่แค่การขัดพารามิเตอร์เชิงตัวเลขของอัลกอริทึมเดิม และเมื่อเทียบกับขอบล่างที่ทฤษฎีบังคับว่า ω ≥ 2 ก็เหลือช่องว่างให้ไปแค่ราวหนึ่งในสี่ของทาง จาก Strassen 2.807 ที่ใช้กันมาตั้งแต่ทศวรรษ 1960",
-      "pros_cons": "ข้อดีคือย่าุบช่องว่างระหว่างขอบบนกับขอบล่างลงครึ่งหนึ่ง และยืนยันว่ายังเป็นพื้นที่วิจัยที่ให้ผลตอบแทนสูงมาก คู่กับการที่ค่า 2.25 เป็นเป้าหมายที่วิเคราะห์และตรวจสอบง่ายกว่าค่าทศนิยมยาว ๆ ในอดีต ข้อจำกัดที่ต้องระวังคือผลนี้เป็น asymptotic complexity เท่านั้น ทฤษฎีที่ชนะในกระดาษมักมาพร้อมค่าคงที่ซ่อนขนาดใหญ่ ทำให้ threshold ที่มันจะเร็วกว่า cuBLAS/tensor core จริงอาจอยู่ไกลกว่าขนาดที่ทีมไหนใช้ในงานจริง ดังนั้นอย่าคาดหวัง speedup ทันที และควรรอ peer review หรือการ formalize ด้วย Lean/Coq ก่อนถือเป็นข้อสรุปที่ปิดครบ",
-      "actionable": "วิธีใช้ให้ได้ผลจริงในระยะนี้ไม่ใช่การนำ 9/4 ไปเขียน kernel แต่คือสร้าง baseline_recursive Strassen-style blocking บน Triton/CUTLASS แล้ว sweep ขนาด n จาก 1024 ถึง 8192 เพื่อวัด crossover threshold บนฮาร์ดแวร์ของตัวเอง Use case ที่คุ้มที่สุดคือ batched GEMM ขนาดใหญ่ใน recommendation/embedding training, dense attention ฟอร์ม O(n³) และ scientific computing แบบ dense solver ส่วนต่อยอดระยะยาวที่คุ้มลงทุน คือต่อยอด pipeline LLM + formal prover เพื่อตรวจและขยายผลพิสูจน์ใหม่ ๆ พร้อมเก็บเป็น dataset สำหรับ fine-tune และเชื่อมเข้ากับ compiler pass ที่เลือก algorithm ตาม matrix size โดยอัตโนมัติ"
     }
   }
 ]
