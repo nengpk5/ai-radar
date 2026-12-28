@@ -1,5 +1,25 @@
 [
   {
+    "id": "hn_51080837",
+    "timestamp": "2026-12-28T02:32:15.000Z",
+    "score": 6,
+    "vendor": "Anthropic",
+    "category": "Dev Tool",
+    "title_th": "Anthropic แจงเหตุใส่โค้ดทดสอบใน Claude Desktop เพื่อป้องกันการซื้อขายบัญชี",
+    "summary_th": "ระบบตรวจสอบความปลอดภัยและพฤติกรรมการใช้งานใน Claude Desktop เพื่อป้องกันฟาร์มบัญชี | ช่วยให้แพลตฟอร์มป้องกันการใช้งานผิดนโยบายได้ดีขึ้นโดยไม่กระทบข้อมูลแชทส่วนตัว | ใช้เป็นกรณีศึกษาในการออกแบบระบบป้องกันการละเมิดลิขสิทธิ์และการแชร์บัญชีสำหรับแอปพลิเคชัน AI",
+    "url": "https://twitter.com/addyosmani/status/2137276318526148657"
+  },
+  {
+    "id": "hn_51079145",
+    "timestamp": "2026-12-27T22:55:25.000Z",
+    "score": 7,
+    "vendor": "DeepSeek",
+    "category": "Dev Tool",
+    "title_th": "เทคนิคการรันและปรับแต่งโมเดล DeepSeek-v4.1-Flash บน GPU GB10 เดี่ยว",
+    "summary_th": "แนวทางการปรับแต่งการอนุมาน (Inference) โมเดล DeepSeek บนฮาร์ดแวร์ประมวลผลเดี่ยว | รันโมเดลขนาดใหญ่ได้อย่างมีประสิทธิภาพและประหยัดต้นทุนฮาร์ดแวร์มากขึ้น | นำไปประยุกต์ใช้ตั้งค่าระบบ Local LLM หรือปรับแต่งสถาปัตยกรรมสำหรับงานประมวลผลความเร็วสูงได้",
+    "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/"
+  },
+  {
     "id": "gn_b76f4f4bf206df8c",
     "timestamp": "2026-12-27T21:56:34.000Z",
     "score": 8,
@@ -2558,30 +2578,5 @@
     "title_th": "Bare Metal Qwen รันโมเดลภาษาบนฮาร์ดแวร์โดยตรงแบบไม่มี OS",
     "summary_th": "คือโปรเจกต์ทดลองรันโมเดล Qwen LLM บน Bare-metal หรือระดับฮาร์ดแวร์โดยไม่ผ่านระบบปฏิบัติการ | ดีกว่าเดิมยังไง ลด Overhead ของ OS ทำให้รีดประสิทธิภาพฮาร์ดแวร์และการประมวลผลออกมาได้สูงสุด | นำไปศึกษาเชิงลึกเกี่ยวกับการรัน LLM บน Edge devices หรือฮาร์ดแวร์เฉพาะทาง",
     "url": "https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os"
-  },
-  {
-    "id": "hn_50611593",
-    "timestamp": "2026-11-23T14:02:15.000Z",
-    "score": 7,
-    "vendor": "Tooling",
-    "category": "Dev Tool",
-    "title_th": "Agent Skill ใหม่สำหรับการ optimize โค้ดด้วยสมมติฐานที่พิสูจน์หักล้างได้",
-    "summary_th": "คือทักษะเสริมสำหรับ AI Agent ในการปรับปรุงโค้ดโดยตั้งสมมติฐานและทดสอบเพื่อหาข้อผิดพลาดอย่างเป็นระบบ | ดีกว่าเดิมยังไง ช่วยลดการแก้โค้ดแบบสุ่ม และเพิ่มความน่าเชื่อถือในการ refactor โค้ดอัตโนมัติ | นำไปติดตั้งให้ AI Agent ในระบบ CI/CD เพื่อช่วยตรวจและแก้บั๊กได้อย่างแม่นยำขึ้น",
-    "url": "https://chszlab.github.io/AgenticAlgorithmEngineering/"
-  },
-  {
-    "id": "gn_b076619196e0060e",
-    "timestamp": "2026-11-25T16:26:59.000Z",
-    "score": 8,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "กรณีศึกษาใช้ทีม Claude Agent ไมเกรตระบบ API จาก Python สู่ Rust",
-    "summary_th": "คือการใช้ทีม Claude Agents ช่วยตรวจสอบและแก้ไขความแตกต่างระหว่าง API เดิม (Python) กับระบบใหม่ (Rust) | ช่วยลดเวลาและข้อผิดพลาดในการแปลโค้ดขนาดใหญ่ข้ามภาษาได้อย่างแม่นยำ | นำไปประยุกต์ใช้เป็นแนวทางทำ Large-scale Code Migration หรือ Refactoring อัตโนมัติในโปรเจกต์จริง",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PdzhXSE9qNXNzMVpkUU9Hek1CZ2J4ZnRvdGo3cVFZcnRQWXR2MUNtbXRpVG5Dby1la3lINmJ6S1ppSzNqUXByWVE1LWk5Y2tuOHpicHliUlRKbHNYMzNIa19R?oc=5",
-    "deep_dive_th": {
-      "highlights": "จุดเปลี่ยนคือการเลิกมอง Code Migration เป็นงานแปลทีละไฟล์ แล้วมาเป็น multi-agent pipeline ที่แยกบทบาท (อ่าน contract ฝั่ง Python / เขียน Rust แบบ idiomatic / รัน differential test เทียบพฤติกรรม) และวน loop ด้วย signal จริง จาก cargo check, clippy และ test result แทนการปล่อยให้โมเดลเดาเองรอบเดียว จุดที่ทำให้แม่นขึ้นคือ ownership/borrow checker กับ error handling แบบ Result ของ Rust ทำหน้าที่เป็น compiler-enforced gate ที่จับ semantic drift ได้ก่อนถึง runtime ซึ่ง Python จับไม่ได้เลย จึงต้องปรับมุมมองจาก line-by-line translation เป็น behavioral parity ที่ agent ต้องรักษาผลลัพธ์ที่ API boundary ให้เท่ากัน รวม ordering, ชนิด error และ edge case ไม่ใช่รักษาโครงสร้างโค้ดเดิม",
-      "pros_cons": "ข้อดีคือ agents รันงาน repetitive ขนาดใหญ่ได้ขนานและลดภาระ human review diff อย่างมีนัยสำคัญ เพราะ compiler กับ parity test ทำหน้าที่เป็น oracle ที่ตรวจอัตโนมัติ ทำให้เกิด tight feedback loop ที่ manual migration ไม่มีมา ข้อจำกัดที่ควรระวังคือ semantic gap ระหว่างสองภาษา เช่น dynamic typing, exception กับ Result/Option, dict ordering, integer overflow และ float behavior ซึ่ง agent มักแก้โดยเน้นให้ compile ผ่านมากกว่ารักษา behavior เดิม และอีกชุดคือ non-determinism, ต้นทุน token, crate/API ที่ hallucinate และ supply-chain risk จาก dependency ใหม่ ดังนั้นไม่ควรให้ merge ลง production อัตโนมัติโดยไม่มี golden test suite กับ human sign-off",
-      "actionable": "เริ่มจากสร้าง characterization tests ก่อน แล้วต่อยอดเป็น differential harness ที่ใช้ fixtures ชุดเดียวกันรันทั้ง pytest และ cargo test แล้ว normalize ผลลัพธ์เป็น JSON ก่อนค่อย diff กัน เป็น hard gate ใน CI ใช้ strangler pattern ผ่าน PyO3/maturin ย้ายทีละ module โดยคง API เดิมไว้ แล้ววัดผลด้วย benchmark ก่อนเลื่อน traffic จริง ไอเดียต่อยอด ให้ agent สกัด API contract ไปเป็น OpenAPI/JSON Schema เป็นฐาน truth ผลิต Rust trait stub จาก contract แล้วบังคับวนด้วย cargo clippy -D warnings, cargo fuzz (หรือ miri หากมี unsafe) จนกว่าจะผ่านทั้งหมด"
-    }
   }
 ]
