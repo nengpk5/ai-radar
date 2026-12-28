@@ -1,5 +1,35 @@
 [
   {
+    "id": "hn_51086720",
+    "timestamp": "2026-12-28T12:43:26.000Z",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Dev Tool",
+    "title_th": "FastAPI รองรับ Model Context Protocol (MCP) อย่างเป็นทางการแล้ว",
+    "summary_th": "ฟีเจอร์ใหม่ที่ทำให้ FastAPI สามารถสร้างและเชื่อมต่อกับ Model Context Protocol (MCP) ได้อย่างง่ายดายผ่าน FastMCP | ช่วยให้นักพัฒนาสร้าง AI Agents ที่เชื่อมต่อกับ API ภายนอกได้รวดเร็วและเป็นมาตรฐานยิ่งขึ้น | นำไปประยุกต์ใช้สร้าง Tool Server สำหรับ Claude หรือ LLM ตัวอื่นๆ ได้ทันที",
+    "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+    "deep_dive_th": {
+      "highlights": "FastAPI รองรับ Model Context Protocol (MCP) อย่างเป็นทางการผ่าน FastMCP ช่วยลด boilerplate ในการสร้างและเชื่อมต่อ MCP server สถาปัตยกรรมใหม่นี้ออกแบบมาให้สร้าง Tool Server สำหรับ Claude และ LLM อื่นๆ ได้ทันที",
+      "pros_cons": "ข้อดีหลักคือพัฒนา AI Agent ที่เชื่อมต่อ API ภายนอกได้รวดเร็วและเป็นมาตรฐานกลาง ข้อจำกัดคือฟีเจอร์ยังใหม่ ควรทดสอบความเสถียรและเรื่องการตรวจสอบสิทธิ์ก่อนนำไปใช้จริงบน Production",
+      "actionable": "เริ่มทดลองสร้าง MCP tool server ด้วย FastMCP จากเอกสารทางการ แล้วเชื่อมต่อกับ Claude Desktop หรือแอป LLM ของคุณ ไอเดียต่อยอดคือห่อ API ภายในองค์กรให้อยู่ในรูป MCP tools ให้นักพัฒนาและ AI Engineer เรียกใช้ผ่าน Agent ได้สะดวก"
+    }
+  },
+  {
+    "id": "gn_a492d1f1cfec1d31",
+    "timestamp": "2026-12-28T18:38:43.000Z",
+    "score": 8,
+    "vendor": "OpenAI",
+    "category": "Model Release",
+    "title_th": "ChatGPT เปิดตัวระบบพรีวิวและพัฒนาแอพ iOS บนคลาวด์ได้โดยไม่ต้องใช้ Xcode",
+    "summary_th": "ฟังก์ชันใหม่ใน Codex Cloud ที่ช่วยให้นักพัฒนาสามารถเขียน บิ้วด์ และดูพรีวิวแอพ iPhone/iPad ได้ทันทีผ่านแชท | สะดวกกว่าเดิมเพราะไม่ต้องตั้งค่าเครื่องหรือติดตั้ง Xcode บนเครื่องคอมพิวเตอร์ | ใช้ในการ prototyping และพัฒนาแอพมือถือร่วมกับ AI ได้อย่างรวดเร็ว",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tamk1cnJzYURHTkZjYzBQbFZYejkxTE9raHhETnRfbjdiT1JKbnFoRmNZdVBkUzNJekZrbnlPRTJzNExQUk1KTFRxRmNEc1ZNTkU0UTl3NWxDRFpYa3lNQw?oc=5",
+    "deep_dive_th": {
+      "highlights": "ระบบ Codex Cloud ใหม่ช่วยให้เขียน สร้าง และพรีวิวแอพ iPhone/iPad ได้โดยตรงผ่านแชท โดยไม่ต้องติดตั้ง Xcode หรือตั้งค่าสภาพแวดล้อมบนเครื่องคอมพิวเตอร์ สถาปัตยกรรมแบบ cloud-native นี้ตัดขั้นตอนการเตรียมเครื่องออก ทำให้การทำ iterative prototyping เร็วขึ้นอย่างมีนัยสำคัญ",
+      "pros_cons": "ข้อดีหลักคือ ลดภาระการติดตั้ง Xcode และจัดการ provisioning profile ช่วยให้ทีมเริ่มต้นพัฒนาได้ภายในไม่กี่นาที ข้อจำกัดคือ การพึ่งพาคลาวด์อาจก่อให้เกิดความหน่วงและประเด็นเรื่องความปลอดภัยของโค้ด proprietor รวมถึงฟีเจอร์ native ลึกๆ หรือการเซ็นแอพเพื่อส่ง App Store อาจยังต้องใช้เครื่อง Mac จริงอยู่ดี",
+      "actionable": "เหมาะสำหรับสร้าง MVP หรือพรีวิว UI/UX ด้วย SwiftUI ผ่านคำสั่งในแชท ก่อนนำโค้ดที่ได้ไปรันบน Xcode จริงเพื่อทดสอบบนอุปกรณ์ นักพัฒนาสามารถจับคู่กับ GitHub Actions เพื่อสร้างไหลทำงาน CI/CD แบบ cloud-to-device ได้ทันที เหมาะทั้งทีมสตาร์ทอัพและ AI Engineer ที่ต้องการทดลองไอเดียแอพมือถืออย่างรวดเร็ว"
+    }
+  },
+  {
     "id": "hf_tencent_Hy4_1-flash",
     "timestamp": "2026-12-22T12:27:47.000Z",
     "score": 6,
@@ -2548,35 +2578,5 @@
     "title_th": "Gemini API CLI เครื่องมือใหม่ช่วยเชื่อมต่อ AI เข้ากับ Coding Agent",
     "summary_th": "เครื่องมือ Command Line สำหรับเรียกใช้โมเดล Gemini Neon และรุ่นอื่นๆ | ช่วยให้การเชื่อมต่อโมเดลเข้ากับ Agent ส่วนตัวทำได้ง่ายและรวดเร็วขึ้น | นำไปใช้ตั้งค่า Workflow การเขียนโค้ดอัตโนมัติผ่าน Terminal ได้ทันที",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwYkNYcldEM3A5WC1XN2tFRVZnUkZyV1VCRUs5UG0yaVpIYXVZTnk0RXFaVW0yRkk5dm5hX0NGTGpsUGNsdUFJNUtKVGhMWGt6SzgtQVRWZVo2Ni12NzJzbUdIdVl0dw?oc=5"
-  },
-  {
-    "id": "hn_50648050",
-    "timestamp": "2026-11-25T21:48:10.000Z",
-    "score": 8,
-    "vendor": "Anthropic",
-    "category": "Research",
-    "title_th": "เวอร์ชันย่อและกระชับขึ้นของการพิสูจน์โค้ด GRH Lean จาก Anthropic",
-    "summary_th": "คือเครื่องมือตรวจสอบความถูกต้องทางคณิตศาสตร์และโค้ดด้วย Lean theorem prover ที่ถูกปรับให้สั้นลง | ดีกว่าเดิมยังไง ช่วยให้เข้าใจและตรวจสอบ Formal verification ได้ง่ายและรวดเร็วขึ้น | นำไปใช้พัฒนา AI Agent ที่ต้องการความแม่นยำสูงระดับพิสูจน์ทฤษฎีได้",
-    "url": "https://github.com/lsernau/grh-lean",
-    "deep_dive_th": {
-      "highlights": "จุดเปลี่ยนหลักอยู่ที่การย่อ proof term ให้สั้นลงและเข้าสู่โหมด term-mode แทน tactic script ยาวๆ ซึ่งทำให้ขนาด proof object เล็กลง ทำให้ elaboration และเวลา compile เร็วขึ้นชัดเจน และ kernel ของ Lean ตรวจสอบได้ครบถ้วนเหมือนเดิมโดยไม่ต้องสละความน่าเชื่อถือ (no soundness trade-off) การเขียนแบบนี้ยังเงอวกว่ามาก เมื่อเทียบกับ proof ที่พัฒนาด้วย automation หนาๆ เพราะโครงสร้างการอ้างอิงของ dependent type ปรากฏชัดในตัว term โดยตรง สำหรับ AI-assisted proving จุดนี้สำคัญเพราะ proof term ที่กระชับหมายถึง search space ที่แคบลงและแยกวิเคราะห์ว่าโมเดลพลาดตรงไหนได้ง่ายขึ้น เมื่อเทียบกับการรีแจกจัด tactic ใหม่ทุกรอบ",
-      "pros_cons": "ข้อดีคือได้ความแม่นยำระดับพิสูจน์ได้จริง เพราะ Lean kernel เป็นผู้ตัดสินความถูกต้อง ไม่ใช่ตัวสร้างโค้ดหรือ LLM ทำให้เกิด trust boundary ที่ชัดเจนและเปิดกว้างต่อการเอา output ของโมเดลไปเป็น proof certificate ที่ machine-checkable ข้อจำกัดที่ต้องระวังคือมันเข้าถึงได้เฉพาะ property ที่สื่อกำหนดการ (specification) ได้เป็นเรขาคณิตเท่านั้น สิ่งที่เป็น non-determinism, I/O, latency หรือ distribution shift ของโมเดล ML ยังพิสูจน์ไม่ได้ และต้นทุนที่ซ่อนอยู่คือความเชี่ยวชาญ Lean, การปักหมุดเวอร์ชัน toolchain, กับปัญหา elaboration timeout หรือค่า search ที่แพงเกินจนหมดเวลาใน CI pipeline ก่อนได้ certificate",
-      "actionable": "ใช้รูปแบบ generate-and-verify loop คือให้โมเดลร่าง proof term แล้วส่ง error message ของ Lean กลับเข้าไปแก้ซ้ำจนผ่าน แล้วใช้ reward แบบ binary จาก kernel ทำ RLVR ต่อยอดได้เลย เหมาะกับ use case ที่ต้องการความแม่นยำสูง เช่น smart contract, crypto primitive, คอมไพเลอร์หรือ DSL ภายในองค์กร และ invariant ของ agent runtime ที่เป็น critical path แนวทางต่อยอดในอนาคตคือทำ treasure hunt บน proof ที่สั้นที่สุดของ invariant เดิม เพื่อวัดว่าโมเดลย่อ proof ได้เท่าไร ซึ่งเป็น proxy metric ที่ดีต่อต้นทุน gas verification หรือเวลา compile ของงานจริง"
-    }
-  },
-  {
-    "id": "hn_50601280",
-    "timestamp": "2026-11-22T16:44:48.000Z",
-    "score": 9,
-    "vendor": "OpenAI",
-    "category": "Benchmark",
-    "title_th": "GPT-6.2 Astra ทำลายสถิติ Code Golf ของวิศวกร Google ได้เป็นรุ่นแรก",
-    "summary_th": "คือโมเดล AI รุ่นใหม่ที่ทำคะแนน Benchmark ด้านการเขียนโปรแกรมแบบย่อส่วน (Code Golf) ชนะมนุษย์ที่เป็นผู้เชี่ยวชาญของ Google | ดีกว่าเดิมยังไง มีความสามารถในการเขียนโค้ดที่สั้น ฉลาด และมีประสิทธิภาพสูงล้ำหน้าไปอีกขั้น | นำไปประยุกต์ใช้เป็น Code Assistant ขั้นสูงสำหรับการ optimize โค้ดให้กระชับและรวดเร็ว",
-    "url": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard",
-    "deep_dive_th": {
-      "highlights": "จุดเด่นเชิงเทคนิคคือการทำคะแนน Code Golf ชนะวิศวกร Google เป็นรุ่นแรก ซึ่งสะท้อนความสามารถด้าน program synthesis และ token efficiency ที่สูงขึ้นกว่ารุ่นก่อน จากข้อมูลที่เปิดเผย ยังไม่มีการยืนยันสถาปัตยกรรมหรือจำนวนพารามิเตอร์ใหม่ จึงควรนิยามจุดเปลี่ยนในฐานะความสามารถที่วัดได้ใน benchmark เฉพาะทาง คือเขียนโค้ดสั้น ฉลาด และมีประสิทธิภาพสูงขึ้น",
-      "pros_cons": "ข้อดีคือใช้เป็น Code Assistant ระดับสูงเพื่อ optimize โค้ดให้กระชับ ลดความซับซ้อน และอาจลดค่าใช้จ่ายการรันในบาง workload ได้ ข้อจำกัดคือ Code Golf มักแลกความสั้นกับความทนทาน ความปลอดภัย และ maintainability ขณะที่ benchmark เดียวไม่การันตีผลบนโค้ดจริง ก่อนขึ้น Production ควร eval เพิ่มด้วย test, lint, security scan และ human review",
-      "actionable": "เริ่มทดลองบนโค้ด internal ที่มี test coverage ดี เช่น utility functions, data pipeline หรือ migration scripts แล้วเทียบความยาวโค้ด runtime และความถูกต้องกับ baseline สร้าง eval harness ที่วัด correctness, security, readability และ token cost ไม่ใช่แค่ code length; ไอเดียต่อยอดคือ agent ที่เสนอ diff โค้ดสั้นลงพร้อม benchmark ก่อน merge"
-    }
   }
 ]
