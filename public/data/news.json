@@ -1,5 +1,15 @@
 [
   {
+    "id": "hf_tencent_Hy4_1-flash",
+    "timestamp": "2026-12-22T12:27:47.000Z",
+    "score": 6,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "Tencent ปล่อยโมเดลใหม่ Hy4.1-flash บน HuggingFace",
+    "summary_th": "โมเดลประมวลผลแบบ image-text-to-text จาก Tencent ที่กำลังได้รับความนิยมสูงบน HuggingFace | มีความเร็วและประสิทธิภาพดีขึ้นในการจัดการข้อมูลหลายรูปแบบ | นำไปประยุกต์ใช้สร้างระบบ Multimodal Assistant หรือแอปพลิเคชันวิเคราะห์ภาพผสมข้อความ",
+    "url": "https://huggingface.co/tencent/Hy4.1-flash"
+  },
+  {
     "id": "hn_51080837",
     "timestamp": "2026-12-28T02:32:15.000Z",
     "score": 6,
@@ -2568,15 +2578,5 @@
       "pros_cons": "ข้อดีคือใช้เป็น Code Assistant ระดับสูงเพื่อ optimize โค้ดให้กระชับ ลดความซับซ้อน และอาจลดค่าใช้จ่ายการรันในบาง workload ได้ ข้อจำกัดคือ Code Golf มักแลกความสั้นกับความทนทาน ความปลอดภัย และ maintainability ขณะที่ benchmark เดียวไม่การันตีผลบนโค้ดจริง ก่อนขึ้น Production ควร eval เพิ่มด้วย test, lint, security scan และ human review",
       "actionable": "เริ่มทดลองบนโค้ด internal ที่มี test coverage ดี เช่น utility functions, data pipeline หรือ migration scripts แล้วเทียบความยาวโค้ด runtime และความถูกต้องกับ baseline สร้าง eval harness ที่วัด correctness, security, readability และ token cost ไม่ใช่แค่ code length; ไอเดียต่อยอดคือ agent ที่เสนอ diff โค้ดสั้นลงพร้อม benchmark ก่อน merge"
     }
-  },
-  {
-    "id": "hn_50648365",
-    "timestamp": "2026-11-25T22:15:34.000Z",
-    "score": 7,
-    "vendor": "OpenSource",
-    "category": "Dev Tool",
-    "title_th": "Bare Metal Qwen รันโมเดลภาษาบนฮาร์ดแวร์โดยตรงแบบไม่มี OS",
-    "summary_th": "คือโปรเจกต์ทดลองรันโมเดล Qwen LLM บน Bare-metal หรือระดับฮาร์ดแวร์โดยไม่ผ่านระบบปฏิบัติการ | ดีกว่าเดิมยังไง ลด Overhead ของ OS ทำให้รีดประสิทธิภาพฮาร์ดแวร์และการประมวลผลออกมาได้สูงสุด | นำไปศึกษาเชิงลึกเกี่ยวกับการรัน LLM บน Edge devices หรือฮาร์ดแวร์เฉพาะทาง",
-    "url": "https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os"
   }
 ]
