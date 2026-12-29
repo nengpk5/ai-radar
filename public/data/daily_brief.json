@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-28T07:01:34.210Z",
-  "date_th": "28 ธ.ค. 2569",
-  "headline_th": "โมเดล AI รุ่นใหม่เปิดให้ทดลองฟรีพร้อมแข่งคะแนนทดสอบดุเดือด และรันบน GPU เดียวได้ง่ายขึ้นแล้ววันนี้",
-  "trend_th": "เทรนด์หลักของวันนี้คือการเปิดให้เข้าถึงโมเดลขนาดใหญ่ได้ง่ายขึ้นควบคู่กับการเร่งประสิทธิภาพการอนุมานบนฮาร์ดแวร์จำกัด วิศวกร AI ควรติดตามทั้งโมเดลใหม่ที่แซงคู่แข่งในベンช์มาร์กและเทคนิคปรับแต่ง Inference เพื่อลดต้นทุนโครงสร้างพื้นฐาน",
+  "generated_at": "2026-12-29T07:28:03.057Z",
+  "date_th": "29 ธ.ค. 2569",
+  "headline_th": "ภาพรวม AI วันนี้: MCP โมเดลใหม่ และเครื่องมือพัฒนาแอพบนคลาวด์ที่วิศวกรต้องรู้",
+  "trend_th": "แนวโน้มวันนี้มุ่งสร้างระบบ Agent เชื่อมต่อเครื่องมือผ่าน MCP เป็นมาตรฐาน พร้อมกับการเปิดให้ใช้โมเดลใหม่และสภาพแวดล้อมพัฒนาบนคลาวด์เพื่อเร่ง Prototyping",
   "top_stories": [
     {
-      "title_th": "หลุดผลทดสอบ Grok 4.8 แซง Gemini และ Claude Opus บน Artificial Analysis",
-      "why_it_matters": "ชี้ให้เห็นว่าโมเดลขนาดใหญ่รุ่นใหม่กำลังไต่แซงคู่แข่งในทดสอบมาตรฐาน วิศวกรนำไปใช้อ้างอิงเลือกโมเดลและติดตามความก้าวหน้าของตลาด LLM",
+      "title_th": "FastAPI รองรับ Model Context Protocol (MCP) แล้ว",
+      "why_it_matters": "วิศวกรสามารถสร้าง AI Agent ที่เชื่อมต่อ API ภายนอกผ่านมาตรฐาน MCP ได้ทันที เหมาะสำหรับพัฒนา Tool Server ให้ Claude หรือ LLM อื่นๆ ใช้งานได้อย่างรวดเร็ว",
       "vendor": "OpenSource",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mN3dDeXdjRUJHZWg0MTdfckxhcXRVcUJ4cFZ0bnpkd0FEb2poZVZZeEZDTmlnQkgxc0tWYWVDbUFkVC1wejF2S0NtNjE2TjJkVDhBbE9nWEVQQlZqM2I2ZHZDTUNMQQ?oc=5"
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/"
     },
     {
-      "title_th": "DeepSeek V4.1 Flash และ Amazon Ergo 1.0 ให้ใช้ฟรีบน Perplexity",
-      "why_it_matters": "เปิดโอกาสให้ทดลองโมเดลช่วยเขียนโค้ดตัวใหม่โดยไม่ต้องเสียค่าใช้จ่าย เหมาะสำหรับนำไปเป็น AI Coding Assistant และทดสอบประสิทธิภาพในงานพัฒนาซอฟต์แวร์ทันที",
+      "title_th": "ChatGPT เปิดระบบพัฒนาแอพ iOS บนคลาวด์ไม่ต้องใช้ Xcode",
+      "why_it_matters": "ช่วยให้ทีม AI วิศวกรทดสอบและพรีวิวแอพมือถือผ่านแชทได้ทันที เหมาะสำหรับ Prototyping แอพที่เชื่อมต่อโมเดล AI โดยไม่ต้องติดตั้งเครื่องมือหนัก",
+      "vendor": "OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tamk1cnJzYURHTkZjYzBQbFZYejkxTE9raHhETnRfbjdiT1JKbnFoRmNZdVBkUzNJekZrbnlPRTJzNExQUk1KTFRxRmNEc1ZNTkU0UTl3NWxDRFpYa3lNQw?oc=5"
+    },
+    {
+      "title_th": "DeepSeek V4.1 Flash ใช้ฟรีบน Perplexity แล้ว",
+      "why_it_matters": "เปิดโอกาสให้วิศวกรทดสอบโมเดลใหม่สำหรับเขียนโค้ดโดยไม่เสียค่าใช้จ่าย เหมาะเป็น Code Assistant และทดสอบประสิทธิภาพในงานพัฒนาซอฟต์แวร์",
       "vendor": "DeepSeek",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FaDNwNDBJUkxwbVZ3WUFyLXRJbEpPeTBFaldZZkhRSG9Hd1d0QUlDbk9URTBYdUNzRjNFcUlxbzM5NEZ1Y2t5RkNGRWJpY0xDMHkxRmJnSzVmS19aN0d6Q1BZUms?oc=5"
-    },
-    {
-      "title_th": "เทคนิครัน DeepSeek-v4.1-Flash บน GPU GB10 เดี่ยวอย่างมีประสิทธิภาพ",
-      "why_it_matters": "แสดงแนวทางปรับแต่ง Inference ให้โมเดลขนาดใหญ่ทำงานบนฮาร์ดแวร์ตัวเดียว ลดต้นทุนและเหมาะสำหรับสร้างระบบ Local LLM หรือประมวลผลความเร็วสูงในองค์กร",
-      "vendor": "DeepSeek",
-      "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/"
     }
   ],
   "model_used": "nvidia/nemotron-3.5-super-vl:free"
