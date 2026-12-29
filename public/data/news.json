@@ -1,5 +1,15 @@
 [
   {
+    "id": "hf_neuphonic_neutts-mini-1",
+    "timestamp": "2026-12-15T14:57:55.000Z",
+    "score": 6,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "เปิดตัวโมเดล Text-to-Speech ใหม่ neuphonic/neutts-mini-1 บน Hugging Face",
+    "summary_th": "โมเดลแปลงข้อความ เป็นเสียงพูดขนาดเล็กที่กำลังได้รับความนิยมสูงบน Hugging Face | ทำงานได้เร็วและมีประสิทธิภาพมากขึ้นสำหรับการสังเคราะห์เสียง | นำไปประยุกต์ใช้สร้างเสียงพากย์ บอทตอบรับสาย หรือระบบ Assistant แบบเรียลไทม์",
+    "url": "https://huggingface.co/neuphonic/neutts-mini-1"
+  },
+  {
     "id": "hn_51086720",
     "timestamp": "2026-12-28T12:43:26.000Z",
     "score": 8,
@@ -2568,15 +2578,5 @@
       "pros_cons": "ข้อดีหลักคือความเร็วในการพัฒนาระบบวิเคราะห์ข้อมูลและเขียนโค้ดระดับ production ได้แม่นยำ ข้อจำกัดที่ต้องระวังคือต้นทุนการใช้งาน ความเสี่ยงเรื่อง hallucination ในข้อมูลอ้างอิง และควรมี human-in-the-loop ก่อนdeployจริง",
       "actionable": "นักพัฒนาสามารถทดลองเชื่อมต่อ API เข้ากับแหล่งข้อมูลเปิดภาครัฐ แล้วใช้ Claude เขียน pipeline ETL และสร้าง dashboard จำลองสถานการณ์จริง เหมาะเป็น coding agent ช่วยเขียน boilerplate ทดสอบหน่วยย่อย หรือสร้าง prototype ระบบวิเคราะห์ข้อมูลขนาดใหญ่ได้ทันที"
     }
-  },
-  {
-    "id": "gn_8533b4cdeccdf0c0",
-    "timestamp": "2026-11-25T20:01:50.000Z",
-    "score": 7,
-    "vendor": "Google",
-    "category": "Dev Tool",
-    "title_th": "Gemini API CLI เครื่องมือใหม่ช่วยเชื่อมต่อ AI เข้ากับ Coding Agent",
-    "summary_th": "เครื่องมือ Command Line สำหรับเรียกใช้โมเดล Gemini Neon และรุ่นอื่นๆ | ช่วยให้การเชื่อมต่อโมเดลเข้ากับ Agent ส่วนตัวทำได้ง่ายและรวดเร็วขึ้น | นำไปใช้ตั้งค่า Workflow การเขียนโค้ดอัตโนมัติผ่าน Terminal ได้ทันที",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwYkNYcldEM3A5WC1XN2tFRVZnUkZyV1VCRUs5UG0yaVpIYXVZTnk0RXFaVW0yRkk5dm5hX0NGTGpsUGNsdUFJNUtKVGhMWGt6SzgtQVRWZVo2Ni12NzJzbUdIdVl0dw?oc=5"
   }
 ]
