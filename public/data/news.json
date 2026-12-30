@@ -1,5 +1,15 @@
 [
   {
+    "id": "hf_sand-ai_MAGI-2",
+    "timestamp": "2026-12-20T10:55:29.000Z",
+    "score": 6,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "เปิดตัวโมเดล MAGI-2 สำหรับงาน Text-to-Video บน Hugging Face",
+    "summary_th": "โมเดลโอเพนซอร์สใหม่สำหรับการแปลงข้อความให้เป็นวิดีโอ (Text-to-Video) ที่กำลังได้รับความนิยมสูง | มีประสิทธิภาพดีขึ้นและสร้างภาพเคลื่อนไหวได้สมจริงกว่ารุ่นก่อนหน้า | นำไปประยุกต์ใช้สร้างสื่อวิดีโออัตโนมัติหรือต้นแบบงานแอนิเมชันได้",
+    "url": "https://huggingface.co/sand-ai/MAGI-2"
+  },
+  {
     "id": "bsky_bafyreifg2h4xybf4aaedrkutemshtw6p6n3fjmjhh74twh2wyajla75ujq",
     "timestamp": "2026-12-30T01:30:43.472Z",
     "score": 8,
@@ -2568,15 +2578,5 @@
     "title_th": "NVIDIA ปล่อยโมเดล Text-to-Image ตัวใหม่ Nemotron-Labs-Image-30B-A3B บน HuggingFace",
     "summary_th": "โมเดลสร้างรูปภาพจากข้อความขนาด 30B จาก NVIDIA ที่กำลังได้รับความนิยมสูงบน HuggingFace | ช่วยให้การสร้างภาพมีความแม่นยำและตอบสนองต่อPrompt ภาษาธรรมชาติได้ดีขึ้นตามมาตรฐานฮาร์ดแวร์ NVIDIA | นำไปใช้สร้างรูปภาพประกอบในงานออกแบบหรือทดลองรันโมเดล GenAI ท้องถิ่น",
     "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B"
-  },
-  {
-    "id": "hn_50657265",
-    "timestamp": "2026-11-26T17:11:29.000Z",
-    "score": 6,
-    "vendor": "Tooling",
-    "category": "Dev Tool",
-    "title_th": "Llama.cpp ออกแพตช์ปรับแต่งพิเศษสำหรับชิป AMD",
-    "summary_th": "ชุดอัปเดตแพตช์โค้ดใน Llama.cpp ที่ปรับแต่งการทำงานร่วมกับฮาร์ดแวร์ AMD โดยเฉพาะ | ช่วยเพิ่มประสิทธิภาพความเร็วในการรัน LLM บนการ์ดจอและซีพียู AMD ให้สูงขึ้น | นำไปใช้รันโมเดล Open Source บนเครื่อง Local ที่ใช้การ์ดจอ AMD ได้ลื่นไหลยิ่งขึ้น",
-    "url": "https://devnull.land/amd-specific-llama-cpp"
   }
 ]
