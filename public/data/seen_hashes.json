@@ -1,4 +1,11 @@
 [
+  "hn_51120843",
+  "hn_51121955",
+  "hn_51123829",
+  "bsky_bafyreidf2qczw7rmosevgaguiimx24kq2vd5wzpx7yn6cxcg2amwi42cz4",
+  "bsky_bafyreihzjl4j5c5zu4bldht5zz4cdjahclvc2ii2plkeywr3vcmgufij4m",
+  "gn_0d83e5b55705f995",
+  "gn_8c89403fdf869417",
   "hf_openbmb_MiniCPM-o-5_5",
   "hn_51120164",
   "hn_51119693",
@@ -491,12 +498,5 @@
   "gn_565ba587466de41b",
   "gn_6eef99312881a4d1",
   "gn_367b82b23635e168",
-  "gn_56416c72272cc9e9",
-  "or_openai_gpt-6_3-astra",
-  "or_openai_gpt-6_3-astra_batch",
-  "hf_ideogram-ai_Ideogram-4_6-dev-Comfy",
-  "hn_50857431",
-  "hn_50850418",
-  "hn_50859326",
-  "hn_50855968"
+  "gn_56416c72272cc9e9"
 ]
