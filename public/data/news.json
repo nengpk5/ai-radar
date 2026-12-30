@@ -1,5 +1,15 @@
 [
   {
+    "id": "hf_openbmb_MiniCPM-o-5_5",
+    "timestamp": "2026-12-28T07:14:29.000Z",
+    "score": 7,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "MiniCPM-o-5_5 โมเดล Any-to-Any แบบโอเพนซอร์ส",
+    "summary_th": "คืออะไร: โมเดล AI แบบ Any-to-Any จาก OpenBMB รองรับข้อความ รูปภาพ เสียง และวิดีโอในโมเดลเดียว\nดีกว่าเดิมยังไง: ทำงานครบวงจรในตัวเดียว เบา ประสิทธิภาพสูง รันบนอุปกรณ์ขอบได้ดี และเปิดซอร์สให้ใช้งานฟรี\nเอาไปใช้อะไรต่อได้: พัฒนาแอปมัลติมีเดีย ผู้ช่วยเขียนโค้ด หรือระบบโต้ตอบข้ามรูปแบบข้อมูลได้ทันที",
+    "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+  },
+  {
     "id": "hf_sand-ai_MAGI-2",
     "timestamp": "2026-12-20T10:55:29.000Z",
     "score": 6,
@@ -2568,15 +2578,5 @@
     "title_th": "เปิดตัว LingSante 3.1 Air VL โมเดลวิเคราะห์ภาพทางการแพทย์",
     "summary_th": "โมเดล Multimodal MoE ขนาด 124B (ทำงานจริง 5.5B) จาก inclusionAI สำหรับประมวลผลข้อความและภาพทางการแพทย์สูงสุด 16 ภาพพร้อมกัน | ทำงานเฉพาะทางด้านการแพทย์ได้ดีและมีประสิทธิภาพสูงขึ้น | นำไปพัฒนาแอปพลิเคชันช่วยวินิจฉัยโรค วิเคราะห์ผลสแกนหรือรูปภาพผิวหนังและอาหาร",
     "url": "https://openrouter.ai/inclusionai/lingsante-3.1-air-vl"
-  },
-  {
-    "id": "hf_nvidia_Nemotron-Labs-Image-30B-A3B",
-    "timestamp": "2026-09-24T21:13:25.000Z",
-    "score": 6,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "NVIDIA ปล่อยโมเดล Text-to-Image ตัวใหม่ Nemotron-Labs-Image-30B-A3B บน HuggingFace",
-    "summary_th": "โมเดลสร้างรูปภาพจากข้อความขนาด 30B จาก NVIDIA ที่กำลังได้รับความนิยมสูงบน HuggingFace | ช่วยให้การสร้างภาพมีความแม่นยำและตอบสนองต่อPrompt ภาษาธรรมชาติได้ดีขึ้นตามมาตรฐานฮาร์ดแวร์ NVIDIA | นำไปใช้สร้างรูปภาพประกอบในงานออกแบบหรือทดลองรันโมเดล GenAI ท้องถิ่น",
-    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B"
   }
 ]
