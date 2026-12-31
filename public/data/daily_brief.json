@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-30T06:55:19.795Z",
-  "date_th": "30 ธ.ค. 2569",
-  "headline_th": "Anthropic ปล่อย Claude 5.6, FastAPI รองรับ MCP ทางการ และ OpenAI ให้พรีวิวแอป iOS บนคลาวด์",
-  "trend_th": "วงการ AI วันนี้เน้นการยกระดับความสามารถของโมเดลรุ่นใหม่และการเชื่อมต่อระบบนิเวศการพัฒนาซอฟต์แวร์ให้รวดเร็วและเป็นมาตรฐานยิ่งขึ้น โดยเฉพาะการมาของโมเดลเรือธงตัวใหม่และมาตรฐาน MCP",
+  "generated_at": "2026-12-31T06:55:45.564Z",
+  "date_th": "31 ธ.ค. 2569",
+  "headline_th": "FastAPI รองรับ MCP เต็มรูปแบบ, MiniCPM-o-5_5 เปิดโมเดล Any-to-Any, และ ChatGPT ลุยพัฒนาแอพ iOS บนคลาวด์ไม่ต้องพึ่ง Xcode",
+  "trend_th": "วิศวกร AI กำลังเข้าสู่ยุคที่โมเดลเชื่อมต่อกับเครื่องมือภายนอกได้ง่ายขึ้นผ่านมาตรฐาน MCP พร้อมกับโมเดลมัลติมีเดียแบบโอเพนซอร์สที่เบาลงและรันบนอุปกรณ์ขอบได้จริง ทำให้การสร้าง AI Agent และแอปปัญญาประดิษฐ์แบบ end-to-end เร็วและเข้าถึงง่ายกว่าที่เคย",
   "top_stories": [
     {
-      "title_th": "เปิดตัว Claude Opus 5.6 และ Claude Sonnet 5.6 ยกระดับการเขียนโค้ดและวิเคราะห์",
-      "why_it_matters": "วิศวกร AI สามารถนำโมเดลใหม่ที่มีความแม่นยำสูงขึ้นนี้ไปใช้เป็น AI Agent ในการพัฒนาซอฟต์แวร์และวิเคราะห์ข้อมูลเชิงลึกที่ซับซ้อนได้อย่างมีประสิทธิภาพ",
-      "vendor": "Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqX2toX3lsTHNybnR3TWV4dWVfbjBUa21OZVRTV2k4REpUYlVBYzQ5MEhyX1FVc0g1dXNvZnMxbUdadzNEbVpFa25wLVY0blN2aDJfbWo3REV4QklxQUE?oc=5"
-    },
-    {
       "title_th": "FastAPI รองรับ Model Context Protocol (MCP) อย่างเป็นทางการแล้ว",
-      "why_it_matters": "ช่วยให้นักพัฒนาสามารถสร้าง AI Agents ที่เชื่อมต่อกับ API ภายนอกได้อย่างรวดเร็วและเป็นมาตรฐานผ่าน FastMCP สำหรับนำไปต่อยอดเป็น Tool Server",
+      "why_it_matters": "ช่วยให้สร้าง AI Agent ที่เชื่อมต่อ API ภายนอกได้เร็วขึ้นและเป็นมาตรฐาน เหมาะสำหรับพัฒนา Tool Server ให้ Claude หรือ LLM อื่นๆ ใช้งานได้ทันที",
       "vendor": "OpenSource",
       "url": "https://fastapi.tiangolo.com/tutorial/mcp/"
     },
     {
+      "title_th": "MiniCPM-o-5_5 โมเดล Any-to-Any แบบโอเพนซอร์ส",
+      "why_it_matters": "รองรับข้อความ รูปภาพ เสียง และวิดีโอในโมเดลเดียว เบาและมีประสิทธิภาพสูง เหมาะสำหรับพัฒนาแอปมัลติมีเดียและระบบโต้ตอบข้ามรูปแบบข้อมูลบนอุปกรณ์ขอบ",
+      "vendor": "OpenSource",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+    },
+    {
       "title_th": "ChatGPT เปิดตัวระบบพรีวิวและพัฒนาแอพ iOS บนคลาวด์ได้โดยไม่ต้องใช้ Xcode",
-      "why_it_matters": "ช่วยลดข้อจำกัดในการตั้งค่าสภาพแวดล้อมการพัฒนา ช่วยให้ทีมวิศวกรสามารถ Prototyping และสร้างแอปมือถือผ่านระบบคลาวด์ร่วมกับ AI ได้สะดวกรวดเร็วขึ้น",
+      "why_it_matters": "ให้นักพัฒนาตั้งแต่เขียนโค้ด 빌ด์ จนถึงพรีวิวแอพ iPhone/iPad ผ่านแชทได้ทันที ลดขั้นตอนตั้งค่าสภาพแวดล้อมและเร่งการทำ Prototyping แอปมือถือด้วย AI",
       "vendor": "OpenAI",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tamk1cnJzYURHTkZjYzBQbFZYejkxTE9raHhETnRfbjdiT1JKbnFoRmNZdVBkUzNJekZrbnlPRTJzNExQUk1KTFRxRmNEc1ZNTkU0UTl3NWxDRFpYa3lNQw?oc=5"
     }
   ],
-  "model_used": "gemini-3.5-flash-lite"
+  "model_used": "nvidia/nemotron-3.5-super-vl:free"
 }
