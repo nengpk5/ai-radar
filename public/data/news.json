@@ -1,5 +1,15 @@
 [
   {
+    "id": "gn_a6e7ea4c3aa14f6b",
+    "timestamp": "2026-12-30T23:32:52.000Z",
+    "score": 5,
+    "vendor": "Anthropic",
+    "category": "Research",
+    "title_th": "Anthropic ปรับทัพทีมวิจัย มุ่งเน้นความปลอดภัย AI เป็นเป้าหมายหลักในปีใหม่",
+    "summary_th": "การประกาศปรับยุทธศาสตร์ของ Anthropic โดยโยกย้ายนักวิจัยโมเดลระดับท็อปมาโฟกัสงานด้านความปลอดภัยและ Alignment อย่างเต็มตัว | ช่วยยกระดับความน่าเชื่อถือและการป้องกันช่องโหว่ความปลอดภัยของโมเดลตระกูล Claude ให้รัดกุมยิ่งขึ้น | นักพัฒนาควรเตรียมรับมือกับ Safety Guardrails และนโยบายควบคุมความปลอดภัยของ API ที่อาจมีความเข้มงวดมากขึ้นในอนาคต",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLZDQ4ME03a21rekdOa1VEQnEtSng3VWR1VGlSbENyM3VyWmw4dkFnbklWa2Yxc1VQM2czTFh3WExxb1hKdVdQM0VBUlhJRG5nNWE4cm5QNmtKYjdFTnc5bm93?oc=5"
+  },
+  {
     "id": "hn_51120843",
     "timestamp": "2026-12-30T16:34:35.000Z",
     "score": 6,
@@ -2557,21 +2567,6 @@
       "highlights": "เบาะแสจากผู้ทดสอบชี้ไปที่ความสามารถด้านการเขียนโค้ดและการให้เหตุผลหลายขั้นที่ฉลาดล้ำขึ้น โดยเด่นการรักษาบริบท (context coherence) และการวางแผนในลูป Agent ที่ длиน hơn จึงคาดว่าต้นทุนการ decompose งานหรือการ retry ใน orchestration จะลดลง จากโมเดลเดิมที่ต้องแตกงานย่อยหลายรอบ ส่วนการเปลี่ยนแปลงเชิงสถาปัตยกรรมที่คาดว่าจะสำคัญที่สุดคือประสิทธิภาพต่อ token ที่ดีขึ้น (ทำโจทย์เดียวกันด้วยเหตุผลและ tool call ที่น้อยลง) พร้อมความสามารถในการใช้งาน tool แบบต่อเนื่องที่ลื่นไหลขึ้น อย่างไรก็ดี ข้อมูลทั้งหมดยังเป็นสเปกที่ไม่ยืนยัน ตัวเลข benchmark, ขนาด context window และ latency ต้องรอประกาศอย่างเป็นทางการก่อนนำไปวางแผนงบประมาณ",
       "pros_cons": "ข้อดีหลักคือโมเดลความสามารถสูงช่วยลด prompt engineering และจำนวนขั้นตอนของ pipeline ลง โดยเฉพาะงาน code review, refactoring และงาน agent ที่ต้องตัดสินใจข้ามหลาย step ทำให้ fewer retries และ latency รวมต่องานถดลง ข้อจำกัดที่ควรระวังคือเป็นเพียงรายงานจากผู้ทดสอบและพฤติกรรมโมเดลอาจยังเปลี่ยนได้ ทำให้ eval suite ที่เคย pass อาจ regress และ prompt ที่ tune ไว้กับรุ่นเดิมอาจ over/under-follow คำสั่ง ควรตั้ง guardrail ทั้ง version pin, fallback model เมื่อเจอ rate limit หรือค่า latency สูงเกินเกณฑ์ และวัด cost-per-task จริงไม่ใช่ราคาต่อ token อย่างเดียว",
       "actionable": "เตรียม abstraction layer ให้ provider-agnostic (เช่น wrapper เดียวที่ swap model id ได้) แล้วสร้าง golden eval set จากงานจริง 50-100 เคส ได้แก่ SWE-bench-style patch generation, unit test generation และ multi-step tool-use flow เพื่อเทียบกับรุ่นปัจจุบันทั้ง pass rate, จำนวน tool call และ token ที่ใช้ แนะนำทำ canary rollout ด้วย shadow traffic หรือสลับเฉพาะ agent บางตัว (เช่น coding agent) ก่อนขยายทั้ง pipeline พร้อม re-tune system prompt และ temperature ใหม่ เพราะ instruction-following ที่เปลี่ยนไปทำให้ค่าที่ตั้งของเดิมไม่จำเป็นต้องดีที่สุด และระบุ use case ต่อยอดที่คุ้มที่สุดคือ code migration ข้าม framework, root-cause analysis จาก log ขนาดใหญ่ และงาน browser/computer-use agent ที่ต้องวางแผนย้อนกลับได้หลายรอบ"
-    }
-  },
-  {
-    "id": "bsky_bafyreiejzfgqtj4le7gs3bybmrhbk535eqzc23s46noudp7f7lu5wo22vi",
-    "timestamp": "2026-11-26T23:13:02.532267+00:00",
-    "score": 8,
-    "vendor": "Anthropic",
-    "category": "Research",
-    "title_th": "ก้าวสำคัญทางคณิตศาสตร์: พิสูจน์สมมติฐาน Riemann ได้สำเร็จด้วย Claude และ Lean",
-    "summary_th": "การค้นพบการพิสูจน์ทางคณิตศาสตร์ระดับโลกสำหรับสมมติฐาน Riemann โดยใช้ Claude ช่วยค้นหาและตรวจสอบความถูกต้องผ่าน Lean theorem prover | แสดงศักยภาพขั้นสูงในการทำ Formal verification และการแก้โจทย์คณิตศาสตร์ที่ซับซ้อนมากได้ | นำไปประยุกต์ใช้กับการตรวจสอบโค้ดและความถูกต้องของระบบซอฟต์แวร์ระดับ mission-critical ได้อย่างมั่นใจ",
-    "url": "https://bsky.app/profile/altryne.bsky.social/post/3n3asexavgi2y",
-    "deep_dive_th": {
-      "highlights": "จากข่าวนี้ จุดเด่นทางเทคนิคคือ Claude ถูกวางในลูป Formal Verification ร่วมกับ Lean โดยให้ตัวสร้างบทพิสูจน์และตัวตรวจสอบทำงานซ้ำแบบ closed-loop: โมเดลสร้าง/แก้ tactic, Lean ตรวจสอบสถานะบทพิสูจน์และคืน error กลับมาแก้ไข ต่างจาก LLM คณิตศาสตร์แบบเดิมที่มักให้ผลลัพธ์อย่างไม่เป็นทางการและอาจผิดพลาดได้ จุดเปลี่ยนสำคัญคือการใช้ proof state เป็น feedback signal ซึ่งลด hallucination และเพิ่มความน่าเชื่อถือของบทพิสูจน์ที่ผ่าน kernel ของ Lean",
-      "pros_cons": "ข้อดีหลักคือความถูกต้องสามารถตรวจสอบได้โดยกลไกของ Lean ไม่ใช่แค่ความเห็นของโมเดล ทำให้เกิดบทพิสูจน์ที่นำกลับมาใช้และตรวจสอบซ้ำได้ และต่อยอดสู่การสร้าง proof obligation สำหรับโค้ด mission-critical ได้ ข้อจำกัดคือขั้นตอน formalization ยังต้องอาศัยความเชี่ยวชาญ Lean และการค้นหา tactic อาจมีต้นทุนคอมพิวเตอร์สูง สิ่งที่ควรระวังคือบทพิสูจน์จะถูกต้องเท่าที่ axiom, specification และ assumptions ถูกต้องด้วย จึงต้องตรวจสอบ scope และไม่ควรสรุปว่าระบบซอฟต์แวร์ทั้งระบบปลอดภัยอัตโนมัติ",
-      "actionable": "แนะนำให้ทดลองสร้าง pipeline ใน CI ที่แปลงข้อกำหนดสำคัญหรือ invariant ของโมดูลเป็นข้อเรียกร้องของ Lean แล้วให้ Claude เสนอ tactic โดยมี Lean เป็นผู้ตัดสินทุกครั้ง พร้อมจำกัดงบการค้นหาและบันทึก trace เพื่อวัดอัตราความสำเร็จ ต่อยอดได้เร็วที่สุดกับ use case อย่าง state machine, สัญญาอัจฉริยะ, โปรโตคอลความปลอดภัย และ critical section ของ embedded systems โดยยึดแนวทาง human-in-the-loop เพื่อตรวจ spec และ axiom ก่อนนำไปใช้จริง"
     }
   }
 ]
