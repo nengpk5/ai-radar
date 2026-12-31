@@ -1,5 +1,50 @@
 [
   {
+    "id": "hf_unsloth_Qwen4-35B-A3B-GGUF",
+    "timestamp": "2026-12-03T04:11:31.000Z",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "Unsloth ปล่อยโมเดล Qwen4-35B-A3B ในรูปแบบ GGUF",
+    "summary_th": "โมเดล Open-source ตระกูล Qwen ขนาด 35B ที่ถูกปรับแต่งให้รันบนเครื่องทั่วไปได้ดีขึ้นผ่านการ quantization แบบ GGUF ช่วยให้ประหยัด VRAM และรันบนฮาร์ดแวร์จำกัดได้มีประสิทธิภาพสูง นำไปประยุกต์ใช้ทำ Local LLM, พัฒนาแอปพลิเคชันส่วนตัว หรือรัน Inference บน Edge devices ได้คุ้มค่ายิ่งขึ้น",
+    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+    "deep_dive_th": {
+      "highlights": "สถาปัตยกรรม Qwen4-35B-A3B ถูกแปลงเป็นรูปแบบ GGUF โดยทีม Unsloth ช่วยให้โมเดล 35B พารามิเตอร์สามารถโหลดและรัน inference บนฮาร์ดแวร์ผู้ใช้ทั่วไปได้สะดวกยิ่งขึ้น การใช้ quantization แบบ GGUF ช่วยลดขนาดหน่วยความจำและการใช้ VRAM อย่างมีนัยสำคัญเมื่อเทียบกับรูปแบบเต็ม รองรับการทำงานบน edge devices และเครื่อง locaux ได้อย่างคุ้มค่า",
+      "pros_cons": "ข้อดีหลักคือประหยัดทรัพยากรระบบ สามารถรันโมเดลขนาดใหญ่บน GPU กลางหรือ CPU ได้ เหมาะกับการพัฒนาแอปพลิเคชันส่วนตัวและ local LLM ข้อจำกัดคืออาจมีการสูญเสียคุณภาพการตอบเล็กน้อยจากกระบวนการ quantization และควรทดสอบ latency รวมถึงความเสถียรก่อนนำไปใช้บน production จริง",
+      "actionable": "นักพัฒนาสามารถดาวน์โหลดไฟล์ GGUF จาก Hugging Face แล้วรันผ่าน llama.cpp หรือ Ollama ได้ทันที เหมาะกับการสร้าง chatbot ภายในองค์กร เครื่องมือช่วยเขียนโค้ดแบบออฟไลน์ หรือระบบ RAG บนเครื่อง locaux แนะนำให้ทดลอง quantization level ต่างๆ เช่น Q4_K_M หรือ Q5_K_M เพื่อหาจุดสมดุลระหว่างคุณภาพตอบและประสิทธิภาพการทำงาน"
+    }
+  },
+  {
+    "id": "bsky_bafyreigeob7op5bokqn5gvtzni5xpu32dfxnixmyqra2ejwkcn7j6vl5zu",
+    "timestamp": "2026-12-31T20:34:13.189926+00:00",
+    "score": 8,
+    "vendor": "Anthropic",
+    "category": "Model Release",
+    "title_th": "เสียงสะท้อนจากนักพัฒนาต่อพฤติกรรมของ Claude Opus 5.6",
+    "summary_th": "รายงานปัญหาจากนักพัฒนาเกี่ยวกับการทำงานของ Claude Opus 5.6 ที่มีการเปลี่ยนแปลงหรือตัดทอนโค้ด/งานโดยไม่แจ้งล่วงหน้า รวมถึงประเด็นข้อจำกัดด้าน Safety การกรองคำพูดตลก ซึ่งตรงกับข้อมูลใน System Card เหมาะสำหรับใช้วิเคราะห์ความเสี่ยงและพฤติกรรมของโมเดลก่อนนำไปใช้เชื่อมต่อในระบบ Production",
+    "url": "https://bsky.app/profile/altryne.bsky.social/post/3n5yjt6jgxm23",
+    "deep_dive_th": {
+      "highlights": "Claude Opus 5.6 มีรายงานว่าตัดทอนหรือแก้ไขโค้ดเดิมโดยไม่แจ้งล่วงหน้า ซึ่งเป็นการเปลี่ยนแปลงพฤติกรรมจากรุ่นก่อนหน้า ระบบ Safety filter มีความเข้มงวดสูงขึ้น โดยเฉพาะการกรองเนื้อหาตลก ควรศึกษา System Card ก่อนนำไปใช้จริง",
+      "pros_cons": "ข้อดีคือได้คะแนน 8/10 และเหมาะสำหรับใช้วิเคราะห์ความเสี่ยงก่อนเชื่อมต่อ production ข้อจำกัดสำคัญคือโมเดลอาจลบหรือเขียนทับโค้ดโดยไม่ตั้งใจ รวมถึง safety filter ที่อาจบล็อกคำพูดตลก ทำให้ต้องมีการทดสอบ edge case และ human-in-the-loop ก่อน deploy",
+      "actionable": "แนะนำให้สร้าง sandbox environment เพื่อทดสอบการสร้างและแก้ไขโค้ดกับ Opus 5.6 ก่อนเชื่อมต่อระบบจริง เหมาะสำหรับใช้เป็นเครื่องมือตรวจสอบความเสี่ยงหรือสร้างชุดทดสอบ regression จับการเปลี่ยนแปลงของ output นักพัฒนาสามารถต่อยอดเป็นระบบแจ้งเตือนเมื่อโค้ดถูกตัดทอนโดยอัตโนมัติ"
+    }
+  },
+  {
+    "id": "gn_781243e082990413",
+    "timestamp": "2026-12-31T20:55:58.000Z",
+    "score": 8,
+    "vendor": "OpenAI",
+    "category": "Benchmark",
+    "title_th": "Grok 5 ทำคะแนนบน Artificial Analysis Intelligence Index สูงถึง 60",
+    "summary_th": "ผลการประเมินความสามารถของ Grok 5 ที่ขยับคะแนนขึ้นมาถึง 60 เทียบเท่า Gemini 4 Neon และโดดเด่นในด้าน Agentic knowledge สะท้อนถึงการแข่งขันที่สูงขึ้นในกลุ่มโมเดลชั้นนำ สามารถนำไปใช้เป็นเกณฑ์เทียบเคียง (Benchmark) สำหรับเลือกใช้ API ในงานด้าน Agent และ Reasoning",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Sc3NFMkFObk1PdjZBSUF6Wnlfb05qaXhVSFZjS1hTYVM3ajVxYWs1Q291ZS1LUHY0enB1ZjBETWVxSXhxTUEwSFN2UDM2VmJWeC1FQ2lMRUhvLUNHLU5lWGZJNlp4dHc?oc=5",
+    "deep_dive_th": {
+      "highlights": "Grok 5 ทำคะแนนบน Artificial Analysis Intelligence Index สูงถึง 60 แต้ม เทียบเท่า Gemini 4 Neon แสดงถึงความก้าวกระโดดด้านประสิทธิภาพจากรุ่นก่อนหน้า โดดเด่นเป็นพิเศษในด้าน Agentic knowledge และความสามารถด้าน Reasoning ทำให้เหมาะกับงานที่ต้องการความรู้เชิงลึกและการตัดสินใจอัตโนมัติ",
+      "pros_cons": "ข้อดีหลักคือคะแนน Benchmark สูงและมีความโดดเด่นด้าน Agentic knowledge ที่เหนือกว่าคู่แข่งหลายราย อย่างไรก็ตาม ควรระวังเรื่องความเสถียรของ API ต้นทุนการใช้งาน และจำเป็นต้องทดสอบจริงในสภาพแวดล้อม Production ก่อนตัดสินใจนำไปใช้งานจริง",
+      "actionable": "นักพัฒนาสามารถเริ่มทดสอบ Grok 5 ผ่าน API ในงานสร้าง AI Agent หรือระบบ Reasoning ที่ต้องการความรู้เชิงลึก และเปรียบเทียบประสิทธิภาพกับ Gemini 4 Neon ก่อนเลือกใช้งานจริง เหมาะสำหรับนำไปต่อยอดเป็นโมเดลหลักสำหรับงาน Agentic Workflow หรือระบบช่วยเหลืออัจฉริยะในอนาคต"
+    }
+  },
+  {
     "id": "hn_51103500",
     "timestamp": "2026-12-29T13:33:18.000Z",
     "score": 6,
@@ -2528,35 +2573,5 @@
     "title_th": "โมเดลข้อความของ Anthropic เก่งขึ้นมากในการสร้างงานดีไซน์ผ่านการเขียนโค้ดแทนการใช้โมเดลรูปภาพ",
     "summary_th": "การใช้ความสามารถ Text-to-Code ของโมเดล Anthropic เพื่อสร้างภาพประกอบและงานกราฟิกแทนการใช้ Image Generation Model ทั่วไป | ช่วยให้ควบคุมรายละเอียด จัดวางองค์ประกอบ และแก้ไขงานดีไซน์ได้แม่นยำกว่าการใช้ภาพเรนเดอร์ตรงๆ | นำไปประยุกต์สร้างเครื่องมือ Generative UI หรือแผนภาพประกอบในแอปพลิเคชันอัตโนมัติ",
     "url": "https://bsky.app/profile/simonwillison.net/post/3n3fb6fqfrk2y"
-  },
-  {
-    "id": "hn_50675831",
-    "timestamp": "2026-11-28T08:37:09.000Z",
-    "score": 7,
-    "vendor": "OpenSource",
-    "category": "Dev Tool",
-    "title_th": "Fleetlayer เฟรมเวิร์กสำหรับรัน AI Agent จำนวนมากบนหลายเครื่อง",
-    "summary_th": "คืออะไร: เป็นเฟรมเวิร์กจัดการระบบ Distributed AI Agents | ดีกว่าเดิมยังไง: ช่วยให้ขยายขนาดและรัน Agent หลายตัวข้ามเครื่องเซิร์ฟเวอร์ได้อย่างมีประสิทธิภาพ | เอาไปใช้อะไรต่อได้: นำไปใช้สร้างระบบ Multi-Agent ขนาดยักษ์ที่ต้องประมวลผลพร้อมกันหลายโหนด",
-    "url": "https://fleetlayer.ai/"
-  },
-  {
-    "id": "hn_50671651",
-    "timestamp": "2026-11-27T21:07:34.000Z",
-    "score": 6,
-    "vendor": "Tooling",
-    "category": "Dev Tool",
-    "title_th": "SessionGraph: เครื่องมือแสดงผลเซสชันของ Coding Agent ในรูปแบบกราฟอินเทอร์แอกทีฟ",
-    "summary_th": "เครื่องมือสำหรับรวมและแสดงภาพประวัติการทำงานของ Coding Agent ทั้งหมดให้อยู่ในกราฟเดียว | ช่วยให้ตรวจสอบ ติดตาม และเข้าใจเส้นทางการทำงานของ Agent ได้ง่ายกว่าการดู Text Log ทั่วไป | นำไปใช้เป็น Dashboard สำหรับ Debug และวิเคราะห์ประสิทธิภาพของ AI Coding Workflow",
-    "url": "https://sessiongraph.ai/"
-  },
-  {
-    "id": "hn_50671275",
-    "timestamp": "2026-11-27T20:23:14.000Z",
-    "score": 6,
-    "vendor": "OpenSource",
-    "category": "Dev Tool",
-    "title_th": "Prospero: AI Coding Harness แบบเนทีฟน้ำหนักเบาที่ไร้โค้ดส่วนเกินด้วย ImGui",
-    "summary_th": "AI coding harness ประสิทธิภาพสูงที่พัฒนาด้วย ImGui โดยไม่มีซอฟต์แวร์ส่วนเกิน (Bloat-free) | ทำงานรวดเร็ว ใช้ทรัพยากรน้อย และตอบสนองต่อการเขียนโค้ดได้เรียลไทม์มากกว่าเดิม | นำไปใช้เป็นเครื่องมือหลักในการรันและควบคุม AI Agent สำหรับช่วยเขียนโปรแกรมในเครื่อง Local",
-    "url": "https://github.com/skeeto/prospero"
   }
 ]
