@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-31T06:55:45.564Z",
-  "date_th": "31 ธ.ค. 2569",
-  "headline_th": "FastAPI รองรับ MCP เต็มรูปแบบ, MiniCPM-o-5_5 เปิดโมเดล Any-to-Any, และ ChatGPT ลุยพัฒนาแอพ iOS บนคลาวด์ไม่ต้องพึ่ง Xcode",
-  "trend_th": "วิศวกร AI กำลังเข้าสู่ยุคที่โมเดลเชื่อมต่อกับเครื่องมือภายนอกได้ง่ายขึ้นผ่านมาตรฐาน MCP พร้อมกับโมเดลมัลติมีเดียแบบโอเพนซอร์สที่เบาลงและรันบนอุปกรณ์ขอบได้จริง ทำให้การสร้าง AI Agent และแอปปัญญาประดิษฐ์แบบ end-to-end เร็วและเข้าถึงง่ายกว่าที่เคย",
+  "generated_at": "2027-01-01T07:18:47.379Z",
+  "date_th": "1 ม.ค. 2570",
+  "headline_th": "AI วิ่งสู่โมเดลประหยัดต้นทุนแรงกว่ารุ่นใหญ่ ขณะวิศวกรจับตาเสถียรภาพระบบผลิตและความเป็นส่วนตัว",
+  "trend_th": "โมเดลโอเพンソสขนาดเล็กเริ่มรีดประสิทธิภาพแซงโมเดลขนาดใหญ่ในงานเขียนโค้ด ขณะเครื่องมือจัดตาราง Agent แบบ Self-hosted และประเด็นความปลอดภัยข้อมูลกลายเป็นปัจจัยสำคัญในการนำ AI ไปใช้จริง",
   "top_stories": [
     {
-      "title_th": "FastAPI รองรับ Model Context Protocol (MCP) อย่างเป็นทางการแล้ว",
-      "why_it_matters": "ช่วยให้สร้าง AI Agent ที่เชื่อมต่อ API ภายนอกได้เร็วขึ้นและเป็นมาตรฐาน เหมาะสำหรับพัฒนา Tool Server ให้ Claude หรือ LLM อื่นๆ ใช้งานได้ทันที",
+      "title_th": "โมเดลต้นทุนต่ำ 3 ตัวแซง Claude Opus 5.5 บนงานเขียนโค้ด 28 งาน",
+      "why_it_matters": "ช่วยลดค่าใช้จ่าย API และเพิ่มความเร็วในระบบ Agent เขียนโค้ด วิศวกรควรทดสอบนำไปใช้แทนโมเดลแพงในงานพัฒนาทั่วไป",
       "vendor": "OpenSource",
-      "url": "https://fastapi.tiangolo.com/tutorial/mcp/"
+      "url": "https://pathguided.com/reports/workhorses"
     },
     {
-      "title_th": "MiniCPM-o-5_5 โมเดล Any-to-Any แบบโอเพนซอร์ส",
-      "why_it_matters": "รองรับข้อความ รูปภาพ เสียง และวิดีโอในโมเดลเดียว เบาและมีประสิทธิภาพสูง เหมาะสำหรับพัฒนาแอปมัลติมีเดียและระบบโต้ตอบข้ามรูปแบบข้อมูลบนอุปกรณ์ขอบ",
-      "vendor": "OpenSource",
-      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+      "title_th": "นักพัฒนาสะท้อนปัญหาพฤติกรรม Claude Opus 5.6",
+      "why_it_matters": "เตือนความเสี่ยงเรื่องการตัดทอนโค้ดและ Safety Guardrails ก่อนนำไปใช้ใน Production วิศวกรควรวิเคราะห์พฤติกรรมโมเดลอย่างรอบคอบ",
+      "vendor": "Anthropic",
+      "url": "https://bsky.app/profile/altryne.bsky.social/post/3n5yjt6jgxm23"
     },
     {
-      "title_th": "ChatGPT เปิดตัวระบบพรีวิวและพัฒนาแอพ iOS บนคลาวด์ได้โดยไม่ต้องใช้ Xcode",
-      "why_it_matters": "ให้นักพัฒนาตั้งแต่เขียนโค้ด 빌ด์ จนถึงพรีวิวแอพ iPhone/iPad ผ่านแชทได้ทันที ลดขั้นตอนตั้งค่าสภาพแวดล้อมและเร่งการทำ Prototyping แอปมือถือด้วย AI",
+      "title_th": "Grok 5 ทำคะแนน Intelligence Index สูงถึง 60",
+      "why_it_matters": "สะท้อนการแข่งขันด้าน Agentic Knowledge และ Reasoning ที่เข้มข้น ใช้เป็นเกณฑ์เปรียบเทียบเลือก API สำหรับงาน Agent",
       "vendor": "OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tamk1cnJzYURHTkZjYzBQbFZYejkxTE9raHhETnRfbjdiT1JKbnFoRmNZdVBkUzNJekZrbnlPRTJzNExQUk1KTFRxRmNEc1ZNTkU0UTl3NWxDRFpYa3lNQw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Sc3NFMkFObk1PdjZBSUF6Wnlfb05qaXhVSFZjS1hTYVM3ajVxYWs1Q291ZS1LUHY0enB1ZjBETWVxSXhxTUEwSFN2UDM2VmJWeC1FQ2lMRUhvLUNHLU5lWGZJNlp4dHc?oc=5"
     }
   ],
   "model_used": "nvidia/nemotron-3.5-super-vl:free"
