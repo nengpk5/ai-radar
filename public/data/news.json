@@ -1,5 +1,20 @@
 [
   {
+    "id": "gn_fe0a02a209301a24",
+    "timestamp": "2026-12-31T23:45:42.000Z",
+    "score": 8,
+    "vendor": "Anthropic",
+    "category": "Model Release",
+    "title_th": "ผลการประเมิน Claude Opus 5.6 และ Sonnet 5.6 บน Benchmark ใหม่",
+    "summary_th": "โมเดลตระกูล Claude รุ่นใหม่ที่ตอบสนองเป็นกันเองและกระชับขึ้น แต่ถูกวิเคราะห์ว่ามีความเป็นระเบียบและให้ข้อมูลเชิงลึกลดลง | ช่วยให้ปรับแต่ง Prompt และคาดพฤติกรรมโมเดลได้ดีขึ้น | นำไปใช้เลือกเวอร์ชันโมเดลที่เหมาะสมที่สุดสำหรับงานเขียนและงาน Coding ในระบบผลิตจริง",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVU1ZWWTZwUGZad0RZeHgwMGR0NklzZTZOWGtpTnd5YlEyZm1tS0pGejA0NW5KWm52UmgwM1VLaXI4Q3BndnZMaHlWRWV4c2N3M29hU0pTbE5lNnJ1ZjJndmg2OGI5ZFU?oc=5",
+    "deep_dive_th": {
+      "highlights": "Claude Opus 5.6 และ Sonnet 5.6 ปรับสไตล์การตอบสนองให้เป็นกันเองและกระชับมากขึ้น โดยปรับน้ำหนักให้คำตอบสั้นลงและลดความเป็นทางการลงจากรุ่นก่อนหน้า เหมาะกับงานที่เน้นความเร็วในการอ่านและทำความเข้าใจคำตอบ",
+      "pros_cons": "ข้อดีคือพฤติกรรมโมเดลคาดเดาง่ายขึ้น ช่วยให้ปรับแต่ง Prompt และควบคุมความยาวคำตอบในระบบผลิตจริงได้ดีขึ้น ข้อจำกัดคือความเป็นระเบียบและข้อมูลเชิงลึกอาจลดลง ไม่เหมาะกับงานวิเคราะห์เชิงลึกหรือเอกสารเทคนิคที่ต้องการความละเอียดสูง",
+      "actionable": "นักพัฒนาควรทดลองทั้งสองรุ่นบนงานเขียนและ Coding จริงขององค์กรก่อนนำไปใช้ใน Production เหมาะกับการสร้าง Chatbot บริการลูกค้าหรือเครื่องมือช่วยเขียนที่ต้องการความกระชับ ส่วนงานวิเคราะห์ซับซ้อนควรใช้ Task Routing ร่วมกับโมเดลรุ่นอื่นหรือรุ่นเดิมที่มีความละเอียดมากกว่า"
+    }
+  },
+  {
     "id": "hn_51141956",
     "timestamp": "2027-01-01T02:27:19.000Z",
     "score": 8,
@@ -2558,20 +2573,5 @@
     "title_th": "ปัญหา Google Antigravity ACP กินโควต้าโทเค็นสูงถึง 4 เท่า",
     "summary_th": "รายงานปัญหาการใช้ custom-agent บน Google Antigravity ACP ที่มีการบริโภคโควต้าโทเค็นสูงกว่าปกติถึง 4 เท่า | ช่วยให้วิศวกรระมัดระวังเรื่องค่าใช้จ่ายและ Optimization โค้ด | นำไปใช้เป็นเคสศึกษาในการปรับแต่ง Prompt หรือจัดการ Token Budget เมื่อใช้ Agent Framework",
     "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890"
-  },
-  {
-    "id": "gn_dd3c08c6320cd442",
-    "timestamp": "2026-11-28T17:56:24.000Z",
-    "score": 8,
-    "vendor": "Google",
-    "category": "Model Release",
-    "title_th": "กระแสเปรียบเทียบประสิทธิภาพ Gemini 4 Carbon/Neon กับ Claude",
-    "summary_th": "การทดสอบใช้งานจริงเปรียบเทียบโมเดล Gemini รุ่นใหม่ (Carbon/Neon) กับ Claude ในงานโปรเจกต์ยากๆ ที่แก้ไม่ตก | พบว่า Gemini แก้ปัญหาได้ดีและรวดเร็วกว่าอย่างเห็นได้ชัด | นำไปใช้เป็นทางเลือกหลักในการสลับเปลี่ยนโมเดล (Model Fallback/Routing) สำหรับงานเขียนโค้ดและโปรเจกต์ซับซ้อน",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBudUx3aXZEUmxtM1FSM0c0dlZsa1c3bmFvUXMxRmtMaXpWRnZFUl9hWlFLVUJJb09LcHluYi1qd0Y1S2Fuc2luS0tHSmdQaGdWNHhxdndFWFI?oc=5",
-    "deep_dive_th": {
-      "highlights": "จุดที่เปลี่ยนที่ชัดที่สุดคือความสามารถทำงานต่อเนื่องข้ามหลายรอบแก้บั๊ก (long-horizon debugging) ซึ่งรายงานว่า Gemini รุ่น Carbon/Neon หาสาเหตุรากได้รวดเร็วกว่า Claude บนโจทย์ที่ค้างมานาน สิ่งนี้ชี้ว่าการปรับด้าน inference efficiency และ reasoning path ส่งผลกับงานโค้ดมากกว่าคะแนน benchmark มาตรฐาน ข้อควรทราบคือข้อมูลชุดนี้มาจากการใช้งานจริงของผู้พัฒนา ไม่ใช่สเปกหรือตัวเลขอย่างเป็นทางการจาก vendor จึงควรมองเป็นสัญญาณเชิงประสิทธิภาพ (empirical signal) มากกว่าผลวัดแบบ reproducible",
-      "pros_cons": "ข้อดีหลักคือ throughput ใน loop แก้ไขที่ดีขึ้น ทำให้ cost-per-solved-task และ latency ต่อรอบ developer ลดลง ซึ่งได้ผลชัดกับงานเขียนโค้ดและโปรเจกต์ซับซ้อนที่ต้อง iterate หลายครั้ง จุดที่ควรระวังคือรายงานนี้ไม่มี eval set หรือ prompt ที่เปิดเผย จึงอาจมี selection bias จากงานเฉพาะกลุ่ม ทั้งยังต้องประเมิน non-determinism ของ output โควตา/ราคา API และความเสี่ยงจากการผูกปลายทางกับโมเดลย่อเพียงตัวเดียว ก่อนจะเอาไปใช้บน Production",
-      "actionable": "เริ่มจาก implement model routing แบบเงื่อนไข เช่น ส่งงานแก้บั๊กให้ Gemini ก่อน หาก 2 รอบที่ failing test ยังไม่ผ่านให้สลับไป Claude แล้วเก็บ log ทั้งสองฝั่งเพื่อวัด pass rate ต่อ token และ ต่อบาท สร้าง eval set จากบั๊กจริงของทีม 20-50 เคส แล้วให้ทั้งสองโมเดลแก้แบบปิดตา (blind) เพื่อตัดลำเอียง จากนั้นต่อยอดเป็น agent ใน CI ที่รับงาน fix failing test หรือ implement จาก issue และมี gate ด้าน static analysis กับรอบ code review ของมนุษย์ก่อนรวมโค้ด"
-    }
   }
 ]
