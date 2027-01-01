@@ -1,5 +1,15 @@
 [
   {
+    "id": "or_river_river-1-base",
+    "timestamp": "2027-01-01T13:53:18.000Z",
+    "score": 6,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "เปิดตัว River-1 Base โมเดล Pretrained พื้นฐานใหม่บน OpenRouter",
+    "summary_th": "River-1 Base คือโมเดลภาษาแบบ Pretrained ดั้งเดิมที่ไม่ใช่ Chat Model มุ่งเน้นการทำนายข้อความหรือโค้ดดิบต่อจากอินพุต | เหมาะกับการนำไปFine-tune ต่อเพื่อสร้างโมเดลเฉพาะทาง | นำไปใช้เป็นฐานในการเทรนโมเดลภาษาหรือโค้ดเฉพาะทางขององค์กร",
+    "url": "https://openrouter.ai/river/river-1-base"
+  },
+  {
     "id": "gn_fe0a02a209301a24",
     "timestamp": "2026-12-31T23:45:42.000Z",
     "score": 8,
@@ -2563,15 +2573,5 @@
       "pros_cons": "ข้อดีคือเปิดมุมมองใหม่สำหรับการตรวจสอบความปลอดภัยของระบบเข้ารหัสและช่วยออกแบบ AI agents ที่จัดการข้อมูลอ่อนไหวได้ปลอดภัยขึ้น แต่ยังมีข้อจำกัดเพราะงานเชิงทฤษฎีอาจไม่พร้อมนำไปใช้จริงได้ทันที และควรระวังการนำข้อสรุปไปใช้โดยไม่ประเมินบริบทของระบบ ความยาวกุญแจ และโมเดลภัยคุกคามของเป้าหมาย",
       "actionable": "นักพัฒนาสามารถลองสร้างชุดทดสอบความปลอดภัยแบบมุ่งเป้าสำหรับ primitive ที่ใช้จริง แล้วจับคู่ผลการวิเคราะห์โครงสร้างกับการทดสอบเช่น differential หรือ linear cryptanalysis เพื่อจับปัญหาก่อน deploy นอกจากนี้ใช้เป็นแนวทางกำหนด guardrail สำหรับ AI agents ที่ต้องเข้าถึงข้อมูลอ่อนไหว เช่น sandboxing, least privilege และการบันทึกคำขอที่เกี่ยวข้องกับข้อมูลเปราะบาง"
     }
-  },
-  {
-    "id": "hn_50686688",
-    "timestamp": "2026-11-29T10:46:31.000Z",
-    "score": 6,
-    "vendor": "Google",
-    "category": "Dev Tool",
-    "title_th": "ปัญหา Google Antigravity ACP กินโควต้าโทเค็นสูงถึง 4 เท่า",
-    "summary_th": "รายงานปัญหาการใช้ custom-agent บน Google Antigravity ACP ที่มีการบริโภคโควต้าโทเค็นสูงกว่าปกติถึง 4 เท่า | ช่วยให้วิศวกรระมัดระวังเรื่องค่าใช้จ่ายและ Optimization โค้ด | นำไปใช้เป็นเคสศึกษาในการปรับแต่ง Prompt หรือจัดการ Token Budget เมื่อใช้ Agent Framework",
-    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890"
   }
 ]
