@@ -1,26 +1,26 @@
 {
-  "generated_at": "2027-01-01T07:18:47.379Z",
-  "date_th": "1 ม.ค. 2570",
-  "headline_th": "AI วิ่งสู่โมเดลประหยัดต้นทุนแรงกว่ารุ่นใหญ่ ขณะวิศวกรจับตาเสถียรภาพระบบผลิตและความเป็นส่วนตัว",
-  "trend_th": "โมเดลโอเพンソสขนาดเล็กเริ่มรีดประสิทธิภาพแซงโมเดลขนาดใหญ่ในงานเขียนโค้ด ขณะเครื่องมือจัดตาราง Agent แบบ Self-hosted และประเด็นความปลอดภัยข้อมูลกลายเป็นปัจจัยสำคัญในการนำ AI ไปใช้จริง",
+  "generated_at": "2027-01-02T06:50:10.022Z",
+  "date_th": "2 ม.ค. 2570",
+  "headline_th": "AI ก้าวสู่การค้นพบทางวิทยาศาสตร์และโมเดลต้นทุนต่ำท้าทายยักษ์ใหญ่ด้านการเขียนโค้ด",
+  "trend_th": "โมเดล AI กำลังพัฒนาความสามารถด้านการให้เหตุผลเชิงลึกและงานวิทยาศาสตร์ ขณะที่โมเดลโอเพนซอร์สต้นทุนต่ำเริ่มทำคะแนนแซงโมเดลขนาดใหญ่ในงานเขียนโค้ด วิศวกรควรติดตามทั้งประสิทธิภาพด้านต้นทุนและพฤติกรรมของโมเดลใหม่ก่อนนำสู่ระบบผลิตจริง",
   "top_stories": [
     {
-      "title_th": "โมเดลต้นทุนต่ำ 3 ตัวแซง Claude Opus 5.5 บนงานเขียนโค้ด 28 งาน",
-      "why_it_matters": "ช่วยลดค่าใช้จ่าย API และเพิ่มความเร็วในระบบ Agent เขียนโค้ด วิศวกรควรทดสอบนำไปใช้แทนโมเดลแพงในงานพัฒนาทั่วไป",
+      "title_th": "โมเดล OpenAI ค้นพบตัวอย่างค้านทฤษฎี Penrose สะท้อนศักยภาพการให้เหตุผลเชิงวิทยาศาสตร์ระดับสูง",
+      "why_it_matters": "แสดงว่า AI สามารถช่วยค้นคว้าทางฟิสิกส์และคณิตศาสตร์ระดับทฤษฎีได้ วิศวกรสามารถนำไปประยุกต์เร่งงานวิจัยและแก้ปัญหาซับซ้อนในโดเมนวิทยาศาสตร์",
+      "vendor": "OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBSUDZrWTdUVVB1QWNhRXJTeXMyam1KVTB2LWhTelhsVjFSRGZqZmJGMW1LaDNOYjRBWUptbU9fcllpalVtcURrZFlhc0xQdUFVNV80QS1RSzRRc0gxZUdRal9B?oc=5"
+    },
+    {
+      "title_th": "โมเดลต้นทุนต่ำ 3 ตัวทำคะแนนแซง Claude Opus 5.5 บนงานเขียนโค้ด 28 รายการ",
+      "why_it_matters": "ช่วยลดค่าใช้จ่าย API และเพิ่มความเร็วในระบบ Agent หรือฟีเจอร์เขียนโค้ด วิศวกรควรพิจารณาใช้โมเดลขนาดเล็กแทนโมเดลแพงสำหรับงานพัฒนาทั่วไป",
       "vendor": "OpenSource",
       "url": "https://pathguided.com/reports/workhorses"
     },
     {
-      "title_th": "นักพัฒนาสะท้อนปัญหาพฤติกรรม Claude Opus 5.6",
-      "why_it_matters": "เตือนความเสี่ยงเรื่องการตัดทอนโค้ดและ Safety Guardrails ก่อนนำไปใช้ใน Production วิศวกรควรวิเคราะห์พฤติกรรมโมเดลอย่างรอบคอบ",
+      "title_th": "Claude Opus 5.6 และ Sonnet 5.6 ถูกประเมินบน Benchmark ใหม่ พฤติกรรมเปลี่ยนกระชับแต่ให้ข้อมูลเชิงลึกน้อยลง",
+      "why_it_matters": "ช่วยให้วิศวกรปรับ Prompt และคาดการณ์พฤติกรรมโมเดลใน Production ได้แม่นยำขึ้น ควรทดสอบก่อนเลือกเวอร์ชันสำหรับงานเขียนและ Coding จริง",
       "vendor": "Anthropic",
-      "url": "https://bsky.app/profile/altryne.bsky.social/post/3n5yjt6jgxm23"
-    },
-    {
-      "title_th": "Grok 5 ทำคะแนน Intelligence Index สูงถึง 60",
-      "why_it_matters": "สะท้อนการแข่งขันด้าน Agentic Knowledge และ Reasoning ที่เข้มข้น ใช้เป็นเกณฑ์เปรียบเทียบเลือก API สำหรับงาน Agent",
-      "vendor": "OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Sc3NFMkFObk1PdjZBSUF6Wnlfb05qaXhVSFZjS1hTYVM3ajVxYWs1Q291ZS1LUHY0enB1ZjBETWVxSXhxTUEwSFN2UDM2VmJWeC1FQ2lMRUhvLUNHLU5lWGZJNlp4dHc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVU1ZWWTZwUGZad0RZeHgwMGR0NklzZTZOWGtpTnd5YlEyZm1tS0pGejA0NW5KWm52UmgwM1VLaXI4Q3BndnZMaHlWRWV4c2N3M29hU0pTbE5lNnJ1ZjJndmg2OGI5ZFU?oc=5"
     }
   ],
   "model_used": "nvidia/nemotron-3.5-super-vl:free"
